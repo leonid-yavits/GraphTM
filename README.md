@@ -95,5 +95,8 @@ GraphTM training runs single-threaded (`GTM_THREADS=1`).
 
 - The hardware figures are analytical projections. Only the CAM compare energy is a silicon
   measurement (65 nm). The other constants are 45 nm estimates (Horowitz, ISSCC 2014).
-- `cpugtm/` is derived from cair/GraphTsetlinMachine, which is distributed under the MIT License. Its
-  license is kept in `cpugtm/LICENSE_GraphTsetlinMachine`.
+
+## License
+
+MIT License, see `LICENSE`. `cpugtm/` is derived from cair/GraphTsetlinMachine, which is also
+distributed under the MIT License. Its copyright notice is kept in `cpugtm/LICENSE_GraphTsetlinMachine`.
