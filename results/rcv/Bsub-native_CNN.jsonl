@@ -1,0 +1,15 @@
+{"dataset": "Bsub-native", "model": "CNN", "rep": 0, "fold": 0, "val": 0.9181818181818182, "epoch": 51, "test": 0.9018181818181819, "train_time_s": 5.439340353012085}
+{"dataset": "Bsub-native", "model": "CNN", "rep": 0, "fold": 1, "val": 0.9181818181818182, "epoch": 26, "test": 0.88, "train_time_s": 7.059173345565796}
+{"dataset": "Bsub-native", "model": "CNN", "rep": 0, "fold": 2, "val": 0.9, "epoch": 55, "test": 0.8909090909090909, "train_time_s": 6.641394853591919}
+{"dataset": "Bsub-native", "model": "CNN", "rep": 0, "fold": 3, "val": 0.8909090909090909, "epoch": 42, "test": 0.8868613138686131, "train_time_s": 6.170103549957275}
+{"dataset": "Bsub-native", "model": "CNN", "rep": 0, "fold": 4, "val": 0.8454545454545455, "epoch": 58, "test": 0.8832116788321168, "train_time_s": 5.819427490234375}
+{"dataset": "Bsub-native", "model": "CNN", "rep": 1, "fold": 0, "val": 0.8818181818181818, "epoch": 21, "test": 0.8727272727272727, "train_time_s": 6.502588510513306}
+{"dataset": "Bsub-native", "model": "CNN", "rep": 1, "fold": 1, "val": 0.9, "epoch": 49, "test": 0.8981818181818182, "train_time_s": 7.281553506851196}
+{"dataset": "Bsub-native", "model": "CNN", "rep": 1, "fold": 2, "val": 0.8636363636363636, "epoch": 46, "test": 0.9090909090909091, "train_time_s": 7.297361612319946}
+{"dataset": "Bsub-native", "model": "CNN", "rep": 1, "fold": 3, "val": 0.9181818181818182, "epoch": 57, "test": 0.8941605839416058, "train_time_s": 6.1931188106536865}
+{"dataset": "Bsub-native", "model": "CNN", "rep": 1, "fold": 4, "val": 0.9090909090909091, "epoch": 58, "test": 0.8905109489051095, "train_time_s": 7.513815402984619}
+{"dataset": "Bsub-native", "model": "CNN", "rep": 2, "fold": 0, "val": 0.8909090909090909, "epoch": 33, "test": 0.8545454545454545, "train_time_s": 7.912818431854248}
+{"dataset": "Bsub-native", "model": "CNN", "rep": 2, "fold": 1, "val": 0.9454545454545454, "epoch": 50, "test": 0.9272727272727272, "train_time_s": 7.4820849895477295}
+{"dataset": "Bsub-native", "model": "CNN", "rep": 2, "fold": 2, "val": 0.9363636363636364, "epoch": 50, "test": 0.8836363636363637, "train_time_s": 6.650683641433716}
+{"dataset": "Bsub-native", "model": "CNN", "rep": 2, "fold": 3, "val": 0.9363636363636364, "epoch": 39, "test": 0.8686131386861314, "train_time_s": 7.123499393463135}
+{"dataset": "Bsub-native", "model": "CNN", "rep": 2, "fold": 4, "val": 0.9272727272727272, "epoch": 54, "test": 0.927007299270073, "train_time_s": 7.723556280136108}

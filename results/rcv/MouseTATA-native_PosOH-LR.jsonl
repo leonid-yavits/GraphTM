@@ -1,0 +1,15 @@
+{"dataset": "MouseTATA-native", "model": "PosOH-LR", "rep": 0, "fold": 0, "val": 0.8287037037037037, "feat": "pos", "C": 0.1, "test": 0.8302583025830258, "train_time_s": 0.722691535949707}
+{"dataset": "MouseTATA-native", "model": "PosOH-LR", "rep": 0, "fold": 1, "val": 0.8472222222222222, "feat": "pos", "C": 0.01, "test": 0.8505535055350554, "train_time_s": 0.5874722003936768}
+{"dataset": "MouseTATA-native", "model": "PosOH-LR", "rep": 0, "fold": 2, "val": 0.8425925925925926, "feat": "pos", "C": 0.1, "test": 0.8523985239852399, "train_time_s": 0.6419079303741455}
+{"dataset": "MouseTATA-native", "model": "PosOH-LR", "rep": 0, "fold": 3, "val": 0.8611111111111112, "feat": "pos", "C": 0.01, "test": 0.8317929759704251, "train_time_s": 0.6729030609130859}
+{"dataset": "MouseTATA-native", "model": "PosOH-LR", "rep": 0, "fold": 4, "val": 0.8425925925925926, "feat": "pos", "C": 0.01, "test": 0.8743068391866913, "train_time_s": 0.5907144546508789}
+{"dataset": "MouseTATA-native", "model": "PosOH-LR", "rep": 1, "fold": 0, "val": 0.8472222222222222, "feat": "pos", "C": 0.01, "test": 0.8560885608856088, "train_time_s": 0.4322032928466797}
+{"dataset": "MouseTATA-native", "model": "PosOH-LR", "rep": 1, "fold": 1, "val": 0.8611111111111112, "feat": "pos", "C": 0.01, "test": 0.8505535055350554, "train_time_s": 0.7676982879638672}
+{"dataset": "MouseTATA-native", "model": "PosOH-LR", "rep": 1, "fold": 2, "val": 0.8564814814814815, "feat": "pos", "C": 0.01, "test": 0.8542435424354243, "train_time_s": 0.6293385028839111}
+{"dataset": "MouseTATA-native", "model": "PosOH-LR", "rep": 1, "fold": 3, "val": 0.8379629629629629, "feat": "pos", "C": 0.001, "test": 0.7837338262476895, "train_time_s": 0.536888837814331}
+{"dataset": "MouseTATA-native", "model": "PosOH-LR", "rep": 1, "fold": 4, "val": 0.8472222222222222, "feat": "pos", "C": 0.01, "test": 0.8484288354898336, "train_time_s": 0.4121119976043701}
+{"dataset": "MouseTATA-native", "model": "PosOH-LR", "rep": 2, "fold": 0, "val": 0.8611111111111112, "feat": "pos", "C": 0.01, "test": 0.8487084870848709, "train_time_s": 0.5877528190612793}
+{"dataset": "MouseTATA-native", "model": "PosOH-LR", "rep": 2, "fold": 1, "val": 0.8333333333333334, "feat": "pos", "C": 0.01, "test": 0.8376383763837638, "train_time_s": 0.44039058685302734}
+{"dataset": "MouseTATA-native", "model": "PosOH-LR", "rep": 2, "fold": 2, "val": 0.8379629629629629, "feat": "pos", "C": 0.01, "test": 0.8597785977859779, "train_time_s": 0.5951018333435059}
+{"dataset": "MouseTATA-native", "model": "PosOH-LR", "rep": 2, "fold": 3, "val": 0.8611111111111112, "feat": "pos", "C": 0.001, "test": 0.789279112754159, "train_time_s": 0.505528450012207}
+{"dataset": "MouseTATA-native", "model": "PosOH-LR", "rep": 2, "fold": 4, "val": 0.8796296296296297, "feat": "pos", "C": 0.01, "test": 0.8595194085027726, "train_time_s": 0.5349042415618896}

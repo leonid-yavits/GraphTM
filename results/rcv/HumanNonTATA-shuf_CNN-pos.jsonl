@@ -1,0 +1,15 @@
+{"dataset": "HumanNonTATA-shuf", "model": "CNN-pos", "rep": 0, "fold": 0, "val": 0.7875, "epoch": 45, "restarts": 0, "test": 0.7466666666666667, "train_time_s": 55.91857290267944}
+{"dataset": "HumanNonTATA-shuf", "model": "CNN-pos", "rep": 0, "fold": 1, "val": 0.8125, "epoch": 56, "restarts": 0, "test": 0.7683333333333333, "train_time_s": 53.728355407714844}
+{"dataset": "HumanNonTATA-shuf", "model": "CNN-pos", "rep": 0, "fold": 2, "val": 0.8083333333333333, "epoch": 23, "restarts": 0, "test": 0.795, "train_time_s": 55.79592227935791}
+{"dataset": "HumanNonTATA-shuf", "model": "CNN-pos", "rep": 0, "fold": 3, "val": 0.7833333333333333, "epoch": 36, "restarts": 0, "test": 0.7816666666666666, "train_time_s": 55.86262917518616}
+{"dataset": "HumanNonTATA-shuf", "model": "CNN-pos", "rep": 0, "fold": 4, "val": 0.8041666666666667, "epoch": 38, "restarts": 0, "test": 0.765, "train_time_s": 56.27143120765686}
+{"dataset": "HumanNonTATA-shuf", "model": "CNN-pos", "rep": 1, "fold": 0, "val": 0.8041666666666667, "epoch": 51, "restarts": 0, "test": 0.78, "train_time_s": 57.115981578826904}
+{"dataset": "HumanNonTATA-shuf", "model": "CNN-pos", "rep": 1, "fold": 1, "val": 0.8083333333333333, "epoch": 20, "restarts": 0, "test": 0.7833333333333333, "train_time_s": 60.065701484680176}
+{"dataset": "HumanNonTATA-shuf", "model": "CNN-pos", "rep": 1, "fold": 2, "val": 0.7791666666666667, "epoch": 26, "restarts": 1, "test": 0.7616666666666667, "train_time_s": 114.07961082458496}
+{"dataset": "HumanNonTATA-shuf", "model": "CNN-pos", "rep": 1, "fold": 3, "val": 0.7833333333333333, "epoch": 47, "restarts": 1, "test": 0.7333333333333333, "train_time_s": 117.17448234558105}
+{"dataset": "HumanNonTATA-shuf", "model": "CNN-pos", "rep": 1, "fold": 4, "val": 0.8083333333333333, "epoch": 44, "restarts": 0, "test": 0.77, "train_time_s": 55.02828788757324}
+{"dataset": "HumanNonTATA-shuf", "model": "CNN-pos", "rep": 2, "fold": 0, "val": 0.8083333333333333, "epoch": 59, "restarts": 0, "test": 0.7666666666666667, "train_time_s": 56.102091550827026}
+{"dataset": "HumanNonTATA-shuf", "model": "CNN-pos", "rep": 2, "fold": 1, "val": 0.8083333333333333, "epoch": 59, "restarts": 1, "test": 0.7766666666666666, "train_time_s": 116.38951849937439}
+{"dataset": "HumanNonTATA-shuf", "model": "CNN-pos", "rep": 2, "fold": 2, "val": 0.7708333333333334, "epoch": 53, "restarts": 0, "test": 0.775, "train_time_s": 58.95417046546936}
+{"dataset": "HumanNonTATA-shuf", "model": "CNN-pos", "rep": 2, "fold": 3, "val": 0.8083333333333333, "epoch": 40, "restarts": 0, "test": 0.7716666666666666, "train_time_s": 60.4984393119812}
+{"dataset": "HumanNonTATA-shuf", "model": "CNN-pos", "rep": 2, "fold": 4, "val": 0.8083333333333333, "epoch": 20, "restarts": 0, "test": 0.765, "train_time_s": 58.81198453903198}

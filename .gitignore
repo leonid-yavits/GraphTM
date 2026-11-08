@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.nbc
+*.nbi
+datasets/
+data_dl/

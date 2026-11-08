@@ -1,0 +1,15 @@
+{"dataset": "Synth-spacing", "model": "CNN-pos", "rep": 0, "fold": 0, "val": 0.5666666666666667, "epoch": 34, "restarts": 1, "test": 0.5083333333333333, "train_time_s": 79.08866596221924}
+{"dataset": "Synth-spacing", "model": "CNN-pos", "rep": 0, "fold": 1, "val": 0.5541666666666667, "epoch": 9, "restarts": 0, "test": 0.5483333333333333, "train_time_s": 37.196999311447144}
+{"dataset": "Synth-spacing", "model": "CNN-pos", "rep": 0, "fold": 2, "val": 0.5416666666666666, "epoch": 52, "restarts": 0, "test": 0.4866666666666667, "train_time_s": 40.24500393867493}
+{"dataset": "Synth-spacing", "model": "CNN-pos", "rep": 0, "fold": 3, "val": 0.6166666666666667, "epoch": 1, "restarts": 0, "test": 0.48333333333333334, "train_time_s": 37.0004780292511}
+{"dataset": "Synth-spacing", "model": "CNN-pos", "rep": 0, "fold": 4, "val": 0.5583333333333333, "epoch": 6, "restarts": 0, "test": 0.5016666666666667, "train_time_s": 38.51840543746948}
+{"dataset": "Synth-spacing", "model": "CNN-pos", "rep": 1, "fold": 0, "val": 0.5416666666666666, "epoch": 43, "restarts": 0, "test": 0.5066666666666667, "train_time_s": 32.05766844749451}
+{"dataset": "Synth-spacing", "model": "CNN-pos", "rep": 1, "fold": 1, "val": 0.5416666666666666, "epoch": 13, "restarts": 0, "test": 0.5166666666666667, "train_time_s": 33.84679317474365}
+{"dataset": "Synth-spacing", "model": "CNN-pos", "rep": 1, "fold": 2, "val": 0.5208333333333334, "epoch": 7, "restarts": 2, "test": 0.5033333333333333, "train_time_s": 104.9511649608612}
+{"dataset": "Synth-spacing", "model": "CNN-pos", "rep": 1, "fold": 3, "val": 0.5375, "epoch": 28, "restarts": 0, "test": 0.5016666666666667, "train_time_s": 39.74588227272034}
+{"dataset": "Synth-spacing", "model": "CNN-pos", "rep": 1, "fold": 4, "val": 0.5541666666666667, "epoch": 58, "restarts": 0, "test": 0.495, "train_time_s": 35.85041046142578}
+{"dataset": "Synth-spacing", "model": "CNN-pos", "rep": 2, "fold": 0, "val": 0.5291666666666667, "epoch": 31, "restarts": 2, "test": 0.53, "train_time_s": 120.49357175827026}
+{"dataset": "Synth-spacing", "model": "CNN-pos", "rep": 2, "fold": 1, "val": 0.5375, "epoch": 45, "restarts": 0, "test": 0.5016666666666667, "train_time_s": 42.01167893409729}
+{"dataset": "Synth-spacing", "model": "CNN-pos", "rep": 2, "fold": 2, "val": 0.5916666666666667, "epoch": 50, "restarts": 1, "test": 0.495, "train_time_s": 77.81604647636414}
+{"dataset": "Synth-spacing", "model": "CNN-pos", "rep": 2, "fold": 3, "val": 0.5625, "epoch": 39, "restarts": 1, "test": 0.505, "train_time_s": 71.39766025543213}
+{"dataset": "Synth-spacing", "model": "CNN-pos", "rep": 2, "fold": 4, "val": 0.5541666666666667, "epoch": 22, "restarts": 0, "test": 0.5066666666666667, "train_time_s": 37.74026083946228}

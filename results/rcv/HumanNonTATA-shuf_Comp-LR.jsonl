@@ -1,0 +1,15 @@
+{"dataset": "HumanNonTATA-shuf", "model": "Comp-LR", "rep": 0, "fold": 0, "val": 0.5, "feat": "comp", "C": 0.001, "test": 0.5, "train_time_s": 0.2643108367919922}
+{"dataset": "HumanNonTATA-shuf", "model": "Comp-LR", "rep": 0, "fold": 1, "val": 0.5, "feat": "comp", "C": 0.001, "test": 0.5, "train_time_s": 0.33783864974975586}
+{"dataset": "HumanNonTATA-shuf", "model": "Comp-LR", "rep": 0, "fold": 2, "val": 0.5, "feat": "comp", "C": 0.001, "test": 0.5, "train_time_s": 0.3567769527435303}
+{"dataset": "HumanNonTATA-shuf", "model": "Comp-LR", "rep": 0, "fold": 3, "val": 0.5, "feat": "comp", "C": 0.001, "test": 0.5, "train_time_s": 0.26146459579467773}
+{"dataset": "HumanNonTATA-shuf", "model": "Comp-LR", "rep": 0, "fold": 4, "val": 0.5, "feat": "comp", "C": 0.001, "test": 0.5, "train_time_s": 0.26180410385131836}
+{"dataset": "HumanNonTATA-shuf", "model": "Comp-LR", "rep": 1, "fold": 0, "val": 0.5, "feat": "comp", "C": 0.001, "test": 0.5, "train_time_s": 0.33615851402282715}
+{"dataset": "HumanNonTATA-shuf", "model": "Comp-LR", "rep": 1, "fold": 1, "val": 0.5, "feat": "comp", "C": 0.001, "test": 0.5, "train_time_s": 0.3754904270172119}
+{"dataset": "HumanNonTATA-shuf", "model": "Comp-LR", "rep": 1, "fold": 2, "val": 0.5, "feat": "comp", "C": 0.001, "test": 0.5, "train_time_s": 0.6336205005645752}
+{"dataset": "HumanNonTATA-shuf", "model": "Comp-LR", "rep": 1, "fold": 3, "val": 0.5, "feat": "comp", "C": 0.001, "test": 0.5, "train_time_s": 0.40488195419311523}
+{"dataset": "HumanNonTATA-shuf", "model": "Comp-LR", "rep": 1, "fold": 4, "val": 0.5, "feat": "comp", "C": 0.001, "test": 0.5, "train_time_s": 0.31116557121276855}
+{"dataset": "HumanNonTATA-shuf", "model": "Comp-LR", "rep": 2, "fold": 0, "val": 0.5, "feat": "comp", "C": 0.001, "test": 0.5, "train_time_s": 0.44033241271972656}
+{"dataset": "HumanNonTATA-shuf", "model": "Comp-LR", "rep": 2, "fold": 1, "val": 0.5, "feat": "comp", "C": 0.001, "test": 0.5, "train_time_s": 0.35474348068237305}
+{"dataset": "HumanNonTATA-shuf", "model": "Comp-LR", "rep": 2, "fold": 2, "val": 0.5, "feat": "comp", "C": 0.001, "test": 0.5, "train_time_s": 0.36974310874938965}
+{"dataset": "HumanNonTATA-shuf", "model": "Comp-LR", "rep": 2, "fold": 3, "val": 0.5, "feat": "comp", "C": 0.001, "test": 0.5, "train_time_s": 0.37524962425231934}
+{"dataset": "HumanNonTATA-shuf", "model": "Comp-LR", "rep": 2, "fold": 4, "val": 0.5, "feat": "comp", "C": 0.001, "test": 0.5, "train_time_s": 0.35175061225891113}

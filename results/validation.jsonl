@@ -1,0 +1,35 @@
+{"task": "noisy-xor", "depth": 2, "epoch": 0, "train": 0.9886, "test_noise_free": 1.0}
+{"task": "noisy-xor", "depth": 2, "epoch": 1, "train": 0.9886, "test_noise_free": 1.0}
+{"task": "noisy-xor", "depth": 2, "epoch": 2, "train": 0.9886, "test_noise_free": 1.0}
+{"task": "noisy-xor", "depth": 2, "epoch": 3, "train": 0.9886, "test_noise_free": 1.0}
+{"task": "noisy-xor", "depth": 2, "epoch": 4, "train": 0.9886, "test_noise_free": 1.0}
+{"task": "sequence-count", "depth": 3, "epoch": 0, "train": 0.989125, "test_noise_free": 1.0}
+{"task": "sequence-count", "depth": 3, "epoch": 1, "train": 0.989125, "test_noise_free": 1.0}
+{"task": "sequence-count", "depth": 3, "epoch": 2, "train": 0.989125, "test_noise_free": 1.0}
+{"task": "sequence-count", "depth": 3, "epoch": 3, "train": 0.989125, "test_noise_free": 1.0}
+{"task": "sequence-count", "depth": 3, "epoch": 4, "train": 0.989125, "test_noise_free": 1.0}
+{"task": "sequence-count", "depth": 3, "epoch": 5, "train": 0.989125, "test_noise_free": 1.0}
+{"task": "sequence-count", "depth": 3, "epoch": 6, "train": 0.989125, "test_noise_free": 1.0}
+{"task": "sequence-count", "depth": 3, "epoch": 7, "train": 0.989125, "test_noise_free": 1.0}
+{"task": "sequence-count", "depth": 3, "epoch": 8, "train": 0.989125, "test_noise_free": 1.0}
+{"task": "sequence-count", "depth": 3, "epoch": 9, "train": 0.989125, "test_noise_free": 1.0}
+{"task": "relational-edge", "seed": 1, "n_train": 150, "epochs": 100, "depth": 1, "clauses": 200, "T": 100, "s": 10.0, "train": 0.7133333333333334, "test": 0.689, "pos_frac": 0.702}
+{"task": "relational-edge", "seed": 1, "n_train": 150, "epochs": 100, "depth": 2, "clauses": 200, "T": 100, "s": 10.0, "train": 0.7133333333333334, "test": 0.689, "pos_frac": 0.702}
+{"task": "relational-edge", "seed": 1, "n_train": 2000, "epochs": 30, "depth": 1, "clauses": 200, "T": 100, "s": 10.0, "train": 0.7085, "test": 0.689, "pos_frac": 0.702}
+{"task": "relational-edge", "seed": 1, "n_train": 2000, "epochs": 30, "depth": 2, "clauses": 200, "T": 100, "s": 10.0, "train": 1.0, "test": 1.0, "pos_frac": 0.702}
+{"task": "relational-edge", "seed": 2, "n_train": 150, "epochs": 100, "depth": 1, "clauses": 200, "T": 100, "s": 10.0, "train": 0.7133333333333334, "test": 0.689, "pos_frac": 0.702}
+{"task": "relational-edge", "seed": 2, "n_train": 150, "epochs": 100, "depth": 2, "clauses": 200, "T": 100, "s": 10.0, "train": 0.7133333333333334, "test": 0.689, "pos_frac": 0.702}
+{"task": "relational-edge", "seed": 2, "n_train": 2000, "epochs": 30, "depth": 1, "clauses": 200, "T": 100, "s": 10.0, "train": 0.7485, "test": 0.74, "pos_frac": 0.702}
+{"task": "relational-edge", "seed": 2, "n_train": 2000, "epochs": 30, "depth": 2, "clauses": 200, "T": 100, "s": 10.0, "train": 1.0, "test": 1.0, "pos_frac": 0.702}
+{"task": "relational-edge", "seed": 3, "n_train": 150, "epochs": 100, "depth": 1, "clauses": 200, "T": 100, "s": 10.0, "train": 0.7133333333333334, "test": 0.689, "pos_frac": 0.702}
+{"task": "relational-edge", "seed": 3, "n_train": 150, "epochs": 100, "depth": 2, "clauses": 200, "T": 100, "s": 10.0, "train": 1.0, "test": 1.0, "pos_frac": 0.702}
+{"task": "relational-edge", "seed": 3, "n_train": 2000, "epochs": 30, "depth": 1, "clauses": 200, "T": 100, "s": 10.0, "train": 0.7085, "test": 0.689, "pos_frac": 0.702}
+{"task": "relational-edge", "seed": 3, "n_train": 2000, "epochs": 30, "depth": 2, "clauses": 200, "T": 100, "s": 10.0, "train": 0.7085, "test": 0.689, "pos_frac": 0.702}
+{"task": "relational-edge", "seed": 4, "n_train": 150, "epochs": 100, "depth": 1, "clauses": 200, "T": 100, "s": 10.0, "train": 0.7133333333333334, "test": 0.689, "pos_frac": 0.702}
+{"task": "relational-edge", "seed": 4, "n_train": 150, "epochs": 100, "depth": 2, "clauses": 200, "T": 100, "s": 10.0, "train": 1.0, "test": 1.0, "pos_frac": 0.702}
+{"task": "relational-edge", "seed": 4, "n_train": 2000, "epochs": 30, "depth": 1, "clauses": 200, "T": 100, "s": 10.0, "train": 0.7085, "test": 0.689, "pos_frac": 0.702}
+{"task": "relational-edge", "seed": 4, "n_train": 2000, "epochs": 30, "depth": 2, "clauses": 200, "T": 100, "s": 10.0, "train": 0.7085, "test": 0.689, "pos_frac": 0.702}
+{"task": "relational-edge", "seed": 5, "n_train": 150, "epochs": 100, "depth": 1, "clauses": 200, "T": 100, "s": 10.0, "train": 0.7133333333333334, "test": 0.689, "pos_frac": 0.702}
+{"task": "relational-edge", "seed": 5, "n_train": 150, "epochs": 100, "depth": 2, "clauses": 200, "T": 100, "s": 10.0, "train": 1.0, "test": 1.0, "pos_frac": 0.702}
+{"task": "relational-edge", "seed": 5, "n_train": 2000, "epochs": 30, "depth": 1, "clauses": 200, "T": 100, "s": 10.0, "train": 0.7085, "test": 0.689, "pos_frac": 0.702}
+{"task": "relational-edge", "seed": 5, "n_train": 2000, "epochs": 30, "depth": 2, "clauses": 200, "T": 100, "s": 10.0, "train": 0.7085, "test": 0.689, "pos_frac": 0.702}

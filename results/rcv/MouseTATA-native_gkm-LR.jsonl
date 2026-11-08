@@ -1,0 +1,15 @@
+{"dataset": "MouseTATA-native", "model": "gkm-LR", "rep": 0, "fold": 0, "val": 0.7361111111111112, "feat": "g8k4", "C": 0.001, "test": 0.6900369003690037, "train_time_s": 30.789182662963867}
+{"dataset": "MouseTATA-native", "model": "gkm-LR", "rep": 0, "fold": 1, "val": 0.7407407407407407, "feat": "g8k4", "C": 0.001, "test": 0.7084870848708487, "train_time_s": 35.04873991012573}
+{"dataset": "MouseTATA-native", "model": "gkm-LR", "rep": 0, "fold": 2, "val": 0.7175925925925926, "feat": "g6k4", "C": 0.001, "test": 0.7416974169741697, "train_time_s": 33.316612243652344}
+{"dataset": "MouseTATA-native", "model": "gkm-LR", "rep": 0, "fold": 3, "val": 0.7175925925925926, "feat": "g6k4", "C": 0.001, "test": 0.6857670979667283, "train_time_s": 31.430974006652832}
+{"dataset": "MouseTATA-native", "model": "gkm-LR", "rep": 0, "fold": 4, "val": 0.6574074074074074, "feat": "g6k4", "C": 0.001, "test": 0.7005545286506469, "train_time_s": 32.651378870010376}
+{"dataset": "MouseTATA-native", "model": "gkm-LR", "rep": 1, "fold": 0, "val": 0.7685185185185185, "feat": "g6k4", "C": 0.001, "test": 0.7269372693726938, "train_time_s": 36.32787895202637}
+{"dataset": "MouseTATA-native", "model": "gkm-LR", "rep": 1, "fold": 1, "val": 0.6898148148148148, "feat": "g8k4", "C": 10, "test": 0.7066420664206642, "train_time_s": 32.843830585479736}
+{"dataset": "MouseTATA-native", "model": "gkm-LR", "rep": 1, "fold": 2, "val": 0.7592592592592593, "feat": "g6k4", "C": 0.001, "test": 0.6992619926199262, "train_time_s": 33.644402742385864}
+{"dataset": "MouseTATA-native", "model": "gkm-LR", "rep": 1, "fold": 3, "val": 0.7870370370370371, "feat": "g6k4", "C": 0.001, "test": 0.7245841035120147, "train_time_s": 38.79337668418884}
+{"dataset": "MouseTATA-native", "model": "gkm-LR", "rep": 1, "fold": 4, "val": 0.7083333333333334, "feat": "g8k4", "C": 0.001, "test": 0.6857670979667283, "train_time_s": 37.16041088104248}
+{"dataset": "MouseTATA-native", "model": "gkm-LR", "rep": 2, "fold": 0, "val": 0.6944444444444444, "feat": "g8k4", "C": 0.001, "test": 0.6845018450184502, "train_time_s": 37.030147075653076}
+{"dataset": "MouseTATA-native", "model": "gkm-LR", "rep": 2, "fold": 1, "val": 0.7314814814814815, "feat": "g8k4", "C": 0.001, "test": 0.7361623616236163, "train_time_s": 34.85419058799744}
+{"dataset": "MouseTATA-native", "model": "gkm-LR", "rep": 2, "fold": 2, "val": 0.7268518518518519, "feat": "g8k4", "C": 0.001, "test": 0.7029520295202952, "train_time_s": 30.6804096698761}
+{"dataset": "MouseTATA-native", "model": "gkm-LR", "rep": 2, "fold": 3, "val": 0.7592592592592593, "feat": "g8k4", "C": 0.001, "test": 0.7134935304990758, "train_time_s": 35.51234316825867}
+{"dataset": "MouseTATA-native", "model": "gkm-LR", "rep": 2, "fold": 4, "val": 0.6990740740740741, "feat": "g8k4", "C": 0.01, "test": 0.7024029574861368, "train_time_s": 32.13474702835083}

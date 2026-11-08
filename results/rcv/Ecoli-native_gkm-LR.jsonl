@@ -1,0 +1,15 @@
+{"dataset": "Ecoli-native", "model": "gkm-LR", "rep": 0, "fold": 0, "val": 0.9413680781758957, "feat": "g8k4", "C": 0.01, "test": 0.9348958333333334, "train_time_s": 14.379834651947021}
+{"dataset": "Ecoli-native", "model": "gkm-LR", "rep": 0, "fold": 1, "val": 0.9413680781758957, "feat": "g8k4", "C": 0.01, "test": 0.9322916666666666, "train_time_s": 13.888524532318115}
+{"dataset": "Ecoli-native", "model": "gkm-LR", "rep": 0, "fold": 2, "val": 0.9348534201954397, "feat": "g6k4", "C": 1, "test": 0.8958333333333334, "train_time_s": 13.829755544662476}
+{"dataset": "Ecoli-native", "model": "gkm-LR", "rep": 0, "fold": 3, "val": 0.9446254071661238, "feat": "g8k4", "C": 10, "test": 0.9361979166666666, "train_time_s": 13.794494152069092}
+{"dataset": "Ecoli-native", "model": "gkm-LR", "rep": 0, "fold": 4, "val": 0.9511400651465798, "feat": "g8k4", "C": 0.01, "test": 0.9426336375488917, "train_time_s": 14.562360763549805}
+{"dataset": "Ecoli-native", "model": "gkm-LR", "rep": 1, "fold": 0, "val": 0.9478827361563518, "feat": "g8k4", "C": 0.01, "test": 0.9361979166666666, "train_time_s": 14.166718006134033}
+{"dataset": "Ecoli-native", "model": "gkm-LR", "rep": 1, "fold": 1, "val": 0.9446254071661238, "feat": "g8k4", "C": 1, "test": 0.92578125, "train_time_s": 12.196785688400269}
+{"dataset": "Ecoli-native", "model": "gkm-LR", "rep": 1, "fold": 2, "val": 0.9185667752442996, "feat": "g8k4", "C": 1, "test": 0.9401041666666666, "train_time_s": 12.82737946510315}
+{"dataset": "Ecoli-native", "model": "gkm-LR", "rep": 1, "fold": 3, "val": 0.9283387622149837, "feat": "g8k4", "C": 1, "test": 0.9296875, "train_time_s": 13.359117269515991}
+{"dataset": "Ecoli-native", "model": "gkm-LR", "rep": 1, "fold": 4, "val": 0.9381107491856677, "feat": "g8k4", "C": 0.01, "test": 0.9178617992177314, "train_time_s": 12.223269939422607}
+{"dataset": "Ecoli-native", "model": "gkm-LR", "rep": 2, "fold": 0, "val": 0.9413680781758957, "feat": "g8k4", "C": 0.01, "test": 0.9401041666666666, "train_time_s": 14.496901750564575}
+{"dataset": "Ecoli-native", "model": "gkm-LR", "rep": 2, "fold": 1, "val": 0.9446254071661238, "feat": "g8k4", "C": 0.1, "test": 0.9348958333333334, "train_time_s": 13.326714992523193}
+{"dataset": "Ecoli-native", "model": "gkm-LR", "rep": 2, "fold": 2, "val": 0.9315960912052117, "feat": "g8k4", "C": 0.001, "test": 0.94140625, "train_time_s": 13.442982196807861}
+{"dataset": "Ecoli-native", "model": "gkm-LR", "rep": 2, "fold": 3, "val": 0.9250814332247557, "feat": "g6k4", "C": 0.01, "test": 0.9153645833333334, "train_time_s": 13.006223917007446}
+{"dataset": "Ecoli-native", "model": "gkm-LR", "rep": 2, "fold": 4, "val": 0.9576547231270358, "feat": "g8k4", "C": 0.001, "test": 0.9322033898305084, "train_time_s": 13.402984142303467}

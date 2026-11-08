@@ -1,0 +1,15 @@
+{"dataset": "HumanNonTATA-shuf", "model": "PosOH-LR", "rep": 0, "fold": 0, "val": 0.7041666666666667, "feat": "pos", "C": 0.001, "test": 0.7066666666666667, "train_time_s": 1.7804746627807617}
+{"dataset": "HumanNonTATA-shuf", "model": "PosOH-LR", "rep": 0, "fold": 1, "val": 0.7375, "feat": "pos", "C": 0.001, "test": 0.7366666666666667, "train_time_s": 1.8419685363769531}
+{"dataset": "HumanNonTATA-shuf", "model": "PosOH-LR", "rep": 0, "fold": 2, "val": 0.7333333333333333, "feat": "pos", "C": 0.01, "test": 0.7116666666666667, "train_time_s": 0.88946533203125}
+{"dataset": "HumanNonTATA-shuf", "model": "PosOH-LR", "rep": 0, "fold": 3, "val": 0.7416666666666667, "feat": "pos", "C": 0.01, "test": 0.7583333333333333, "train_time_s": 0.8987348079681396}
+{"dataset": "HumanNonTATA-shuf", "model": "PosOH-LR", "rep": 0, "fold": 4, "val": 0.7583333333333333, "feat": "pos", "C": 0.001, "test": 0.7466666666666667, "train_time_s": 1.0120646953582764}
+{"dataset": "HumanNonTATA-shuf", "model": "PosOH-LR", "rep": 1, "fold": 0, "val": 0.7208333333333333, "feat": "pos", "C": 0.001, "test": 0.72, "train_time_s": 0.5858325958251953}
+{"dataset": "HumanNonTATA-shuf", "model": "PosOH-LR", "rep": 1, "fold": 1, "val": 0.7333333333333333, "feat": "pos", "C": 0.001, "test": 0.735, "train_time_s": 0.9965746402740479}
+{"dataset": "HumanNonTATA-shuf", "model": "PosOH-LR", "rep": 1, "fold": 2, "val": 0.7375, "feat": "pos", "C": 0.01, "test": 0.7133333333333334, "train_time_s": 0.8717424869537354}
+{"dataset": "HumanNonTATA-shuf", "model": "PosOH-LR", "rep": 1, "fold": 3, "val": 0.7458333333333333, "feat": "pos", "C": 0.001, "test": 0.7333333333333333, "train_time_s": 0.8099575042724609}
+{"dataset": "HumanNonTATA-shuf", "model": "PosOH-LR", "rep": 1, "fold": 4, "val": 0.7583333333333333, "feat": "pos", "C": 0.001, "test": 0.75, "train_time_s": 0.8364019393920898}
+{"dataset": "HumanNonTATA-shuf", "model": "PosOH-LR", "rep": 2, "fold": 0, "val": 0.7416666666666667, "feat": "pos", "C": 0.001, "test": 0.7566666666666667, "train_time_s": 1.215763807296753}
+{"dataset": "HumanNonTATA-shuf", "model": "PosOH-LR", "rep": 2, "fold": 1, "val": 0.75, "feat": "pos", "C": 0.001, "test": 0.74, "train_time_s": 0.942192792892456}
+{"dataset": "HumanNonTATA-shuf", "model": "PosOH-LR", "rep": 2, "fold": 2, "val": 0.7291666666666666, "feat": "pos", "C": 0.001, "test": 0.7333333333333333, "train_time_s": 1.529944896697998}
+{"dataset": "HumanNonTATA-shuf", "model": "PosOH-LR", "rep": 2, "fold": 3, "val": 0.7083333333333334, "feat": "pos", "C": 0.1, "test": 0.73, "train_time_s": 1.3717072010040283}
+{"dataset": "HumanNonTATA-shuf", "model": "PosOH-LR", "rep": 2, "fold": 4, "val": 0.7125, "feat": "pos", "C": 0.01, "test": 0.7216666666666667, "train_time_s": 1.1939611434936523}

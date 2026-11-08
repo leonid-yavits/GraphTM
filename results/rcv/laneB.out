@@ -1,0 +1,78 @@
+HumanNonTATA-shuf CNN 0 4 0.796 0.77 33s
+HumanNonTATA-shuf CNN 1 0 0.808 0.798 32s
+HumanNonTATA-shuf CNN 1 1 0.792 0.798 33s
+HumanNonTATA-shuf CNN 1 2 0.825 0.747 33s
+HumanNonTATA-shuf CNN 1 3 0.842 0.798 34s
+HumanNonTATA-shuf CNN 1 4 0.796 0.797 32s
+HumanNonTATA-shuf CNN 2 0 0.821 0.773 33s
+HumanNonTATA-shuf CNN 2 1 0.808 0.758 31s
+HumanNonTATA-shuf CNN 2 2 0.842 0.802 33s
+HumanNonTATA-shuf CNN 2 3 0.838 0.75 33s
+HumanNonTATA-shuf CNN 2 4 0.833 0.792 33s
+HumanNonTATA-shuf CNN-pos 0 0 0.787 0.747 56s
+HumanNonTATA-shuf CNN-pos 0 1 0.812 0.768 54s
+HumanNonTATA-shuf CNN-pos 0 2 0.808 0.795 56s
+HumanNonTATA-shuf CNN-pos 0 3 0.783 0.782 56s
+HumanNonTATA-shuf CNN-pos 0 4 0.804 0.765 56s
+HumanNonTATA-shuf CNN-pos 1 0 0.804 0.78 57s
+HumanNonTATA-shuf CNN-pos 1 1 0.808 0.783 60s
+HumanNonTATA-shuf CNN-pos 1 2 0.779 0.762 114s
+HumanNonTATA-shuf CNN-pos 1 3 0.783 0.733 117s
+HumanNonTATA-shuf CNN-pos 1 4 0.808 0.77 55s
+HumanNonTATA-shuf CNN-pos 2 0 0.808 0.767 56s
+HumanNonTATA-shuf CNN-pos 2 1 0.808 0.777 116s
+HumanNonTATA-shuf CNN-pos 2 2 0.771 0.775 59s
+HumanNonTATA-shuf CNN-pos 2 3 0.808 0.772 60s
+HumanNonTATA-shuf CNN-pos 2 4 0.808 0.765 59s
+HumanNonTATA-shuf DeePromoter 0 0 0.842 0.782 97s
+HumanNonTATA-shuf DeePromoter 0 1 0.821 0.825 95s
+HumanNonTATA-shuf DeePromoter 0 2 0.829 0.802 91s
+HumanNonTATA-shuf DeePromoter 0 3 0.808 0.837 96s
+HumanNonTATA-shuf DeePromoter 0 4 0.825 0.815 94s
+HumanNonTATA-shuf DeePromoter 1 0 0.85 0.832 94s
+HumanNonTATA-shuf DeePromoter 1 1 0.812 0.813 97s
+HumanNonTATA-shuf DeePromoter 1 2 0.867 0.807 98s
+HumanNonTATA-shuf DeePromoter 1 3 0.842 0.793 98s
+HumanNonTATA-shuf DeePromoter 1 4 0.825 0.795 99s
+HumanNonTATA-shuf DeePromoter 2 0 0.817 0.822 99s
+HumanNonTATA-shuf DeePromoter 2 1 0.825 0.815 99s
+HumanNonTATA-shuf DeePromoter 2 2 0.846 0.837 95s
+HumanNonTATA-shuf DeePromoter 2 3 0.838 0.813 96s
+HumanNonTATA-shuf DeePromoter 2 4 0.817 0.803 96s
+Ecoli-shuf DeePromoter 0 0 0.784 0.827 17s
+Ecoli-shuf DeePromoter 0 1 0.799 0.741 17s
+Ecoli-shuf DeePromoter 0 2 0.843 0.783 18s
+Ecoli-shuf DeePromoter 0 3 0.776 0.786 18s
+Ecoli-shuf DeePromoter 0 4 0.754 0.784 17s
+Ecoli-shuf DeePromoter 1 0 0.776 0.753 18s
+Ecoli-shuf DeePromoter 1 1 0.836 0.747 18s
+Ecoli-shuf DeePromoter 1 2 0.828 0.768 18s
+Ecoli-shuf DeePromoter 1 3 0.836 0.786 18s
+Ecoli-shuf DeePromoter 1 4 0.813 0.817 19s
+Ecoli-shuf DeePromoter 2 0 0.806 0.771 19s
+Ecoli-shuf DeePromoter 2 1 0.851 0.807 19s
+Ecoli-shuf DeePromoter 2 2 0.821 0.768 19s
+Ecoli-shuf DeePromoter 2 3 0.828 0.783 19s
+Ecoli-shuf DeePromoter 2 4 0.806 0.746 18s
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+Bsub-native DeePromoter 0 0 0.955 0.927 16s
+Bsub-native DeePromoter 0 1 0.936 0.905 16s
+Bsub-native DeePromoter 0 2 0.955 0.913 16s
+Bsub-native DeePromoter 0 3 0.927 0.909 17s
+Bsub-native DeePromoter 0 4 0.955 0.909 16s
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+Bsub-native DeePromoter 1 0 0.927 0.949 16s
+Bsub-native DeePromoter 1 1 0.918 0.924 15s
+Bsub-native DeePromoter 1 2 0.955 0.938 16s
+Bsub-native DeePromoter 1 3 0.936 0.901 16s
+Bsub-native DeePromoter 1 4 0.936 0.909 16s
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+Bsub-native DeePromoter 2 0 0.936 0.895 15s
+Bsub-native DeePromoter 2 1 0.955 0.935 15s
+Bsub-native DeePromoter 2 2 0.973 0.905 14s
+Bsub-native DeePromoter 2 3 0.964 0.912 15s
+Bsub-native DeePromoter 2 4 0.945 0.938 15s
+LANEB_DONE

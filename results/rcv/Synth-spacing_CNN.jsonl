@@ -1,0 +1,15 @@
+{"dataset": "Synth-spacing", "model": "CNN", "rep": 0, "fold": 0, "val": 0.5916666666666667, "epoch": 23, "test": 0.5833333333333334, "train_time_s": 24.77032971382141}
+{"dataset": "Synth-spacing", "model": "CNN", "rep": 0, "fold": 1, "val": 0.625, "epoch": 35, "test": 0.5233333333333333, "train_time_s": 22.17983603477478}
+{"dataset": "Synth-spacing", "model": "CNN", "rep": 0, "fold": 2, "val": 0.5958333333333333, "epoch": 58, "test": 0.5, "train_time_s": 23.575420379638672}
+{"dataset": "Synth-spacing", "model": "CNN", "rep": 0, "fold": 3, "val": 0.5958333333333333, "epoch": 56, "test": 0.5166666666666667, "train_time_s": 22.32745385169983}
+{"dataset": "Synth-spacing", "model": "CNN", "rep": 0, "fold": 4, "val": 0.5666666666666667, "epoch": 6, "test": 0.5133333333333333, "train_time_s": 20.59751558303833}
+{"dataset": "Synth-spacing", "model": "CNN", "rep": 1, "fold": 0, "val": 0.5583333333333333, "epoch": 15, "test": 0.545, "train_time_s": 20.40719223022461}
+{"dataset": "Synth-spacing", "model": "CNN", "rep": 1, "fold": 1, "val": 0.55, "epoch": 19, "test": 0.56, "train_time_s": 22.49436044692993}
+{"dataset": "Synth-spacing", "model": "CNN", "rep": 1, "fold": 2, "val": 0.5666666666666667, "epoch": 22, "test": 0.5766666666666667, "train_time_s": 28.515817403793335}
+{"dataset": "Synth-spacing", "model": "CNN", "rep": 1, "fold": 3, "val": 0.5583333333333333, "epoch": 9, "test": 0.5416666666666666, "train_time_s": 29.31605315208435}
+{"dataset": "Synth-spacing", "model": "CNN", "rep": 1, "fold": 4, "val": 0.5375, "epoch": 39, "test": 0.535, "train_time_s": 24.164991855621338}
+{"dataset": "Synth-spacing", "model": "CNN", "rep": 2, "fold": 0, "val": 0.5666666666666667, "epoch": 44, "test": 0.51, "train_time_s": 26.781965255737305}
+{"dataset": "Synth-spacing", "model": "CNN", "rep": 2, "fold": 1, "val": 0.5958333333333333, "epoch": 22, "test": 0.5683333333333334, "train_time_s": 26.997750759124756}
+{"dataset": "Synth-spacing", "model": "CNN", "rep": 2, "fold": 2, "val": 0.5708333333333333, "epoch": 20, "test": 0.5416666666666666, "train_time_s": 29.061250686645508}
+{"dataset": "Synth-spacing", "model": "CNN", "rep": 2, "fold": 3, "val": 0.5625, "epoch": 28, "test": 0.5083333333333333, "train_time_s": 25.92789077758789}
+{"dataset": "Synth-spacing", "model": "CNN", "rep": 2, "fold": 4, "val": 0.6083333333333333, "epoch": 40, "test": 0.575, "train_time_s": 24.48471713066101}

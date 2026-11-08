@@ -1,0 +1,40 @@
+MouseTATA-shuf GraphTM {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 3, 'pos': 1, 'cap': 0} 0.884 17s
+MouseTATA-shuf GraphTM {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 6, 'pos': 1, 'cap': 0} 0.861 19s
+MouseTATA-shuf GraphTM {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 11, 'pos': 1, 'cap': 0} 0.782 26s
+MouseTATA-shuf GraphTM {'C': 500, 'T': 250, 's': 10.0, 'depth': 2, 'mil': 16, 'w': 3, 'pos': 1, 'cap': 0} 0.519 264s
+MouseTATA-shuf GraphTM {'C': 500, 'T': 250, 's': 10.0, 'depth': 2, 'mil': 16, 'w': 6, 'pos': 1, 'cap': 0} 0.579 250s
+MouseTATA-shuf GraphTM-thr {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 3, 'pos': 1, 'cap': -4} 0.884 15s
+MouseTATA-shuf GraphTM-thr {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 6, 'pos': 1, 'cap': -4} 0.847 18s
+MouseTATA-shuf GraphTM-thr {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 11, 'pos': 1, 'cap': -4} 0.829 27s
+MouseTATA-shuf GraphTM-thr {'C': 500, 'T': 250, 's': 10.0, 'depth': 2, 'mil': 16, 'w': 3, 'pos': 1, 'cap': -4} 0.519 303s
+MouseTATA-shuf GraphTM-thr {'C': 500, 'T': 250, 's': 10.0, 'depth': 2, 'mil': 16, 'w': 6, 'pos': 1, 'cap': -4} 0.551 300s
+MouseTATA-shuf GraphTM 0 0.884 0.836
+MouseTATA-shuf GraphTM 1 0.866 0.825
+MouseTATA-shuf GraphTM 2 0.824 0.814
+MouseTATA-shuf GraphTM 3 0.866 0.843
+MouseTATA-shuf GraphTM 4 0.875 0.834
+MouseTATA-shuf GraphTM-thr 0 0.894 0.845
+MouseTATA-shuf GraphTM-thr 1 0.815 0.758
+MouseTATA-shuf GraphTM-thr 2 0.829 0.832
+MouseTATA-shuf GraphTM-thr 3 0.87 0.841
+MouseTATA-shuf GraphTM-thr 4 0.884 0.847
+HumanNonTATA-shuf GraphTM {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 3, 'pos': 1, 'cap': 0} 0.692 18s
+HumanNonTATA-shuf GraphTM {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 6, 'pos': 1, 'cap': 0} 0.679 20s
+HumanNonTATA-shuf GraphTM {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 11, 'pos': 1, 'cap': 0} 0.696 28s
+HumanNonTATA-shuf GraphTM {'C': 500, 'T': 250, 's': 10.0, 'depth': 2, 'mil': 16, 'w': 3, 'pos': 1, 'cap': 0} 0.517 252s
+HumanNonTATA-shuf GraphTM {'C': 500, 'T': 250, 's': 10.0, 'depth': 2, 'mil': 16, 'w': 6, 'pos': 1, 'cap': 0} 0.542 251s
+HumanNonTATA-shuf GraphTM-thr {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 3, 'pos': 1, 'cap': -4} 0.729 19s
+HumanNonTATA-shuf GraphTM-thr {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 6, 'pos': 1, 'cap': -4} 0.754 23s
+HumanNonTATA-shuf GraphTM-thr {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 11, 'pos': 1, 'cap': -4} 0.696 33s
+HumanNonTATA-shuf GraphTM-thr {'C': 500, 'T': 250, 's': 10.0, 'depth': 2, 'mil': 16, 'w': 3, 'pos': 1, 'cap': -4} 0.525 332s
+HumanNonTATA-shuf GraphTM-thr {'C': 500, 'T': 250, 's': 10.0, 'depth': 2, 'mil': 16, 'w': 6, 'pos': 1, 'cap': -4} 0.546 340s
+HumanNonTATA-shuf GraphTM 0 0.704 0.655
+HumanNonTATA-shuf GraphTM 1 0.733 0.66
+HumanNonTATA-shuf GraphTM 2 0.704 0.66
+HumanNonTATA-shuf GraphTM 3 0.708 0.673
+HumanNonTATA-shuf GraphTM 4 0.713 0.723
+HumanNonTATA-shuf GraphTM-thr 0 0.754 0.725
+HumanNonTATA-shuf GraphTM-thr 1 0.746 0.725
+HumanNonTATA-shuf GraphTM-thr 2 0.787 0.708
+HumanNonTATA-shuf GraphTM-thr 3 0.762 0.708
+HumanNonTATA-shuf GraphTM-thr 4 0.738 0.705

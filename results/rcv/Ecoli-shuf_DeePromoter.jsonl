@@ -1,0 +1,15 @@
+{"dataset": "Ecoli-shuf", "model": "DeePromoter", "rep": 0, "fold": 0, "val": 0.7835820895522388, "epoch": 21, "test": 0.8273809523809523, "train_time_s": 17.455276012420654}
+{"dataset": "Ecoli-shuf", "model": "DeePromoter", "rep": 0, "fold": 1, "val": 0.7985074626865671, "epoch": 27, "test": 0.7410714285714286, "train_time_s": 17.046229362487793}
+{"dataset": "Ecoli-shuf", "model": "DeePromoter", "rep": 0, "fold": 2, "val": 0.8432835820895522, "epoch": 21, "test": 0.7827380952380952, "train_time_s": 18.142000675201416}
+{"dataset": "Ecoli-shuf", "model": "DeePromoter", "rep": 0, "fold": 3, "val": 0.7761194029850746, "epoch": 24, "test": 0.7857142857142857, "train_time_s": 17.7785222530365}
+{"dataset": "Ecoli-shuf", "model": "DeePromoter", "rep": 0, "fold": 4, "val": 0.753731343283582, "epoch": 19, "test": 0.7844311377245509, "train_time_s": 16.987404346466064}
+{"dataset": "Ecoli-shuf", "model": "DeePromoter", "rep": 1, "fold": 0, "val": 0.7761194029850746, "epoch": 14, "test": 0.7529761904761905, "train_time_s": 17.641330003738403}
+{"dataset": "Ecoli-shuf", "model": "DeePromoter", "rep": 1, "fold": 1, "val": 0.835820895522388, "epoch": 18, "test": 0.7470238095238095, "train_time_s": 18.135716915130615}
+{"dataset": "Ecoli-shuf", "model": "DeePromoter", "rep": 1, "fold": 2, "val": 0.8283582089552238, "epoch": 12, "test": 0.7678571428571429, "train_time_s": 17.7109956741333}
+{"dataset": "Ecoli-shuf", "model": "DeePromoter", "rep": 1, "fold": 3, "val": 0.835820895522388, "epoch": 16, "test": 0.7857142857142857, "train_time_s": 17.730061531066895}
+{"dataset": "Ecoli-shuf", "model": "DeePromoter", "rep": 1, "fold": 4, "val": 0.8134328358208955, "epoch": 18, "test": 0.8173652694610778, "train_time_s": 18.8177649974823}
+{"dataset": "Ecoli-shuf", "model": "DeePromoter", "rep": 2, "fold": 0, "val": 0.8059701492537313, "epoch": 16, "test": 0.7708333333333334, "train_time_s": 19.30022621154785}
+{"dataset": "Ecoli-shuf", "model": "DeePromoter", "rep": 2, "fold": 1, "val": 0.8507462686567164, "epoch": 15, "test": 0.8065476190476191, "train_time_s": 18.50261163711548}
+{"dataset": "Ecoli-shuf", "model": "DeePromoter", "rep": 2, "fold": 2, "val": 0.8208955223880597, "epoch": 26, "test": 0.7678571428571429, "train_time_s": 18.528264045715332}
+{"dataset": "Ecoli-shuf", "model": "DeePromoter", "rep": 2, "fold": 3, "val": 0.8283582089552238, "epoch": 16, "test": 0.7827380952380952, "train_time_s": 18.702993154525757}
+{"dataset": "Ecoli-shuf", "model": "DeePromoter", "rep": 2, "fold": 4, "val": 0.8059701492537313, "epoch": 18, "test": 0.7455089820359282, "train_time_s": 18.23323154449463}

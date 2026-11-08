@@ -1,0 +1,15 @@
+{"dataset": "Bsub-native", "model": "PosOH-LR", "rep": 0, "fold": 0, "val": 0.8545454545454545, "feat": "pos", "C": 0.1, "test": 0.8690909090909091, "train_time_s": 0.20609712600708008}
+{"dataset": "Bsub-native", "model": "PosOH-LR", "rep": 0, "fold": 1, "val": 0.8636363636363636, "feat": "pos", "C": 0.1, "test": 0.88, "train_time_s": 0.29515790939331055}
+{"dataset": "Bsub-native", "model": "PosOH-LR", "rep": 0, "fold": 2, "val": 0.8545454545454545, "feat": "pos", "C": 0.1, "test": 0.8690909090909091, "train_time_s": 0.24420928955078125}
+{"dataset": "Bsub-native", "model": "PosOH-LR", "rep": 0, "fold": 3, "val": 0.8909090909090909, "feat": "pos", "C": 0.1, "test": 0.9051094890510949, "train_time_s": 0.20616507530212402}
+{"dataset": "Bsub-native", "model": "PosOH-LR", "rep": 0, "fold": 4, "val": 0.8727272727272727, "feat": "pos", "C": 0.1, "test": 0.8576642335766423, "train_time_s": 0.19574713706970215}
+{"dataset": "Bsub-native", "model": "PosOH-LR", "rep": 1, "fold": 0, "val": 0.8636363636363636, "feat": "pos", "C": 1, "test": 0.88, "train_time_s": 0.25429201126098633}
+{"dataset": "Bsub-native", "model": "PosOH-LR", "rep": 1, "fold": 1, "val": 0.8636363636363636, "feat": "pos", "C": 0.1, "test": 0.8872727272727273, "train_time_s": 0.28187990188598633}
+{"dataset": "Bsub-native", "model": "PosOH-LR", "rep": 1, "fold": 2, "val": 0.8272727272727273, "feat": "pos", "C": 1, "test": 0.8581818181818182, "train_time_s": 0.28693413734436035}
+{"dataset": "Bsub-native", "model": "PosOH-LR", "rep": 1, "fold": 3, "val": 0.8818181818181818, "feat": "pos", "C": 1, "test": 0.8576642335766423, "train_time_s": 0.2594587802886963}
+{"dataset": "Bsub-native", "model": "PosOH-LR", "rep": 1, "fold": 4, "val": 0.8272727272727273, "feat": "pos", "C": 0.01, "test": 0.843065693430657, "train_time_s": 0.2617921829223633}
+{"dataset": "Bsub-native", "model": "PosOH-LR", "rep": 2, "fold": 0, "val": 0.8909090909090909, "feat": "pos", "C": 0.1, "test": 0.8254545454545454, "train_time_s": 0.3427269458770752}
+{"dataset": "Bsub-native", "model": "PosOH-LR", "rep": 2, "fold": 1, "val": 0.8909090909090909, "feat": "pos", "C": 0.1, "test": 0.8945454545454545, "train_time_s": 0.24522852897644043}
+{"dataset": "Bsub-native", "model": "PosOH-LR", "rep": 2, "fold": 2, "val": 0.8909090909090909, "feat": "pos", "C": 0.1, "test": 0.8690909090909091, "train_time_s": 0.1374344825744629}
+{"dataset": "Bsub-native", "model": "PosOH-LR", "rep": 2, "fold": 3, "val": 0.8727272727272727, "feat": "pos", "C": 0.1, "test": 0.8868613138686131, "train_time_s": 0.24926018714904785}
+{"dataset": "Bsub-native", "model": "PosOH-LR", "rep": 2, "fold": 4, "val": 0.9, "feat": "pos", "C": 0.1, "test": 0.8868613138686131, "train_time_s": 0.2629680633544922}

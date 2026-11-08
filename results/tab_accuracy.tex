@@ -1,0 +1,19 @@
+\begin{tabular}{lcccccc}
+\toprule
+Model & MUTAG & PTC & PROTEINS & NCI1 & IMDB-B & IMDB-M \\
+\midrule
+Labels LR & 81.7$\pm$9.0 & 56.5$\pm$6.0 & 72.4$\pm$4.0 & 65.0$\pm$2.7 & 71.8$\pm$4.4 & 50.7$\pm$2.7 \\
+Labels+degree LR & 86.7$\pm$10.0 & 56.2$\pm$6.4 & 73.2$\pm$4.2 & 67.8$\pm$2.4 & 72.5$\pm$4.6 & \textbf{51.1$\pm$2.4} \\
+Labels+degree RF & \textbf{87.8$\pm$9.2} & \textbf{62.4$\pm$4.1} & \textbf{75.3$\pm$5.2} & 75.1$\pm$2.9 & 71.5$\pm$2.6 & 49.7$\pm$5.1 \\
+Labels+degree GBM & \textbf{87.8$\pm$9.6} & 60.3$\pm$6.9 & 74.7$\pm$4.8 & 73.4$\pm$1.9 & 71.2$\pm$2.8 & 49.5$\pm$5.0 \\
+WL-subtree SVM & 85.6$\pm$6.2 & 58.8$\pm$8.2 & 73.2$\pm$4.3 & \textbf{84.3$\pm$2.1} & 70.5$\pm$3.8 & 50.6$\pm$3.2 \\
+GCN, tuned & 75.0$\pm$10.9 & 58.2$\pm$6.4 & 74.2$\pm$5.7 & 73.4$\pm$1.3 & \textbf{73.1$\pm$4.7} & 50.5$\pm$3.6 \\
+GraphSAGE, tuned & 75.0$\pm$13.4 & 57.9$\pm$5.6 & 73.6$\pm$4.6 & 74.8$\pm$2.2 & 71.0$\pm$3.5 & 49.3$\pm$3.6 \\
+GIN, tuned & 81.7$\pm$9.6 & 54.4$\pm$8.0 & 75.1$\pm$4.9 & 74.5$\pm$2.5 & 72.8$\pm$4.9 & 50.3$\pm$2.8 \\
+Best GNN on validation & 81.7$\pm$9.6 & 55.0$\pm$7.9 & 74.7$\pm$5.6 & 74.1$\pm$2.5 & 72.9$\pm$5.3 & 50.3$\pm$2.9 \\
+\midrule
+GraphTM (published readout) & 75.6$\pm$11.7 & 59.4$\pm$8.0 & 64.3$\pm$4.9 & 59.7$\pm$3.4 & 66.9$\pm$4.2 & 45.3$\pm$6.0 \\
+GraphTM-thr, $m=4$ (4-bit counter) & 79.4$\pm$9.3 & 55.9$\pm$7.2 & 72.0$\pm$3.7 & 64.4$\pm$2.5 & 69.1$\pm$4.9 & 46.1$\pm$4.2 \\
+GraphTM-thr, $m=6$ (ours, 3 seeds) & 82.8$\pm$8.8 & 55.6$\pm$5.8 & 71.6$\pm$4.6 & 64.4$\pm$2.5 & 70.5$\pm$3.2 & 47.4$\pm$2.8 \\
+\bottomrule
+\end{tabular}

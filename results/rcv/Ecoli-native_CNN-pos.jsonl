@@ -1,0 +1,15 @@
+{"dataset": "Ecoli-native", "model": "CNN-pos", "rep": 0, "fold": 0, "val": 0.9283387622149837, "epoch": 54, "restarts": 0, "test": 0.9322916666666666, "train_time_s": 24.128260850906372}
+{"dataset": "Ecoli-native", "model": "CNN-pos", "rep": 0, "fold": 1, "val": 0.9413680781758957, "epoch": 37, "restarts": 0, "test": 0.94140625, "train_time_s": 22.81167769432068}
+{"dataset": "Ecoli-native", "model": "CNN-pos", "rep": 0, "fold": 2, "val": 0.9543973941368078, "epoch": 28, "restarts": 0, "test": 0.9127604166666666, "train_time_s": 23.87862467765808}
+{"dataset": "Ecoli-native", "model": "CNN-pos", "rep": 0, "fold": 3, "val": 0.9413680781758957, "epoch": 26, "restarts": 0, "test": 0.9270833333333334, "train_time_s": 23.439879655838013}
+{"dataset": "Ecoli-native", "model": "CNN-pos", "rep": 0, "fold": 4, "val": 0.9446254071661238, "epoch": 18, "restarts": 0, "test": 0.9269882659713168, "train_time_s": 25.401899814605713}
+{"dataset": "Ecoli-native", "model": "CNN-pos", "rep": 1, "fold": 0, "val": 0.9348534201954397, "epoch": 35, "restarts": 0, "test": 0.9557291666666666, "train_time_s": 25.21994662284851}
+{"dataset": "Ecoli-native", "model": "CNN-pos", "rep": 1, "fold": 1, "val": 0.9283387622149837, "epoch": 19, "restarts": 0, "test": 0.8997395833333334, "train_time_s": 26.906426429748535}
+{"dataset": "Ecoli-native", "model": "CNN-pos", "rep": 1, "fold": 2, "val": 0.9381107491856677, "epoch": 50, "restarts": 0, "test": 0.9361979166666666, "train_time_s": 25.534938097000122}
+{"dataset": "Ecoli-native", "model": "CNN-pos", "rep": 1, "fold": 3, "val": 0.9250814332247557, "epoch": 29, "restarts": 0, "test": 0.9270833333333334, "train_time_s": 25.178629159927368}
+{"dataset": "Ecoli-native", "model": "CNN-pos", "rep": 1, "fold": 4, "val": 0.9381107491856677, "epoch": 45, "restarts": 0, "test": 0.9322033898305084, "train_time_s": 28.77742600440979}
+{"dataset": "Ecoli-native", "model": "CNN-pos", "rep": 2, "fold": 0, "val": 0.9413680781758957, "epoch": 39, "restarts": 0, "test": 0.9231770833333334, "train_time_s": 27.221696376800537}
+{"dataset": "Ecoli-native", "model": "CNN-pos", "rep": 2, "fold": 1, "val": 0.9674267100977199, "epoch": 13, "restarts": 0, "test": 0.9205729166666666, "train_time_s": 27.15983486175537}
+{"dataset": "Ecoli-native", "model": "CNN-pos", "rep": 2, "fold": 2, "val": 0.9283387622149837, "epoch": 28, "restarts": 0, "test": 0.93359375, "train_time_s": 26.081043481826782}
+{"dataset": "Ecoli-native", "model": "CNN-pos", "rep": 2, "fold": 3, "val": 0.9413680781758957, "epoch": 23, "restarts": 0, "test": 0.9244791666666666, "train_time_s": 26.16715955734253}
+{"dataset": "Ecoli-native", "model": "CNN-pos", "rep": 2, "fold": 4, "val": 0.9576547231270358, "epoch": 47, "restarts": 0, "test": 0.9361147327249022, "train_time_s": 25.020445585250854}

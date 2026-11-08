@@ -1,0 +1,63 @@
+EVAL MUTAG {"C": 500, "T": 250, "deg": 4, "depth": 1, "mil": 16, "s": 10.0}
+MUTAG GraphTM 0 0.8235294117647058 0.8888888888888888
+MUTAG GraphTM 1 0.8235294117647058 0.7222222222222222
+MUTAG GraphTM 2 0.9411764705882353 0.8333333333333334
+MUTAG GraphTM 3 0.8823529411764706 0.7777777777777778
+MUTAG GraphTM 4 0.8823529411764706 0.7777777777777778
+MUTAG GraphTM 5 0.7058823529411765 0.5
+MUTAG GraphTM 6 0.7058823529411765 0.6111111111111112
+MUTAG GraphTM 7 0.9411764705882353 0.7222222222222222
+MUTAG GraphTM 8 0.8333333333333334 0.8333333333333334
+MUTAG GraphTM 9 0.9411764705882353 0.8888888888888888
+EVAL PTC {"C": 500, "T": 250, "deg": 0, "depth": 1, "mil": 16, "s": 10.0}
+Traceback (most recent call last):
+  File "./bench/run_gtm.py", line 86, in <module>
+    r = train_eval(graphs, y, V, tr, va, te, cfg, epochs, seed=f)
+  File "./bench/run_gtm.py", line 39, in train_eval
+    inc = tm.include_counts()
+  File "./cpugtm/cpu_tm.py", line 438, in include_counts
+    layer0 = np.unpackbits(self.ta_state[:, :, -1].view(np.uint8), axis=1, bitorder='little')[:, :self.n_literals].sum(1)
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+ValueError: To change to a dtype of a different size, the last axis must be contiguous
+EVAL IMDBBINARY {"C": 500, "T": 250, "deg": 0, "depth": 2, "mil": 16, "s": 10.0}
+Traceback (most recent call last):
+  File "./bench/run_gtm.py", line 86, in <module>
+    r = train_eval(graphs, y, V, tr, va, te, cfg, epochs, seed=f)
+  File "./bench/run_gtm.py", line 39, in train_eval
+    inc = tm.include_counts()
+  File "./cpugtm/cpu_tm.py", line 438, in include_counts
+    layer0 = np.unpackbits(self.ta_state[:, :, -1].view(np.uint8), axis=1, bitorder='little')[:, :self.n_literals].sum(1)
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+ValueError: To change to a dtype of a different size, the last axis must be contiguous
+EVAL IMDBMULTI {"C": 500, "T": 250, "deg": 0, "depth": 1, "mil": 16, "s": 20.0}
+Traceback (most recent call last):
+  File "./bench/run_gtm.py", line 86, in <module>
+    r = train_eval(graphs, y, V, tr, va, te, cfg, epochs, seed=f)
+  File "./bench/run_gtm.py", line 39, in train_eval
+    inc = tm.include_counts()
+  File "./cpugtm/cpu_tm.py", line 438, in include_counts
+    layer0 = np.unpackbits(self.ta_state[:, :, -1].view(np.uint8), axis=1, bitorder='little')[:, :self.n_literals].sum(1)
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+ValueError: To change to a dtype of a different size, the last axis must be contiguous
+PROTEINS {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'deg': 0} [0.66  0.683]
+PROTEINS {'C': 500, 'T': 250, 's': 10.0, 'depth': 2, 'mil': 16, 'deg': 0} [0.66  0.634]
+PROTEINS {'C': 500, 'T': 250, 's': 10.0, 'depth': 3, 'mil': 16, 'deg': 0} [0.61  0.673]
+PROTEINS {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'deg': 4} [0.67  0.663]
+PROTEINS {'C': 500, 'T': 250, 's': 10.0, 'depth': 2, 'mil': 16, 'deg': 4} [0.67  0.663]
+PROTEINS {'C': 500, 'T': 250, 's': 10.0, 'depth': 3, 'mil': 16, 'deg': 4} [0.62  0.594]
+EVAL PROTEINS {"C": 500, "T": 250, "deg": 0, "depth": 1, "mil": 16, "s": 10.0}
+PROTEINS GraphTM 0 0.66 0.6306306306306306
+PROTEINS GraphTM 1 0.6831683168316832 0.6756756756756757
+PROTEINS GraphTM 2 0.64 0.6036036036036037
+PROTEINS GraphTM 3 0.6336633663366337 0.6846846846846847
+PROTEINS GraphTM 4 0.67 0.5855855855855856
+PROTEINS GraphTM 5 0.66 0.5585585585585585
+PROTEINS GraphTM 6 0.69 0.7297297297297297
+PROTEINS GraphTM 7 0.64 0.6666666666666666
+PROTEINS GraphTM 8 0.6534653465346535 0.6666666666666666
+PROTEINS GraphTM 9 0.68 0.6306306306306306
+NCI1 {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'deg': 0} [0.532 0.551]
+NCI1 {'C': 500, 'T': 250, 's': 10.0, 'depth': 2, 'mil': 16, 'deg': 0} [0.605 0.586]
+NCI1 {'C': 500, 'T': 250, 's': 10.0, 'depth': 3, 'mil': 16, 'deg': 0} [0.549 0.538]
+NCI1 {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'deg': 4} [0.562 0.578]
+NCI1 {'C': 500, 'T': 250, 's': 10.0, 'depth': 2, 'mil': 16, 'deg': 4} [0.597 0.632]

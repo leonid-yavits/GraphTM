@@ -1,0 +1,49 @@
+{
+ "Synth-spacing": [
+  "Comp-LR",
+  "PosOH-LR",
+  "CNN",
+  "GraphTM"
+ ],
+ "Ecoli-shuf": [
+  "Comp-LR",
+  "kmer-LR",
+  "CNN-pos",
+  "DeePromoter",
+  "GraphTM"
+ ],
+ "MouseTATA-shuf": [
+  "Comp-LR",
+  "PosOH-LR",
+  "CNN-pos",
+  "DeePromoter"
+ ],
+ "HumanNonTATA-shuf": [
+  "Comp-LR",
+  "kmer-LR",
+  "gkm-LR",
+  "PosOH-LR"
+ ],
+ "Ecoli-native": [
+  "Comp-LR",
+  "kmer-LR",
+  "gkm-LR",
+  "PosOH-LR",
+  "DeePromoter"
+ ],
+ "Bsub-native": [
+  "Comp-LR",
+  "kmer-LR",
+  "gkm-LR",
+  "PosOH-LR",
+  "CNN-pos",
+  "DeePromoter",
+  "GraphTM"
+ ],
+ "MouseTATA-native": [
+  "Comp-LR",
+  "PosOH-LR",
+  "CNN-pos",
+  "DeePromoter"
+ ]
+}

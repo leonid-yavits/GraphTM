@@ -1,0 +1,15 @@
+{"dataset": "MouseTATA-shuf", "model": "DeePromoter", "rep": 0, "fold": 0, "val": 0.9212962962962963, "epoch": 18, "test": 0.9372693726937269, "train_time_s": 63.747031688690186}
+{"dataset": "MouseTATA-shuf", "model": "DeePromoter", "rep": 0, "fold": 1, "val": 0.9675925925925926, "epoch": 29, "test": 0.9391143911439115, "train_time_s": 58.77356505393982}
+{"dataset": "MouseTATA-shuf", "model": "DeePromoter", "rep": 0, "fold": 2, "val": 0.9444444444444444, "epoch": 21, "test": 0.9428044280442804, "train_time_s": 58.56509804725647}
+{"dataset": "MouseTATA-shuf", "model": "DeePromoter", "rep": 0, "fold": 3, "val": 0.9537037037037037, "epoch": 14, "test": 0.922509225092251, "train_time_s": 57.71867895126343}
+{"dataset": "MouseTATA-shuf", "model": "DeePromoter", "rep": 0, "fold": 4, "val": 0.9675925925925926, "epoch": 24, "test": 0.9462962962962963, "train_time_s": 58.10534334182739}
+{"dataset": "MouseTATA-shuf", "model": "DeePromoter", "rep": 1, "fold": 0, "val": 0.9398148148148148, "epoch": 28, "test": 0.9464944649446494, "train_time_s": 58.64951157569885}
+{"dataset": "MouseTATA-shuf", "model": "DeePromoter", "rep": 1, "fold": 1, "val": 0.9629629629629629, "epoch": 23, "test": 0.9501845018450185, "train_time_s": 62.131415605545044}
+{"dataset": "MouseTATA-shuf", "model": "DeePromoter", "rep": 1, "fold": 2, "val": 0.9444444444444444, "epoch": 28, "test": 0.9354243542435424, "train_time_s": 61.097649335861206}
+{"dataset": "MouseTATA-shuf", "model": "DeePromoter", "rep": 1, "fold": 3, "val": 0.9305555555555556, "epoch": 18, "test": 0.9428044280442804, "train_time_s": 61.53353571891785}
+{"dataset": "MouseTATA-shuf", "model": "DeePromoter", "rep": 1, "fold": 4, "val": 0.9212962962962963, "epoch": 20, "test": 0.9462962962962963, "train_time_s": 61.05935740470886}
+{"dataset": "MouseTATA-shuf", "model": "DeePromoter", "rep": 2, "fold": 0, "val": 0.9675925925925926, "epoch": 23, "test": 0.959409594095941, "train_time_s": 62.10218048095703}
+{"dataset": "MouseTATA-shuf", "model": "DeePromoter", "rep": 2, "fold": 1, "val": 0.9537037037037037, "epoch": 13, "test": 0.9538745387453874, "train_time_s": 62.30246925354004}
+{"dataset": "MouseTATA-shuf", "model": "DeePromoter", "rep": 2, "fold": 2, "val": 0.9490740740740741, "epoch": 28, "test": 0.9428044280442804, "train_time_s": 60.8240921497345}
+{"dataset": "MouseTATA-shuf", "model": "DeePromoter", "rep": 2, "fold": 3, "val": 0.9490740740740741, "epoch": 25, "test": 0.9446494464944649, "train_time_s": 63.75687122344971}
+{"dataset": "MouseTATA-shuf", "model": "DeePromoter", "rep": 2, "fold": 4, "val": 0.9444444444444444, "epoch": 21, "test": 0.9481481481481482, "train_time_s": 59.91888380050659}

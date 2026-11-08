@@ -1,0 +1,15 @@
+{"dataset": "MouseTATA-shuf", "model": "CNN", "rep": 0, "fold": 0, "val": 0.8425925925925926, "epoch": 20, "test": 0.8523985239852399, "train_time_s": 30.869235515594482}
+{"dataset": "MouseTATA-shuf", "model": "CNN", "rep": 0, "fold": 1, "val": 0.8287037037037037, "epoch": 28, "test": 0.8302583025830258, "train_time_s": 30.144112825393677}
+{"dataset": "MouseTATA-shuf", "model": "CNN", "rep": 0, "fold": 2, "val": 0.8287037037037037, "epoch": 59, "test": 0.7859778597785978, "train_time_s": 27.874504804611206}
+{"dataset": "MouseTATA-shuf", "model": "CNN", "rep": 0, "fold": 3, "val": 0.8101851851851852, "epoch": 18, "test": 0.7878228782287823, "train_time_s": 29.762024879455566}
+{"dataset": "MouseTATA-shuf", "model": "CNN", "rep": 0, "fold": 4, "val": 0.8379629629629629, "epoch": 17, "test": 0.7851851851851852, "train_time_s": 30.621531009674072}
+{"dataset": "MouseTATA-shuf", "model": "CNN", "rep": 1, "fold": 0, "val": 0.8287037037037037, "epoch": 29, "test": 0.7896678966789668, "train_time_s": 29.832390069961548}
+{"dataset": "MouseTATA-shuf", "model": "CNN", "rep": 1, "fold": 1, "val": 0.8425925925925926, "epoch": 28, "test": 0.8118081180811808, "train_time_s": 28.849071502685547}
+{"dataset": "MouseTATA-shuf", "model": "CNN", "rep": 1, "fold": 2, "val": 0.8796296296296297, "epoch": 37, "test": 0.7952029520295203, "train_time_s": 28.880452394485474}
+{"dataset": "MouseTATA-shuf", "model": "CNN", "rep": 1, "fold": 3, "val": 0.7962962962962963, "epoch": 29, "test": 0.8228782287822878, "train_time_s": 28.065726041793823}
+{"dataset": "MouseTATA-shuf", "model": "CNN", "rep": 1, "fold": 4, "val": 0.875, "epoch": 30, "test": 0.812962962962963, "train_time_s": 30.10519528388977}
+{"dataset": "MouseTATA-shuf", "model": "CNN", "rep": 2, "fold": 0, "val": 0.8240740740740741, "epoch": 22, "test": 0.8394833948339483, "train_time_s": 29.78450918197632}
+{"dataset": "MouseTATA-shuf", "model": "CNN", "rep": 2, "fold": 1, "val": 0.8425925925925926, "epoch": 15, "test": 0.8210332103321033, "train_time_s": 28.51704454421997}
+{"dataset": "MouseTATA-shuf", "model": "CNN", "rep": 2, "fold": 2, "val": 0.8611111111111112, "epoch": 26, "test": 0.7804428044280443, "train_time_s": 28.6246817111969}
+{"dataset": "MouseTATA-shuf", "model": "CNN", "rep": 2, "fold": 3, "val": 0.8287037037037037, "epoch": 17, "test": 0.7988929889298892, "train_time_s": 29.203227281570435}
+{"dataset": "MouseTATA-shuf", "model": "CNN", "rep": 2, "fold": 4, "val": 0.8101851851851852, "epoch": 42, "test": 0.8277777777777777, "train_time_s": 28.55937647819519}

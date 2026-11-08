@@ -1,0 +1,230 @@
+{"dataset": "Ecoli-shuf", "model": "Comp-LR", "fold": 0, "val": 0.5597014925373134, "test": 0.45535714285714285, "params": 5, "train_time_s": 0.027225971221923828, "model_bits": 160}
+{"dataset": "Ecoli-shuf", "model": "Comp-LR", "fold": 1, "val": 0.5597014925373134, "test": 0.45535714285714285, "params": 5, "train_time_s": 0.0226290225982666, "model_bits": 160}
+{"dataset": "Ecoli-shuf", "model": "Comp-LR", "fold": 2, "val": 0.5597014925373134, "test": 0.49107142857142855, "params": 5, "train_time_s": 0.025295257568359375, "model_bits": 160}
+{"dataset": "Ecoli-shuf", "model": "Comp-LR", "fold": 3, "val": 0.4701492537313433, "test": 0.4626865671641791, "params": 5, "train_time_s": 0.017211437225341797, "model_bits": 160}
+{"dataset": "Ecoli-shuf", "model": "Comp-LR", "fold": 4, "val": 0.48507462686567165, "test": 0.43283582089552236, "params": 5, "train_time_s": 0.024465084075927734, "model_bits": 160}
+{"dataset": "Ecoli-shuf", "model": "kmer-LR", "fold": 0, "val": 0.7388059701492538, "test": 0.7113095238095238, "k": 4, "params": 257, "train_time_s": 0.5829241275787354, "model_bits": 8224}
+{"dataset": "Ecoli-shuf", "model": "kmer-LR", "fold": 1, "val": 0.7089552238805971, "test": 0.7291666666666666, "k": 5, "params": 1025, "train_time_s": 0.5143783092498779, "model_bits": 32800}
+{"dataset": "Ecoli-shuf", "model": "kmer-LR", "fold": 2, "val": 0.753731343283582, "test": 0.7023809523809523, "k": 4, "params": 257, "train_time_s": 0.5913927555084229, "model_bits": 8224}
+{"dataset": "Ecoli-shuf", "model": "kmer-LR", "fold": 3, "val": 0.7238805970149254, "test": 0.6388059701492538, "k": 5, "params": 1025, "train_time_s": 0.6352393627166748, "model_bits": 32800}
+{"dataset": "Ecoli-shuf", "model": "kmer-LR", "fold": 4, "val": 0.7388059701492538, "test": 0.6358208955223881, "k": 6, "params": 4097, "train_time_s": 0.5939483642578125, "model_bits": 131104}
+{"dataset": "Ecoli-shuf", "model": "PosOH-LR", "fold": 0, "val": 0.6865671641791045, "test": 0.6398809523809523, "params": 325, "train_time_s": 0.046597957611083984, "model_bits": 10400}
+{"dataset": "Ecoli-shuf", "model": "PosOH-LR", "fold": 1, "val": 0.7014925373134329, "test": 0.6428571428571429, "params": 325, "train_time_s": 0.04564499855041504, "model_bits": 10400}
+{"dataset": "Ecoli-shuf", "model": "PosOH-LR", "fold": 2, "val": 0.6343283582089553, "test": 0.6994047619047619, "params": 325, "train_time_s": 0.04468894004821777, "model_bits": 10400}
+{"dataset": "Ecoli-shuf", "model": "PosOH-LR", "fold": 3, "val": 0.7313432835820896, "test": 0.6835820895522388, "params": 325, "train_time_s": 0.03525590896606445, "model_bits": 10400}
+{"dataset": "Ecoli-shuf", "model": "PosOH-LR", "fold": 4, "val": 0.7014925373134329, "test": 0.7104477611940299, "params": 325, "train_time_s": 0.04387378692626953, "model_bits": 10400}
+{"dataset": "Ecoli-shuf", "model": "CNN", "fold": 0, "val": 0.746268656716418, "test": 0.6398809523809523, "epoch": 35, "params": 5282, "train_time_s": 20.546034812927246, "model_bits": 169024}
+{"dataset": "Ecoli-shuf", "model": "CNN", "fold": 1, "val": 0.7089552238805971, "test": 0.6845238095238095, "epoch": 19, "params": 5282, "train_time_s": 6.146321058273315, "model_bits": 169024}
+{"dataset": "Ecoli-shuf", "model": "CNN", "fold": 2, "val": 0.7388059701492538, "test": 0.6875, "epoch": 19, "params": 5282, "train_time_s": 5.735402584075928, "model_bits": 169024}
+{"dataset": "Ecoli-shuf", "model": "CNN", "fold": 3, "val": 0.746268656716418, "test": 0.6776119402985075, "epoch": 54, "params": 5282, "train_time_s": 6.116355895996094, "model_bits": 169024}
+{"dataset": "Ecoli-shuf", "model": "CNN", "fold": 4, "val": 0.7985074626865671, "test": 0.7074626865671642, "epoch": 34, "params": 5282, "train_time_s": 5.457897901535034, "model_bits": 169024}
+{"dataset": "Synth-spacing", "model": "Comp-LR", "fold": 0, "val": 0.5166666666666667, "test": 0.5, "params": 5, "train_time_s": 0.019428491592407227, "model_bits": 160}
+{"dataset": "Synth-spacing", "model": "Comp-LR", "fold": 1, "val": 0.4666666666666667, "test": 0.495, "params": 5, "train_time_s": 0.024647235870361328, "model_bits": 160}
+{"dataset": "Synth-spacing", "model": "Comp-LR", "fold": 2, "val": 0.44583333333333336, "test": 0.495, "params": 5, "train_time_s": 0.033284902572631836, "model_bits": 160}
+{"dataset": "Synth-spacing", "model": "Comp-LR", "fold": 3, "val": 0.5166666666666667, "test": 0.49166666666666664, "params": 5, "train_time_s": 0.014209270477294922, "model_bits": 160}
+{"dataset": "Synth-spacing", "model": "Comp-LR", "fold": 4, "val": 0.525, "test": 0.49666666666666665, "params": 5, "train_time_s": 0.028072357177734375, "model_bits": 160}
+{"dataset": "Synth-spacing", "model": "kmer-LR", "fold": 0, "val": 0.5416666666666666, "test": 0.5233333333333333, "k": 5, "params": 1025, "train_time_s": 1.1922659873962402, "model_bits": 32800}
+{"dataset": "Synth-spacing", "model": "kmer-LR", "fold": 1, "val": 0.525, "test": 0.515, "k": 5, "params": 1025, "train_time_s": 1.2453927993774414, "model_bits": 32800}
+{"dataset": "Synth-spacing", "model": "kmer-LR", "fold": 2, "val": 0.525, "test": 0.51, "k": 3, "params": 65, "train_time_s": 1.0869641304016113, "model_bits": 2080}
+{"dataset": "Synth-spacing", "model": "kmer-LR", "fold": 3, "val": 0.5458333333333333, "test": 0.4716666666666667, "k": 5, "params": 1025, "train_time_s": 1.0833404064178467, "model_bits": 32800}
+{"dataset": "Synth-spacing", "model": "kmer-LR", "fold": 4, "val": 0.5666666666666667, "test": 0.47333333333333333, "k": 6, "params": 4097, "train_time_s": 0.9869005680084229, "model_bits": 131104}
+{"dataset": "Synth-spacing", "model": "PosOH-LR", "fold": 0, "val": 0.575, "test": 0.5266666666666666, "params": 401, "train_time_s": 0.0384669303894043, "model_bits": 12832}
+{"dataset": "Synth-spacing", "model": "PosOH-LR", "fold": 1, "val": 0.5625, "test": 0.49833333333333335, "params": 401, "train_time_s": 0.037447452545166016, "model_bits": 12832}
+{"dataset": "Synth-spacing", "model": "PosOH-LR", "fold": 2, "val": 0.4791666666666667, "test": 0.5033333333333333, "params": 401, "train_time_s": 0.04551100730895996, "model_bits": 12832}
+{"dataset": "Synth-spacing", "model": "PosOH-LR", "fold": 3, "val": 0.5333333333333333, "test": 0.49666666666666665, "params": 401, "train_time_s": 0.038846492767333984, "model_bits": 12832}
+{"dataset": "Synth-spacing", "model": "PosOH-LR", "fold": 4, "val": 0.5708333333333333, "test": 0.5033333333333333, "params": 401, "train_time_s": 0.04048323631286621, "model_bits": 12832}
+{"dataset": "Synth-spacing", "model": "CNN", "fold": 0, "val": 0.5916666666666667, "test": 0.5833333333333334, "epoch": 23, "params": 5282, "train_time_s": 11.826108932495117, "model_bits": 169024}
+{"dataset": "Synth-spacing", "model": "CNN", "fold": 1, "val": 0.625, "test": 0.5233333333333333, "epoch": 35, "params": 5282, "train_time_s": 12.279184341430664, "model_bits": 169024}
+{"dataset": "Synth-spacing", "model": "CNN", "fold": 2, "val": 0.5958333333333333, "test": 0.5, "epoch": 58, "params": 5282, "train_time_s": 11.192306995391846, "model_bits": 169024}
+{"dataset": "Synth-spacing", "model": "CNN", "fold": 3, "val": 0.5958333333333333, "test": 0.5166666666666667, "epoch": 56, "params": 5282, "train_time_s": 12.018746852874756, "model_bits": 169024}
+{"dataset": "Synth-spacing", "model": "CNN", "fold": 4, "val": 0.5666666666666667, "test": 0.5133333333333333, "epoch": 6, "params": 5282, "train_time_s": 11.154738187789917, "model_bits": 169024}
+{"dataset": "Synth-spacing", "model": "GIN", "fold": 0, "val": 0.5625, "test": 0.48, "epoch": 33, "params": 30994, "train_time_s": 125.81459045410156, "model_bits": 991808}
+{"dataset": "Synth-spacing", "model": "GIN", "fold": 1, "val": 0.5583333333333333, "test": 0.49, "epoch": 15, "params": 30994, "train_time_s": 181.7037959098816, "model_bits": 991808}
+{"dataset": "Synth-spacing", "model": "GIN", "fold": 2, "val": 0.5583333333333333, "test": 0.5116666666666667, "epoch": 5, "params": 30994, "train_time_s": 196.65267300605774, "model_bits": 991808}
+{"dataset": "Synth-spacing", "model": "CNN24", "fold": 0, "val": 0.9958333333333333, "test": 0.9916666666666667, "epoch": 8, "params": 8354, "train_time_s": 23.56148624420166, "model_bits": 267328}
+{"dataset": "Synth-spacing", "model": "CNN24", "fold": 1, "val": 1.0, "test": 0.9933333333333333, "epoch": 9, "params": 8354, "train_time_s": 20.723985195159912, "model_bits": 267328}
+{"dataset": "Synth-spacing", "model": "CNN24", "fold": 2, "val": 0.9958333333333333, "test": 0.995, "epoch": 53, "params": 8354, "train_time_s": 20.718079090118408, "model_bits": 267328}
+{"dataset": "Synth-spacing", "model": "CNN24", "fold": 3, "val": 1.0, "test": 0.9966666666666667, "epoch": 8, "params": 8354, "train_time_s": 20.60897135734558, "model_bits": 267328}
+{"dataset": "Synth-spacing", "model": "CNN24", "fold": 4, "val": 0.9958333333333333, "test": 0.9966666666666667, "epoch": 9, "params": 8354, "train_time_s": 19.81506872177124, "model_bits": 267328}
+{"dataset": "Ecoli-shuf", "model": "CNN24", "fold": 0, "val": 0.6940298507462687, "test": 0.6190476190476191, "epoch": 37, "params": 8354, "train_time_s": 9.629379510879517, "model_bits": 267328}
+{"dataset": "Ecoli-shuf", "model": "CNN24", "fold": 1, "val": 0.6791044776119403, "test": 0.6726190476190477, "epoch": 13, "params": 8354, "train_time_s": 9.436686754226685, "model_bits": 267328}
+{"dataset": "Ecoli-shuf", "model": "CNN24", "fold": 2, "val": 0.7164179104477612, "test": 0.6755952380952381, "epoch": 37, "params": 8354, "train_time_s": 9.049316883087158, "model_bits": 267328}
+{"dataset": "Ecoli-shuf", "model": "CNN24", "fold": 3, "val": 0.6865671641791045, "test": 0.6567164179104478, "epoch": 14, "params": 8354, "train_time_s": 9.179931879043579, "model_bits": 267328}
+{"dataset": "Ecoli-shuf", "model": "CNN24", "fold": 4, "val": 0.7388059701492538, "test": 0.6358208955223881, "epoch": 15, "params": 8354, "train_time_s": 9.202049970626831, "model_bits": 267328}
+{"dataset": "Ecoli-native", "model": "Comp-LR", "fold": 0, "val": 0.8794788273615635, "test": 0.8736979166666666, "params": 5, "train_time_s": 0.06575441360473633, "model_bits": 160}
+{"dataset": "Ecoli-native", "model": "Comp-LR", "fold": 1, "val": 0.8631921824104235, "test": 0.8919270833333334, "params": 5, "train_time_s": 0.045223236083984375, "model_bits": 160}
+{"dataset": "Ecoli-native", "model": "Comp-LR", "fold": 2, "val": 0.8827361563517915, "test": 0.8567708333333334, "params": 5, "train_time_s": 0.07966184616088867, "model_bits": 160}
+{"dataset": "Ecoli-native", "model": "Comp-LR", "fold": 3, "val": 0.8534201954397395, "test": 0.8697916666666666, "params": 5, "train_time_s": 0.042261600494384766, "model_bits": 160}
+{"dataset": "Ecoli-native", "model": "Comp-LR", "fold": 4, "val": 0.8664495114006515, "test": 0.877444589308996, "params": 5, "train_time_s": 0.0303342342376709, "model_bits": 160}
+{"dataset": "Ecoli-native", "model": "kmer-LR", "fold": 0, "val": 0.9511400651465798, "test": 0.9244791666666666, "k": 6, "params": 4097, "train_time_s": 1.3284423351287842, "model_bits": 131104}
+{"dataset": "Ecoli-native", "model": "kmer-LR", "fold": 1, "val": 0.9283387622149837, "test": 0.9153645833333334, "k": 4, "params": 257, "train_time_s": 1.4455013275146484, "model_bits": 8224}
+{"dataset": "Ecoli-native", "model": "kmer-LR", "fold": 2, "val": 0.9283387622149837, "test": 0.8880208333333334, "k": 6, "params": 4097, "train_time_s": 1.445655107498169, "model_bits": 131104}
+{"dataset": "Ecoli-native", "model": "kmer-LR", "fold": 3, "val": 0.9218241042345277, "test": 0.9231770833333334, "k": 6, "params": 4097, "train_time_s": 1.5385029315948486, "model_bits": 131104}
+{"dataset": "Ecoli-native", "model": "kmer-LR", "fold": 4, "val": 0.9413680781758957, "test": 0.9452411994784876, "k": 6, "params": 4097, "train_time_s": 1.4278349876403809, "model_bits": 131104}
+{"dataset": "Ecoli-native", "model": "PosOH-LR", "fold": 0, "val": 0.8892508143322475, "test": 0.890625, "params": 325, "train_time_s": 0.1039438247680664, "model_bits": 10400}
+{"dataset": "Ecoli-native", "model": "PosOH-LR", "fold": 1, "val": 0.9120521172638436, "test": 0.890625, "params": 325, "train_time_s": 0.11607146263122559, "model_bits": 10400}
+{"dataset": "Ecoli-native", "model": "PosOH-LR", "fold": 2, "val": 0.9022801302931596, "test": 0.8802083333333334, "params": 325, "train_time_s": 0.13416528701782227, "model_bits": 10400}
+{"dataset": "Ecoli-native", "model": "PosOH-LR", "fold": 3, "val": 0.8990228013029316, "test": 0.890625, "params": 325, "train_time_s": 0.14925909042358398, "model_bits": 10400}
+{"dataset": "Ecoli-native", "model": "PosOH-LR", "fold": 4, "val": 0.8957654723127035, "test": 0.8839634941329857, "params": 325, "train_time_s": 0.12881183624267578, "model_bits": 10400}
+{"dataset": "Ecoli-native", "model": "CNN", "fold": 0, "val": 0.9250814332247557, "test": 0.91015625, "epoch": 30, "params": 5282, "train_time_s": 20.027547597885132, "model_bits": 169024}
+{"dataset": "Ecoli-native", "model": "CNN", "fold": 1, "val": 0.9413680781758957, "test": 0.91796875, "epoch": 54, "params": 5282, "train_time_s": 18.767942667007446, "model_bits": 169024}
+{"dataset": "Ecoli-native", "model": "CNN", "fold": 2, "val": 0.9381107491856677, "test": 0.9088541666666666, "epoch": 44, "params": 5282, "train_time_s": 20.43756341934204, "model_bits": 169024}
+{"dataset": "Ecoli-native", "model": "CNN", "fold": 3, "val": 0.9283387622149837, "test": 0.9361979166666666, "epoch": 56, "params": 5282, "train_time_s": 20.97494101524353, "model_bits": 169024}
+{"dataset": "Ecoli-native", "model": "CNN", "fold": 4, "val": 0.9511400651465798, "test": 0.9335071707953064, "epoch": 37, "params": 5282, "train_time_s": 20.895760536193848, "model_bits": 169024}
+{"dataset": "Ecoli-native", "model": "CNN24", "fold": 0, "val": 0.9185667752442996, "test": 0.9140625, "epoch": 15, "params": 8354, "train_time_s": 22.97102379798889, "model_bits": 267328}
+{"dataset": "Ecoli-native", "model": "CNN24", "fold": 1, "val": 0.9511400651465798, "test": 0.9205729166666666, "epoch": 43, "params": 8354, "train_time_s": 22.85553503036499, "model_bits": 267328}
+{"dataset": "Ecoli-native", "model": "CNN24", "fold": 2, "val": 0.9381107491856677, "test": 0.8984375, "epoch": 26, "params": 8354, "train_time_s": 22.178488731384277, "model_bits": 267328}
+{"dataset": "Ecoli-native", "model": "CNN24", "fold": 3, "val": 0.9381107491856677, "test": 0.91796875, "epoch": 51, "params": 8354, "train_time_s": 22.531910181045532, "model_bits": 267328}
+{"dataset": "Ecoli-native", "model": "CNN24", "fold": 4, "val": 0.9478827361563518, "test": 0.9139504563233377, "epoch": 31, "params": 8354, "train_time_s": 22.340349435806274, "model_bits": 267328}
+{"dataset": "Bsub-native", "model": "Comp-LR", "fold": 0, "val": 0.8181818181818182, "test": 0.84, "params": 5, "train_time_s": 0.05509519577026367, "model_bits": 160}
+{"dataset": "Bsub-native", "model": "Comp-LR", "fold": 1, "val": 0.8363636363636363, "test": 0.8181818181818182, "params": 5, "train_time_s": 0.045702457427978516, "model_bits": 160}
+{"dataset": "Bsub-native", "model": "Comp-LR", "fold": 2, "val": 0.8363636363636363, "test": 0.84, "params": 5, "train_time_s": 0.03143453598022461, "model_bits": 160}
+{"dataset": "Bsub-native", "model": "Comp-LR", "fold": 3, "val": 0.8454545454545455, "test": 0.8503649635036497, "params": 5, "train_time_s": 0.031296730041503906, "model_bits": 160}
+{"dataset": "Bsub-native", "model": "Comp-LR", "fold": 4, "val": 0.7818181818181819, "test": 0.8175182481751825, "params": 5, "train_time_s": 0.039490699768066406, "model_bits": 160}
+{"dataset": "Bsub-native", "model": "kmer-LR", "fold": 0, "val": 0.8909090909090909, "test": 0.8690909090909091, "k": 5, "params": 1025, "train_time_s": 0.7457771301269531, "model_bits": 32800}
+{"dataset": "Bsub-native", "model": "kmer-LR", "fold": 1, "val": 0.9090909090909091, "test": 0.88, "k": 4, "params": 257, "train_time_s": 0.960193395614624, "model_bits": 8224}
+{"dataset": "Bsub-native", "model": "kmer-LR", "fold": 2, "val": 0.8909090909090909, "test": 0.8763636363636363, "k": 5, "params": 1025, "train_time_s": 0.9376859664916992, "model_bits": 32800}
+{"dataset": "Bsub-native", "model": "kmer-LR", "fold": 3, "val": 0.9272727272727272, "test": 0.8978102189781022, "k": 5, "params": 1025, "train_time_s": 0.9409341812133789, "model_bits": 32800}
+{"dataset": "Bsub-native", "model": "kmer-LR", "fold": 4, "val": 0.9363636363636364, "test": 0.9014598540145985, "k": 6, "params": 4097, "train_time_s": 0.9883520603179932, "model_bits": 131104}
+{"dataset": "Bsub-native", "model": "PosOH-LR", "fold": 0, "val": 0.8545454545454545, "test": 0.8690909090909091, "params": 325, "train_time_s": 0.07779955863952637, "model_bits": 10400}
+{"dataset": "Bsub-native", "model": "PosOH-LR", "fold": 1, "val": 0.8636363636363636, "test": 0.88, "params": 325, "train_time_s": 0.11398506164550781, "model_bits": 10400}
+{"dataset": "Bsub-native", "model": "PosOH-LR", "fold": 2, "val": 0.8545454545454545, "test": 0.8690909090909091, "params": 325, "train_time_s": 0.08608794212341309, "model_bits": 10400}
+{"dataset": "Bsub-native", "model": "PosOH-LR", "fold": 3, "val": 0.8909090909090909, "test": 0.9051094890510949, "params": 325, "train_time_s": 0.11496782302856445, "model_bits": 10400}
+{"dataset": "Bsub-native", "model": "PosOH-LR", "fold": 4, "val": 0.8727272727272727, "test": 0.8576642335766423, "params": 325, "train_time_s": 0.06197190284729004, "model_bits": 10400}
+{"dataset": "Bsub-native", "model": "CNN", "fold": 0, "val": 0.9181818181818182, "test": 0.9018181818181819, "epoch": 51, "params": 5282, "train_time_s": 7.840975284576416, "model_bits": 169024}
+{"dataset": "Bsub-native", "model": "CNN", "fold": 1, "val": 0.9181818181818182, "test": 0.88, "epoch": 26, "params": 5282, "train_time_s": 7.123414516448975, "model_bits": 169024}
+{"dataset": "Bsub-native", "model": "CNN", "fold": 2, "val": 0.9, "test": 0.8909090909090909, "epoch": 55, "params": 5282, "train_time_s": 7.637616395950317, "model_bits": 169024}
+{"dataset": "Bsub-native", "model": "CNN", "fold": 3, "val": 0.8909090909090909, "test": 0.8868613138686131, "epoch": 42, "params": 5282, "train_time_s": 7.56806206703186, "model_bits": 169024}
+{"dataset": "Bsub-native", "model": "CNN", "fold": 4, "val": 0.8454545454545455, "test": 0.8832116788321168, "epoch": 58, "params": 5282, "train_time_s": 7.668046236038208, "model_bits": 169024}
+{"dataset": "Bsub-native", "model": "CNN24", "fold": 0, "val": 0.9272727272727272, "test": 0.9054545454545454, "epoch": 26, "params": 8354, "train_time_s": 8.07348370552063, "model_bits": 267328}
+{"dataset": "Bsub-native", "model": "CNN24", "fold": 1, "val": 0.9090909090909091, "test": 0.8945454545454545, "epoch": 23, "params": 8354, "train_time_s": 7.987360954284668, "model_bits": 267328}
+{"dataset": "Bsub-native", "model": "CNN24", "fold": 2, "val": 0.9090909090909091, "test": 0.9090909090909091, "epoch": 25, "params": 8354, "train_time_s": 8.552378416061401, "model_bits": 267328}
+{"dataset": "Bsub-native", "model": "CNN24", "fold": 3, "val": 0.8909090909090909, "test": 0.8905109489051095, "epoch": 26, "params": 8354, "train_time_s": 8.24975323677063, "model_bits": 267328}
+{"dataset": "Bsub-native", "model": "CNN24", "fold": 4, "val": 0.9, "test": 0.8905109489051095, "epoch": 26, "params": 8354, "train_time_s": 7.792036533355713, "model_bits": 267328}
+{"dataset": "MouseTATA-shuf", "model": "Comp-LR", "fold": 0, "val": 0.5462962962962963, "test": 0.4612546125461255, "params": 5, "train_time_s": 0.026565074920654297, "model_bits": 160}
+{"dataset": "MouseTATA-shuf", "model": "Comp-LR", "fold": 1, "val": 0.4537037037037037, "test": 0.48154981549815495, "params": 5, "train_time_s": 0.02624058723449707, "model_bits": 160}
+{"dataset": "MouseTATA-shuf", "model": "Comp-LR", "fold": 2, "val": 0.49537037037037035, "test": 0.5092250922509225, "params": 5, "train_time_s": 0.022919654846191406, "model_bits": 160}
+{"dataset": "MouseTATA-shuf", "model": "Comp-LR", "fold": 3, "val": 0.4537037037037037, "test": 0.4898336414048059, "params": 5, "train_time_s": 0.030559062957763672, "model_bits": 160}
+{"dataset": "MouseTATA-shuf", "model": "Comp-LR", "fold": 4, "val": 0.4583333333333333, "test": 0.4658040665434381, "params": 5, "train_time_s": 0.031742095947265625, "model_bits": 160}
+{"dataset": "MouseTATA-shuf", "model": "kmer-LR", "fold": 0, "val": 0.8240740740740741, "test": 0.7988929889298892, "k": 6, "params": 4097, "train_time_s": 2.793046712875366, "model_bits": 131104}
+{"dataset": "MouseTATA-shuf", "model": "kmer-LR", "fold": 1, "val": 0.8148148148148148, "test": 0.8044280442804428, "k": 6, "params": 4097, "train_time_s": 2.947249412536621, "model_bits": 131104}
+{"dataset": "MouseTATA-shuf", "model": "kmer-LR", "fold": 2, "val": 0.7962962962962963, "test": 0.7859778597785978, "k": 5, "params": 1025, "train_time_s": 2.9334466457366943, "model_bits": 32800}
+{"dataset": "MouseTATA-shuf", "model": "kmer-LR", "fold": 3, "val": 0.8240740740740741, "test": 0.7874306839186691, "k": 5, "params": 1025, "train_time_s": 2.8477487564086914, "model_bits": 32800}
+{"dataset": "MouseTATA-shuf", "model": "kmer-LR", "fold": 4, "val": 0.8055555555555556, "test": 0.7837338262476895, "k": 6, "params": 4097, "train_time_s": 2.5854668617248535, "model_bits": 131104}
+{"dataset": "MouseTATA-shuf", "model": "PosOH-LR", "fold": 0, "val": 0.8657407407407407, "test": 0.8690036900369004, "params": 1005, "train_time_s": 0.3154144287109375, "model_bits": 32160}
+{"dataset": "MouseTATA-shuf", "model": "PosOH-LR", "fold": 1, "val": 0.8564814814814815, "test": 0.8671586715867159, "params": 1005, "train_time_s": 0.24300765991210938, "model_bits": 32160}
+{"dataset": "MouseTATA-shuf", "model": "PosOH-LR", "fold": 2, "val": 0.8657407407407407, "test": 0.8376383763837638, "params": 1005, "train_time_s": 0.3020310401916504, "model_bits": 32160}
+{"dataset": "MouseTATA-shuf", "model": "PosOH-LR", "fold": 3, "val": 0.875, "test": 0.878003696857671, "params": 1005, "train_time_s": 0.3785884380340576, "model_bits": 32160}
+{"dataset": "MouseTATA-shuf", "model": "PosOH-LR", "fold": 4, "val": 0.8379629629629629, "test": 0.8761552680221811, "params": 1005, "train_time_s": 0.23810625076293945, "model_bits": 32160}
+{"dataset": "MouseTATA-shuf", "model": "CNN", "fold": 0, "val": 0.8796296296296297, "test": 0.7933579335793358, "epoch": 27, "params": 5282, "train_time_s": 35.32249426841736, "model_bits": 169024}
+{"dataset": "MouseTATA-shuf", "model": "CNN", "fold": 1, "val": 0.8379629629629629, "test": 0.8247232472324724, "epoch": 20, "params": 5282, "train_time_s": 35.666515827178955, "model_bits": 169024}
+{"dataset": "MouseTATA-shuf", "model": "CNN", "fold": 2, "val": 0.8009259259259259, "test": 0.8339483394833949, "epoch": 27, "params": 5282, "train_time_s": 35.4551842212677, "model_bits": 169024}
+{"dataset": "MouseTATA-shuf", "model": "CNN", "fold": 3, "val": 0.8333333333333334, "test": 0.8188539741219963, "epoch": 22, "params": 5282, "train_time_s": 37.54453635215759, "model_bits": 169024}
+{"dataset": "MouseTATA-shuf", "model": "CNN", "fold": 4, "val": 0.8240740740740741, "test": 0.8022181146025879, "epoch": 33, "params": 5282, "train_time_s": 37.80120801925659, "model_bits": 169024}
+{"dataset": "MouseTATA-shuf", "model": "CNN24", "fold": 0, "val": 0.8425925925925926, "test": 0.7509225092250923, "epoch": 18, "params": 8354, "train_time_s": 45.46302819252014, "model_bits": 267328}
+{"dataset": "MouseTATA-shuf", "model": "CNN24", "fold": 1, "val": 0.8194444444444444, "test": 0.8044280442804428, "epoch": 20, "params": 8354, "train_time_s": 44.82554483413696, "model_bits": 267328}
+{"dataset": "MouseTATA-shuf", "model": "CNN24", "fold": 2, "val": 0.75, "test": 0.7306273062730627, "epoch": 8, "params": 8354, "train_time_s": 45.68397045135498, "model_bits": 267328}
+{"dataset": "MouseTATA-shuf", "model": "CNN24", "fold": 3, "val": 0.7777777777777778, "test": 0.8170055452865065, "epoch": 15, "params": 8354, "train_time_s": 48.18188786506653, "model_bits": 267328}
+{"dataset": "MouseTATA-shuf", "model": "CNN24", "fold": 4, "val": 0.8148148148148148, "test": 0.7818853974121996, "epoch": 15, "params": 8354, "train_time_s": 46.751880168914795, "model_bits": 267328}
+{"dataset": "MouseTATA-native", "model": "Comp-LR", "fold": 0, "val": 0.6157407407407407, "test": 0.6402214022140221, "params": 5, "train_time_s": 0.06194472312927246, "model_bits": 160}
+{"dataset": "MouseTATA-native", "model": "Comp-LR", "fold": 1, "val": 0.625, "test": 0.6383763837638377, "params": 5, "train_time_s": 0.061244964599609375, "model_bits": 160}
+{"dataset": "MouseTATA-native", "model": "Comp-LR", "fold": 2, "val": 0.6064814814814815, "test": 0.6365313653136532, "params": 5, "train_time_s": 0.04858207702636719, "model_bits": 160}
+{"dataset": "MouseTATA-native", "model": "Comp-LR", "fold": 3, "val": 0.5740740740740741, "test": 0.5914972273567468, "params": 5, "train_time_s": 0.033420562744140625, "model_bits": 160}
+{"dataset": "MouseTATA-native", "model": "Comp-LR", "fold": 4, "val": 0.6111111111111112, "test": 0.6081330868761553, "params": 5, "train_time_s": 0.027853727340698242, "model_bits": 160}
+{"dataset": "MouseTATA-native", "model": "kmer-LR", "fold": 0, "val": 0.7175925925925926, "test": 0.6402214022140221, "k": 2, "params": 17, "train_time_s": 3.8717455863952637, "model_bits": 544}
+{"dataset": "MouseTATA-native", "model": "kmer-LR", "fold": 1, "val": 0.7546296296296297, "test": 0.7380073800738007, "k": 6, "params": 4097, "train_time_s": 4.427633762359619, "model_bits": 131104}
+{"dataset": "MouseTATA-native", "model": "kmer-LR", "fold": 2, "val": 0.7175925925925926, "test": 0.7066420664206642, "k": 4, "params": 257, "train_time_s": 3.4702744483947754, "model_bits": 8224}
+{"dataset": "MouseTATA-native", "model": "kmer-LR", "fold": 3, "val": 0.7268518518518519, "test": 0.6913123844731978, "k": 6, "params": 4097, "train_time_s": 3.9217538833618164, "model_bits": 131104}
+{"dataset": "MouseTATA-native", "model": "kmer-LR", "fold": 4, "val": 0.6898148148148148, "test": 0.6765249537892791, "k": 6, "params": 4097, "train_time_s": 3.652376413345337, "model_bits": 131104}
+{"dataset": "MouseTATA-native", "model": "PosOH-LR", "fold": 0, "val": 0.8287037037037037, "test": 0.8302583025830258, "params": 1005, "train_time_s": 0.27130603790283203, "model_bits": 32160}
+{"dataset": "MouseTATA-native", "model": "PosOH-LR", "fold": 1, "val": 0.8472222222222222, "test": 0.8505535055350554, "params": 1005, "train_time_s": 0.21850037574768066, "model_bits": 32160}
+{"dataset": "MouseTATA-native", "model": "PosOH-LR", "fold": 2, "val": 0.8425925925925926, "test": 0.8523985239852399, "params": 1005, "train_time_s": 0.2989652156829834, "model_bits": 32160}
+{"dataset": "MouseTATA-native", "model": "PosOH-LR", "fold": 3, "val": 0.8611111111111112, "test": 0.8317929759704251, "params": 1005, "train_time_s": 0.18448352813720703, "model_bits": 32160}
+{"dataset": "MouseTATA-native", "model": "PosOH-LR", "fold": 4, "val": 0.8425925925925926, "test": 0.8743068391866913, "params": 1005, "train_time_s": 0.19773411750793457, "model_bits": 32160}
+{"dataset": "MouseTATA-native", "model": "CNN", "fold": 0, "val": 0.7731481481481481, "test": 0.6900369003690037, "epoch": 51, "params": 5282, "train_time_s": 36.351282358169556, "model_bits": 169024}
+{"dataset": "MouseTATA-native", "model": "CNN", "fold": 1, "val": 0.7453703703703703, "test": 0.7158671586715867, "epoch": 52, "params": 5282, "train_time_s": 37.469377756118774, "model_bits": 169024}
+{"dataset": "MouseTATA-native", "model": "CNN", "fold": 2, "val": 0.7777777777777778, "test": 0.7693726937269373, "epoch": 40, "params": 5282, "train_time_s": 36.98974585533142, "model_bits": 169024}
+{"dataset": "MouseTATA-native", "model": "CNN", "fold": 3, "val": 0.7268518518518519, "test": 0.7467652495378928, "epoch": 26, "params": 5282, "train_time_s": 41.08046007156372, "model_bits": 169024}
+{"dataset": "MouseTATA-native", "model": "CNN", "fold": 4, "val": 0.7268518518518519, "test": 0.6876155268022182, "epoch": 27, "params": 5282, "train_time_s": 39.26526856422424, "model_bits": 169024}
+{"dataset": "MouseTATA-native", "model": "CNN24", "fold": 0, "val": 0.7407407407407407, "test": 0.6845018450184502, "epoch": 23, "params": 8354, "train_time_s": 47.575013875961304, "model_bits": 267328}
+{"dataset": "MouseTATA-native", "model": "CNN24", "fold": 1, "val": 0.7731481481481481, "test": 0.7250922509225092, "epoch": 13, "params": 8354, "train_time_s": 46.974974155426025, "model_bits": 267328}
+{"dataset": "MouseTATA-native", "model": "CNN24", "fold": 2, "val": 0.7222222222222222, "test": 0.7177121771217713, "epoch": 17, "params": 8354, "train_time_s": 46.321768283843994, "model_bits": 267328}
+{"dataset": "MouseTATA-native", "model": "CNN24", "fold": 3, "val": 0.7361111111111112, "test": 0.6950092421441775, "epoch": 28, "params": 8354, "train_time_s": 45.6193470954895, "model_bits": 267328}
+{"dataset": "MouseTATA-native", "model": "CNN24", "fold": 4, "val": 0.7083333333333334, "test": 0.7097966728280961, "epoch": 44, "params": 8354, "train_time_s": 44.443256855010986, "model_bits": 267328}
+{"dataset": "HumanNonTATA-shuf", "model": "Comp-LR", "fold": 0, "val": 0.4625, "test": 0.47833333333333333, "params": 5, "train_time_s": 0.07873773574829102, "model_bits": 160}
+{"dataset": "HumanNonTATA-shuf", "model": "Comp-LR", "fold": 1, "val": 0.4791666666666667, "test": 0.48, "params": 5, "train_time_s": 0.0489499568939209, "model_bits": 160}
+{"dataset": "HumanNonTATA-shuf", "model": "Comp-LR", "fold": 2, "val": 0.5125, "test": 0.47, "params": 5, "train_time_s": 0.03469228744506836, "model_bits": 160}
+{"dataset": "HumanNonTATA-shuf", "model": "Comp-LR", "fold": 3, "val": 0.4625, "test": 0.49666666666666665, "params": 5, "train_time_s": 0.05627179145812988, "model_bits": 160}
+{"dataset": "HumanNonTATA-shuf", "model": "Comp-LR", "fold": 4, "val": 0.5083333333333333, "test": 0.48833333333333334, "params": 5, "train_time_s": 0.0500643253326416, "model_bits": 160}
+{"dataset": "HumanNonTATA-shuf", "model": "kmer-LR", "fold": 0, "val": 0.8375, "test": 0.8183333333333334, "k": 6, "params": 4097, "train_time_s": 4.4474098682403564, "model_bits": 131104}
+{"dataset": "HumanNonTATA-shuf", "model": "kmer-LR", "fold": 1, "val": 0.8458333333333333, "test": 0.81, "k": 6, "params": 4097, "train_time_s": 4.142366170883179, "model_bits": 131104}
+{"dataset": "HumanNonTATA-shuf", "model": "kmer-LR", "fold": 2, "val": 0.8375, "test": 0.79, "k": 6, "params": 4097, "train_time_s": 4.29402232170105, "model_bits": 131104}
+{"dataset": "HumanNonTATA-shuf", "model": "kmer-LR", "fold": 3, "val": 0.8208333333333333, "test": 0.8283333333333334, "k": 6, "params": 4097, "train_time_s": 4.514118671417236, "model_bits": 131104}
+{"dataset": "HumanNonTATA-shuf", "model": "kmer-LR", "fold": 4, "val": 0.8375, "test": 0.8266666666666667, "k": 5, "params": 1025, "train_time_s": 4.2829225063323975, "model_bits": 32800}
+{"dataset": "HumanNonTATA-shuf", "model": "PosOH-LR", "fold": 0, "val": 0.75, "test": 0.7133333333333334, "params": 1005, "train_time_s": 0.542902946472168, "model_bits": 32160}
+{"dataset": "HumanNonTATA-shuf", "model": "PosOH-LR", "fold": 1, "val": 0.7666666666666667, "test": 0.755, "params": 1005, "train_time_s": 0.5281367301940918, "model_bits": 32160}
+{"dataset": "HumanNonTATA-shuf", "model": "PosOH-LR", "fold": 2, "val": 0.725, "test": 0.7166666666666667, "params": 1005, "train_time_s": 0.531376838684082, "model_bits": 32160}
+{"dataset": "HumanNonTATA-shuf", "model": "PosOH-LR", "fold": 3, "val": 0.7541666666666667, "test": 0.725, "params": 1005, "train_time_s": 0.5574054718017578, "model_bits": 32160}
+{"dataset": "HumanNonTATA-shuf", "model": "PosOH-LR", "fold": 4, "val": 0.7375, "test": 0.735, "params": 1005, "train_time_s": 0.6312885284423828, "model_bits": 32160}
+{"dataset": "HumanNonTATA-shuf", "model": "CNN", "fold": 0, "val": 0.775, "test": 0.7983333333333333, "epoch": 27, "params": 5282, "train_time_s": 43.08078098297119, "model_bits": 169024}
+{"dataset": "HumanNonTATA-shuf", "model": "CNN", "fold": 1, "val": 0.8625, "test": 0.7966666666666666, "epoch": 59, "params": 5282, "train_time_s": 40.68838429450989, "model_bits": 169024}
+{"dataset": "HumanNonTATA-shuf", "model": "CNN", "fold": 2, "val": 0.8333333333333334, "test": 0.7866666666666666, "epoch": 24, "params": 5282, "train_time_s": 41.222750663757324, "model_bits": 169024}
+{"dataset": "HumanNonTATA-shuf", "model": "CNN", "fold": 3, "val": 0.8166666666666667, "test": 0.7833333333333333, "epoch": 38, "params": 5282, "train_time_s": 41.679534673690796, "model_bits": 169024}
+{"dataset": "HumanNonTATA-shuf", "model": "CNN", "fold": 4, "val": 0.825, "test": 0.7883333333333333, "epoch": 24, "params": 5282, "train_time_s": 41.44277739524841, "model_bits": 169024}
+{"dataset": "HumanNonTATA-shuf", "model": "CNN24", "fold": 0, "val": 0.7708333333333334, "test": 0.7466666666666667, "epoch": 10, "params": 8354, "train_time_s": 48.612170696258545, "model_bits": 267328}
+{"dataset": "HumanNonTATA-shuf", "model": "CNN24", "fold": 1, "val": 0.8041666666666667, "test": 0.795, "epoch": 15, "params": 8354, "train_time_s": 49.51840138435364, "model_bits": 267328}
+{"dataset": "HumanNonTATA-shuf", "model": "CNN24", "fold": 2, "val": 0.7875, "test": 0.77, "epoch": 11, "params": 8354, "train_time_s": 50.40946578979492, "model_bits": 267328}
+{"dataset": "HumanNonTATA-shuf", "model": "CNN24", "fold": 3, "val": 0.7958333333333333, "test": 0.7716666666666666, "epoch": 59, "params": 8354, "train_time_s": 51.36376905441284, "model_bits": 267328}
+{"dataset": "HumanNonTATA-shuf", "model": "CNN24", "fold": 4, "val": 0.7708333333333334, "test": 0.7333333333333333, "epoch": 46, "params": 8354, "train_time_s": 52.476192235946655, "model_bits": 267328}
+{"dataset": "Synth-spacing", "model": "GIN", "fold": 3, "val": 0.5583333333333333, "test": 0.49666666666666665, "epoch": 42, "params": 30994, "train_time_s": 197.1265263557434, "model_bits": 991808}
+{"dataset": "Synth-spacing", "model": "GIN", "fold": 4, "val": 0.5458333333333333, "test": 0.51, "epoch": 8, "params": 30994, "train_time_s": 191.37451148033142, "model_bits": 991808}
+{"dataset": "Ecoli-shuf", "model": "GIN", "fold": 0, "val": 0.6492537313432836, "test": 0.5386904761904762, "epoch": 51, "params": 30994, "train_time_s": 89.37443709373474, "model_bits": 991808}
+{"dataset": "Ecoli-shuf", "model": "GIN", "fold": 1, "val": 0.5746268656716418, "test": 0.5505952380952381, "epoch": 39, "params": 30994, "train_time_s": 88.24091696739197, "model_bits": 991808}
+{"dataset": "Ecoli-shuf", "model": "GIN", "fold": 2, "val": 0.6119402985074627, "test": 0.6011904761904762, "epoch": 52, "params": 30994, "train_time_s": 90.23187255859375, "model_bits": 991808}
+{"dataset": "Ecoli-shuf", "model": "GIN", "fold": 3, "val": 0.6716417910447762, "test": 0.5223880597014925, "epoch": 49, "params": 30994, "train_time_s": 92.63518071174622, "model_bits": 991808}
+{"dataset": "Ecoli-shuf", "model": "GIN", "fold": 4, "val": 0.5671641791044776, "test": 0.5432835820895522, "epoch": 37, "params": 30994, "train_time_s": 94.20661449432373, "model_bits": 991808}
+{"dataset": "Ecoli-native", "model": "GIN", "fold": 0, "val": 0.9153094462540716, "test": 0.8971354166666666, "epoch": 58, "params": 30994, "train_time_s": 224.63285541534424, "model_bits": 991808}
+{"dataset": "Ecoli-native", "model": "GIN", "fold": 1, "val": 0.9120521172638436, "test": 0.90625, "epoch": 55, "params": 30994, "train_time_s": 230.71536302566528, "model_bits": 991808}
+{"dataset": "Ecoli-native", "model": "GIN", "fold": 2, "val": 0.8990228013029316, "test": 0.8815104166666666, "epoch": 6, "params": 30994, "train_time_s": 236.50149178504944, "model_bits": 991808}
+{"dataset": "Ecoli-native", "model": "GIN", "fold": 3, "val": 0.8925081433224755, "test": 0.8984375, "epoch": 22, "params": 30994, "train_time_s": 223.38880825042725, "model_bits": 991808}
+{"dataset": "Ecoli-native", "model": "GIN", "fold": 4, "val": 0.9153094462540716, "test": 0.9022164276401564, "epoch": 48, "params": 30994, "train_time_s": 237.65547680854797, "model_bits": 991808}
+{"dataset": "Bsub-native", "model": "GIN", "fold": 0, "val": 0.8909090909090909, "test": 0.8036363636363636, "epoch": 48, "params": 30994, "train_time_s": 86.95462846755981, "model_bits": 991808}
+{"dataset": "Bsub-native", "model": "GIN", "fold": 1, "val": 0.8545454545454545, "test": 0.8472727272727273, "epoch": 45, "params": 30994, "train_time_s": 82.2982587814331, "model_bits": 991808}
+{"dataset": "Bsub-native", "model": "GIN", "fold": 2, "val": 0.8727272727272727, "test": 0.8145454545454546, "epoch": 27, "params": 30994, "train_time_s": 87.9062077999115, "model_bits": 991808}
+{"dataset": "Bsub-native", "model": "GIN", "fold": 3, "val": 0.8818181818181818, "test": 0.8211678832116789, "epoch": 51, "params": 30994, "train_time_s": 79.95950841903687, "model_bits": 991808}
+{"dataset": "Bsub-native", "model": "GIN", "fold": 4, "val": 0.8181818181818182, "test": 0.8321167883211679, "epoch": 46, "params": 30994, "train_time_s": 80.35137701034546, "model_bits": 991808}
+{"dataset": "Bsub-native", "model": "CNN-pos", "fold": 0, "val": 0.9090909090909091, "test": 0.9236363636363636, "epoch": 27, "params": 38050, "train_time_s": 7.191263675689697, "model_bits": 1217600, "restarts": 0, "copied_from_norestart": true}
+{"dataset": "Bsub-native", "model": "CNN-pos", "fold": 1, "val": 0.9454545454545454, "test": 0.9163636363636364, "epoch": 14, "params": 38050, "train_time_s": 7.467526197433472, "model_bits": 1217600, "restarts": 0, "copied_from_norestart": true}
+{"dataset": "Bsub-native", "model": "CNN-pos", "fold": 2, "val": 0.9363636363636364, "test": 0.9381818181818182, "epoch": 42, "params": 38050, "train_time_s": 7.715792655944824, "model_bits": 1217600, "restarts": 0, "copied_from_norestart": true}
+{"dataset": "Bsub-native", "model": "CNN-pos", "fold": 3, "val": 0.9272727272727272, "test": 0.9087591240875912, "epoch": 17, "params": 38050, "train_time_s": 7.382526397705078, "model_bits": 1217600, "restarts": 0, "copied_from_norestart": true}
+{"dataset": "Bsub-native", "model": "CNN-pos", "fold": 4, "val": 0.9363636363636364, "test": 0.9051094890510949, "epoch": 38, "params": 38050, "train_time_s": 7.364171028137207, "model_bits": 1217600, "restarts": 0, "copied_from_norestart": true}
+{"dataset": "Ecoli-native", "model": "CNN-pos", "fold": 0, "val": 0.9283387622149837, "test": 0.9322916666666666, "epoch": 54, "params": 38050, "train_time_s": 19.69887685775757, "model_bits": 1217600, "restarts": 0, "copied_from_norestart": true}
+{"dataset": "Ecoli-native", "model": "CNN-pos", "fold": 1, "val": 0.9413680781758957, "test": 0.94140625, "epoch": 37, "params": 38050, "train_time_s": 19.299135208129883, "model_bits": 1217600, "restarts": 0, "copied_from_norestart": true}
+{"dataset": "Ecoli-native", "model": "CNN-pos", "fold": 2, "val": 0.9543973941368078, "test": 0.9127604166666666, "epoch": 28, "params": 38050, "train_time_s": 20.001894235610962, "model_bits": 1217600, "restarts": 0, "copied_from_norestart": true}
+{"dataset": "Ecoli-native", "model": "CNN-pos", "fold": 3, "val": 0.9413680781758957, "test": 0.9270833333333334, "epoch": 26, "params": 38050, "train_time_s": 20.610769033432007, "model_bits": 1217600, "restarts": 0, "copied_from_norestart": true}
+{"dataset": "Ecoli-native", "model": "CNN-pos", "fold": 4, "val": 0.9446254071661238, "test": 0.9269882659713168, "epoch": 18, "params": 38050, "train_time_s": 19.968992948532104, "model_bits": 1217600, "restarts": 0, "copied_from_norestart": true}
+{"dataset": "Ecoli-shuf", "model": "CNN-pos", "fold": 0, "val": 0.7910447761194029, "test": 0.7202380952380952, "epoch": 35, "params": 38050, "train_time_s": 10.250022649765015, "model_bits": 1217600, "restarts": 0, "copied_from_norestart": true}
+{"dataset": "Ecoli-shuf", "model": "CNN-pos", "fold": 1, "val": 0.7910447761194029, "test": 0.7946428571428571, "epoch": 23, "params": 38050, "train_time_s": 8.845523834228516, "model_bits": 1217600, "restarts": 0, "copied_from_norestart": true}
+{"dataset": "Ecoli-shuf", "model": "CNN-pos", "fold": 2, "val": 0.8283582089552238, "test": 0.7589285714285714, "epoch": 51, "params": 38050, "train_time_s": 8.883142948150635, "model_bits": 1217600, "restarts": 0, "copied_from_norestart": true}
+{"dataset": "Ecoli-shuf", "model": "CNN-pos", "fold": 3, "val": 0.7835820895522388, "test": 0.764179104477612, "epoch": 25, "params": 38050, "train_time_s": 8.570509672164917, "model_bits": 1217600, "restarts": 0, "copied_from_norestart": true}
+{"dataset": "Ecoli-shuf", "model": "CNN-pos", "fold": 4, "val": 0.8656716417910447, "test": 0.7701492537313432, "epoch": 12, "params": 38050, "train_time_s": 8.76399040222168, "model_bits": 1217600, "restarts": 0, "copied_from_norestart": true}
+{"dataset": "HumanNonTATA-shuf", "model": "CNN-pos", "fold": 0, "val": 0.8041666666666667, "test": 0.7633333333333333, "epoch": 44, "params": 126114, "train_time_s": 45.69893765449524, "model_bits": 4035648, "restarts": 0, "copied_from_norestart": true}
+{"dataset": "HumanNonTATA-shuf", "model": "CNN-pos", "fold": 1, "val": 0.8083333333333333, "test": 0.7616666666666667, "epoch": 12, "params": 126114, "train_time_s": 47.215742111206055, "model_bits": 4035648, "restarts": 0, "copied_from_norestart": true}
+{"dataset": "HumanNonTATA-shuf", "model": "CNN-pos", "fold": 2, "val": 0.8208333333333333, "test": 0.7633333333333333, "epoch": 33, "params": 126114, "train_time_s": 47.995930194854736, "model_bits": 4035648, "restarts": 0, "copied_from_norestart": true}
+{"dataset": "HumanNonTATA-shuf", "model": "CNN-pos", "fold": 3, "val": 0.825, "test": 0.7766666666666666, "epoch": 48, "params": 126114, "train_time_s": 48.021735429763794, "model_bits": 4035648, "restarts": 0, "copied_from_norestart": true}
+{"dataset": "HumanNonTATA-shuf", "model": "CNN-pos", "fold": 4, "val": 0.7791666666666667, "test": 0.7633333333333333, "epoch": 22, "params": 126114, "train_time_s": 45.28538537025452, "model_bits": 4035648, "restarts": 0, "copied_from_norestart": true}
+{"dataset": "MouseTATA-native", "model": "CNN-pos", "fold": 0, "val": 0.9259259259259259, "test": 0.9188191881918819, "epoch": 50, "restarts": 1, "params": 126114, "train_time_s": 88.26180863380432, "model_bits": 4035648}
+{"dataset": "MouseTATA-native", "model": "CNN-pos", "fold": 1, "val": 0.9537037037037037, "test": 0.9317343173431735, "epoch": 50, "restarts": 0, "params": 126114, "train_time_s": 41.241761684417725, "model_bits": 4035648}
+{"dataset": "MouseTATA-native", "model": "CNN-pos", "fold": 2, "val": 0.9351851851851852, "test": 0.9298892988929889, "epoch": 52, "restarts": 0, "params": 126114, "train_time_s": 41.11940789222717, "model_bits": 4035648}
+{"dataset": "MouseTATA-native", "model": "CNN-pos", "fold": 3, "val": 0.9629629629629629, "test": 0.878003696857671, "epoch": 40, "restarts": 0, "params": 126114, "train_time_s": 41.02971076965332, "model_bits": 4035648}
+{"dataset": "MouseTATA-native", "model": "CNN-pos", "fold": 4, "val": 0.9212962962962963, "test": 0.9038817005545287, "epoch": 41, "restarts": 0, "params": 126114, "train_time_s": 42.671443462371826, "model_bits": 4035648}
+{"dataset": "MouseTATA-shuf", "model": "CNN-pos", "fold": 0, "val": 0.9490740740740741, "test": 0.9206642066420664, "epoch": 10, "restarts": 1, "params": 126114, "train_time_s": 86.09479761123657, "model_bits": 4035648}
+{"dataset": "MouseTATA-shuf", "model": "CNN-pos", "fold": 1, "val": 0.9583333333333334, "test": 0.9243542435424354, "epoch": 51, "restarts": 0, "params": 126114, "train_time_s": 44.77236485481262, "model_bits": 4035648}
+{"dataset": "MouseTATA-shuf", "model": "CNN-pos", "fold": 2, "val": 0.9351851851851852, "test": 0.9391143911439115, "epoch": 10, "restarts": 0, "params": 126114, "train_time_s": 46.01461601257324, "model_bits": 4035648}
+{"dataset": "MouseTATA-shuf", "model": "CNN-pos", "fold": 3, "val": 0.9490740740740741, "test": 0.9408502772643254, "epoch": 25, "restarts": 0, "params": 126114, "train_time_s": 43.604750871658325, "model_bits": 4035648}
+{"dataset": "MouseTATA-shuf", "model": "CNN-pos", "fold": 4, "val": 0.9398148148148148, "test": 0.9260628465804066, "epoch": 53, "restarts": 0, "params": 126114, "train_time_s": 43.61243438720703, "model_bits": 4035648}
+{"dataset": "Synth-spacing", "model": "CNN-pos", "fold": 0, "val": 0.5666666666666667, "test": 0.5083333333333333, "epoch": 34, "restarts": 1, "params": 48290, "train_time_s": 39.644020318984985, "model_bits": 1545280}
+{"dataset": "Synth-spacing", "model": "CNN-pos", "fold": 1, "val": 0.5541666666666667, "test": 0.5483333333333333, "epoch": 9, "restarts": 0, "params": 48290, "train_time_s": 18.726569890975952, "model_bits": 1545280}
+{"dataset": "Synth-spacing", "model": "CNN-pos", "fold": 2, "val": 0.5416666666666666, "test": 0.4866666666666667, "epoch": 52, "restarts": 0, "params": 48290, "train_time_s": 18.68282151222229, "model_bits": 1545280}
+{"dataset": "Synth-spacing", "model": "CNN-pos", "fold": 3, "val": 0.6166666666666667, "test": 0.48333333333333334, "epoch": 1, "restarts": 0, "params": 48290, "train_time_s": 18.96764326095581, "model_bits": 1545280}
+{"dataset": "Synth-spacing", "model": "CNN-pos", "fold": 4, "val": 0.5583333333333333, "test": 0.5016666666666667, "epoch": 6, "restarts": 0, "params": 48290, "train_time_s": 18.380778551101685, "model_bits": 1545280}

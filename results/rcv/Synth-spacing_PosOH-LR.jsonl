@@ -1,0 +1,15 @@
+{"dataset": "Synth-spacing", "model": "PosOH-LR", "rep": 0, "fold": 0, "val": 0.575, "feat": "pos", "C": 0.1, "test": 0.5266666666666666, "train_time_s": 0.10906386375427246}
+{"dataset": "Synth-spacing", "model": "PosOH-LR", "rep": 0, "fold": 1, "val": 0.5625, "feat": "pos", "C": 0.001, "test": 0.49833333333333335, "train_time_s": 0.12460875511169434}
+{"dataset": "Synth-spacing", "model": "PosOH-LR", "rep": 0, "fold": 2, "val": 0.4791666666666667, "feat": "pos", "C": 0.1, "test": 0.5033333333333333, "train_time_s": 0.10583853721618652}
+{"dataset": "Synth-spacing", "model": "PosOH-LR", "rep": 0, "fold": 3, "val": 0.5333333333333333, "feat": "pos", "C": 0.01, "test": 0.49666666666666665, "train_time_s": 0.11383175849914551}
+{"dataset": "Synth-spacing", "model": "PosOH-LR", "rep": 0, "fold": 4, "val": 0.5708333333333333, "feat": "pos", "C": 0.01, "test": 0.5033333333333333, "train_time_s": 0.10955953598022461}
+{"dataset": "Synth-spacing", "model": "PosOH-LR", "rep": 1, "fold": 0, "val": 0.48333333333333334, "feat": "pos", "C": 0.01, "test": 0.49666666666666665, "train_time_s": 0.10563468933105469}
+{"dataset": "Synth-spacing", "model": "PosOH-LR", "rep": 1, "fold": 1, "val": 0.5125, "feat": "pos", "C": 0.001, "test": 0.51, "train_time_s": 0.10930228233337402}
+{"dataset": "Synth-spacing", "model": "PosOH-LR", "rep": 1, "fold": 2, "val": 0.5125, "feat": "pos", "C": 0.001, "test": 0.5283333333333333, "train_time_s": 0.12422704696655273}
+{"dataset": "Synth-spacing", "model": "PosOH-LR", "rep": 1, "fold": 3, "val": 0.4375, "feat": "pos", "C": 1, "test": 0.5166666666666667, "train_time_s": 0.20380115509033203}
+{"dataset": "Synth-spacing", "model": "PosOH-LR", "rep": 1, "fold": 4, "val": 0.5041666666666667, "feat": "pos", "C": 0.1, "test": 0.5366666666666666, "train_time_s": 0.13026213645935059}
+{"dataset": "Synth-spacing", "model": "PosOH-LR", "rep": 2, "fold": 0, "val": 0.5208333333333334, "feat": "pos", "C": 0.01, "test": 0.5116666666666667, "train_time_s": 0.10758495330810547}
+{"dataset": "Synth-spacing", "model": "PosOH-LR", "rep": 2, "fold": 1, "val": 0.4708333333333333, "feat": "pos", "C": 0.01, "test": 0.5066666666666667, "train_time_s": 0.10283756256103516}
+{"dataset": "Synth-spacing", "model": "PosOH-LR", "rep": 2, "fold": 2, "val": 0.5583333333333333, "feat": "pos", "C": 0.01, "test": 0.5166666666666667, "train_time_s": 0.10053277015686035}
+{"dataset": "Synth-spacing", "model": "PosOH-LR", "rep": 2, "fold": 3, "val": 0.475, "feat": "pos", "C": 0.001, "test": 0.5066666666666667, "train_time_s": 0.09986543655395508}
+{"dataset": "Synth-spacing", "model": "PosOH-LR", "rep": 2, "fold": 4, "val": 0.5125, "feat": "pos", "C": 0.01, "test": 0.4766666666666667, "train_time_s": 0.12532401084899902}

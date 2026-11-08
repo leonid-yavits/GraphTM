@@ -1,0 +1,15 @@
+{"dataset": "Synth-spacing", "model": "DeePromoter", "rep": 0, "fold": 0, "val": 1.0, "epoch": 23, "test": 0.9883333333333333, "train_time_s": 53.925575971603394}
+{"dataset": "Synth-spacing", "model": "DeePromoter", "rep": 0, "fold": 1, "val": 1.0, "epoch": 23, "test": 0.995, "train_time_s": 42.10807681083679}
+{"dataset": "Synth-spacing", "model": "DeePromoter", "rep": 0, "fold": 2, "val": 0.9833333333333333, "epoch": 26, "test": 0.9916666666666667, "train_time_s": 38.987099170684814}
+{"dataset": "Synth-spacing", "model": "DeePromoter", "rep": 0, "fold": 3, "val": 0.9833333333333333, "epoch": 27, "test": 0.9816666666666667, "train_time_s": 42.90431833267212}
+{"dataset": "Synth-spacing", "model": "DeePromoter", "rep": 0, "fold": 4, "val": 0.9875, "epoch": 29, "test": 0.995, "train_time_s": 37.59114670753479}
+{"dataset": "Synth-spacing", "model": "DeePromoter", "rep": 1, "fold": 0, "val": 0.9958333333333333, "epoch": 20, "test": 0.99, "train_time_s": 38.28293299674988}
+{"dataset": "Synth-spacing", "model": "DeePromoter", "rep": 1, "fold": 1, "val": 0.9958333333333333, "epoch": 16, "test": 0.9783333333333334, "train_time_s": 38.61996674537659}
+{"dataset": "Synth-spacing", "model": "DeePromoter", "rep": 1, "fold": 2, "val": 0.9916666666666667, "epoch": 22, "test": 0.9883333333333333, "train_time_s": 38.52795171737671}
+{"dataset": "Synth-spacing", "model": "DeePromoter", "rep": 1, "fold": 3, "val": 0.9916666666666667, "epoch": 29, "test": 0.98, "train_time_s": 40.535940408706665}
+{"dataset": "Synth-spacing", "model": "DeePromoter", "rep": 1, "fold": 4, "val": 1.0, "epoch": 14, "test": 0.9833333333333333, "train_time_s": 39.121745586395264}
+{"dataset": "Synth-spacing", "model": "DeePromoter", "rep": 2, "fold": 0, "val": 0.9916666666666667, "epoch": 26, "test": 0.985, "train_time_s": 39.01167631149292}
+{"dataset": "Synth-spacing", "model": "DeePromoter", "rep": 2, "fold": 1, "val": 0.9916666666666667, "epoch": 24, "test": 0.98, "train_time_s": 40.228238344192505}
+{"dataset": "Synth-spacing", "model": "DeePromoter", "rep": 2, "fold": 2, "val": 0.9708333333333333, "epoch": 24, "test": 0.9833333333333333, "train_time_s": 41.27393841743469}
+{"dataset": "Synth-spacing", "model": "DeePromoter", "rep": 2, "fold": 3, "val": 1.0, "epoch": 13, "test": 0.9783333333333334, "train_time_s": 43.161131381988525}
+{"dataset": "Synth-spacing", "model": "DeePromoter", "rep": 2, "fold": 4, "val": 1.0, "epoch": 29, "test": 0.99, "train_time_s": 45.37570881843567}

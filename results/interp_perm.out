@@ -1,0 +1,36 @@
+Ecoli-shuf 0 0 0.56
+Ecoli-shuf 0 1 0.575
+Ecoli-shuf 0 2 0.597
+Ecoli-shuf 0 3 0.59
+Ecoli-shuf 0 4 0.53
+Ecoli-shuf 1 0 0.582
+Ecoli-shuf 1 1 0.537
+Ecoli-shuf 1 2 0.575
+Ecoli-shuf 1 3 0.56
+Ecoli-shuf 1 4 0.612
+Ecoli-shuf 2 0 0.619
+Ecoli-shuf 2 1 0.597
+Ecoli-shuf 2 2 0.582
+Ecoli-shuf 2 3 0.552
+Ecoli-shuf 2 4 0.582
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+Ecoli-native 0 0 0.814
+Ecoli-native 0 1 0.752
+Ecoli-native 0 2 0.739
+Ecoli-native 0 3 0.785
+Ecoli-native 0 4 0.805
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+Ecoli-native 1 0 0.814
+Ecoli-native 1 1 0.779
+Ecoli-native 1 2 0.808
+Ecoli-native 1 3 0.779
+Ecoli-native 1 4 0.743
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+Ecoli-native 2 0 0.792
+Ecoli-native 2 1 0.752
+Ecoli-native 2 2 0.788
+Ecoli-native 2 3 0.775
+Ecoli-native 2 4 0.795

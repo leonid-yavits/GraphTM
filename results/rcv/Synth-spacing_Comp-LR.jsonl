@@ -1,0 +1,15 @@
+{"dataset": "Synth-spacing", "model": "Comp-LR", "rep": 0, "fold": 0, "val": 0.5166666666666667, "feat": "comp", "C": 0.001, "test": 0.5, "train_time_s": 0.09033656120300293}
+{"dataset": "Synth-spacing", "model": "Comp-LR", "rep": 0, "fold": 1, "val": 0.4666666666666667, "feat": "comp", "C": 0.001, "test": 0.495, "train_time_s": 0.0911405086517334}
+{"dataset": "Synth-spacing", "model": "Comp-LR", "rep": 0, "fold": 2, "val": 0.44583333333333336, "feat": "comp", "C": 0.001, "test": 0.495, "train_time_s": 0.22244930267333984}
+{"dataset": "Synth-spacing", "model": "Comp-LR", "rep": 0, "fold": 3, "val": 0.5166666666666667, "feat": "comp", "C": 0.001, "test": 0.49166666666666664, "train_time_s": 0.08465862274169922}
+{"dataset": "Synth-spacing", "model": "Comp-LR", "rep": 0, "fold": 4, "val": 0.525, "feat": "comp", "C": 0.001, "test": 0.49666666666666665, "train_time_s": 0.1167910099029541}
+{"dataset": "Synth-spacing", "model": "Comp-LR", "rep": 1, "fold": 0, "val": 0.44583333333333336, "feat": "comp", "C": 10, "test": 0.5216666666666666, "train_time_s": 0.11121940612792969}
+{"dataset": "Synth-spacing", "model": "Comp-LR", "rep": 1, "fold": 1, "val": 0.5, "feat": "comp", "C": 0.001, "test": 0.49833333333333335, "train_time_s": 0.08146214485168457}
+{"dataset": "Synth-spacing", "model": "Comp-LR", "rep": 1, "fold": 2, "val": 0.45416666666666666, "feat": "comp", "C": 0.001, "test": 0.5366666666666666, "train_time_s": 0.07333850860595703}
+{"dataset": "Synth-spacing", "model": "Comp-LR", "rep": 1, "fold": 3, "val": 0.42916666666666664, "feat": "comp", "C": 0.001, "test": 0.4716666666666667, "train_time_s": 0.08326983451843262}
+{"dataset": "Synth-spacing", "model": "Comp-LR", "rep": 1, "fold": 4, "val": 0.44166666666666665, "feat": "comp", "C": 1, "test": 0.5116666666666667, "train_time_s": 0.09052920341491699}
+{"dataset": "Synth-spacing", "model": "Comp-LR", "rep": 2, "fold": 0, "val": 0.4375, "feat": "comp", "C": 0.001, "test": 0.5066666666666667, "train_time_s": 0.07800579071044922}
+{"dataset": "Synth-spacing", "model": "Comp-LR", "rep": 2, "fold": 1, "val": 0.475, "feat": "comp", "C": 0.01, "test": 0.5, "train_time_s": 0.09619879722595215}
+{"dataset": "Synth-spacing", "model": "Comp-LR", "rep": 2, "fold": 2, "val": 0.4625, "feat": "comp", "C": 0.001, "test": 0.49333333333333335, "train_time_s": 0.07985854148864746}
+{"dataset": "Synth-spacing", "model": "Comp-LR", "rep": 2, "fold": 3, "val": 0.5208333333333334, "feat": "comp", "C": 0.01, "test": 0.5266666666666666, "train_time_s": 0.10611724853515625}
+{"dataset": "Synth-spacing", "model": "Comp-LR", "rep": 2, "fold": 4, "val": 0.5166666666666667, "feat": "comp", "C": 0.001, "test": 0.49833333333333335, "train_time_s": 0.10072469711303711}

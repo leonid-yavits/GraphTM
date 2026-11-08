@@ -1,0 +1,15 @@
+{"dataset": "Synth-spacing", "model": "gkm-LR", "rep": 0, "fold": 0, "val": 0.5666666666666667, "feat": "g6k4", "C": 0.01, "test": 0.54, "train_time_s": 23.989227056503296}
+{"dataset": "Synth-spacing", "model": "gkm-LR", "rep": 0, "fold": 1, "val": 0.5416666666666666, "feat": "g6k4", "C": 1, "test": 0.495, "train_time_s": 20.729097366333008}
+{"dataset": "Synth-spacing", "model": "gkm-LR", "rep": 0, "fold": 2, "val": 0.525, "feat": "g6k4", "C": 0.01, "test": 0.485, "train_time_s": 21.96683382987976}
+{"dataset": "Synth-spacing", "model": "gkm-LR", "rep": 0, "fold": 3, "val": 0.5541666666666667, "feat": "g8k4", "C": 1, "test": 0.49, "train_time_s": 21.431824207305908}
+{"dataset": "Synth-spacing", "model": "gkm-LR", "rep": 0, "fold": 4, "val": 0.5125, "feat": "g6k4", "C": 0.01, "test": 0.5316666666666666, "train_time_s": 25.155465602874756}
+{"dataset": "Synth-spacing", "model": "gkm-LR", "rep": 1, "fold": 0, "val": 0.5166666666666667, "feat": "g8k4", "C": 0.1, "test": 0.495, "train_time_s": 21.637041807174683}
+{"dataset": "Synth-spacing", "model": "gkm-LR", "rep": 1, "fold": 1, "val": 0.5208333333333334, "feat": "g6k4", "C": 10, "test": 0.5333333333333333, "train_time_s": 23.418070793151855}
+{"dataset": "Synth-spacing", "model": "gkm-LR", "rep": 1, "fold": 2, "val": 0.55, "feat": "g6k4", "C": 1, "test": 0.5116666666666667, "train_time_s": 22.472445964813232}
+{"dataset": "Synth-spacing", "model": "gkm-LR", "rep": 1, "fold": 3, "val": 0.5583333333333333, "feat": "g8k4", "C": 10, "test": 0.47, "train_time_s": 21.180018186569214}
+{"dataset": "Synth-spacing", "model": "gkm-LR", "rep": 1, "fold": 4, "val": 0.5291666666666667, "feat": "g6k4", "C": 1, "test": 0.49, "train_time_s": 26.361891508102417}
+{"dataset": "Synth-spacing", "model": "gkm-LR", "rep": 2, "fold": 0, "val": 0.5416666666666666, "feat": "g6k4", "C": 0.001, "test": 0.5266666666666666, "train_time_s": 23.339297771453857}
+{"dataset": "Synth-spacing", "model": "gkm-LR", "rep": 2, "fold": 1, "val": 0.5458333333333333, "feat": "g8k4", "C": 0.001, "test": 0.4766666666666667, "train_time_s": 22.633790493011475}
+{"dataset": "Synth-spacing", "model": "gkm-LR", "rep": 2, "fold": 2, "val": 0.5583333333333333, "feat": "g6k4", "C": 1, "test": 0.5083333333333333, "train_time_s": 22.789182424545288}
+{"dataset": "Synth-spacing", "model": "gkm-LR", "rep": 2, "fold": 3, "val": 0.5416666666666666, "feat": "g8k4", "C": 10, "test": 0.48, "train_time_s": 22.96422052383423}
+{"dataset": "Synth-spacing", "model": "gkm-LR", "rep": 2, "fold": 4, "val": 0.5291666666666667, "feat": "g6k4", "C": 0.1, "test": 0.505, "train_time_s": 22.662646293640137}

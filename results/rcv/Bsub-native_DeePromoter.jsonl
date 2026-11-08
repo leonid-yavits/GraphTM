@@ -1,0 +1,15 @@
+{"dataset": "Bsub-native", "model": "DeePromoter", "rep": 0, "fold": 0, "val": 0.9545454545454546, "epoch": 29, "test": 0.9272727272727272, "train_time_s": 16.265198707580566}
+{"dataset": "Bsub-native", "model": "DeePromoter", "rep": 0, "fold": 1, "val": 0.9363636363636364, "epoch": 24, "test": 0.9054545454545454, "train_time_s": 15.934524297714233}
+{"dataset": "Bsub-native", "model": "DeePromoter", "rep": 0, "fold": 2, "val": 0.9545454545454546, "epoch": 20, "test": 0.9127272727272727, "train_time_s": 16.20674157142639}
+{"dataset": "Bsub-native", "model": "DeePromoter", "rep": 0, "fold": 3, "val": 0.9272727272727272, "epoch": 25, "test": 0.9087591240875912, "train_time_s": 16.936394453048706}
+{"dataset": "Bsub-native", "model": "DeePromoter", "rep": 0, "fold": 4, "val": 0.9545454545454546, "epoch": 29, "test": 0.9087591240875912, "train_time_s": 16.3188259601593}
+{"dataset": "Bsub-native", "model": "DeePromoter", "rep": 1, "fold": 0, "val": 0.9272727272727272, "epoch": 24, "test": 0.9490909090909091, "train_time_s": 15.824546098709106}
+{"dataset": "Bsub-native", "model": "DeePromoter", "rep": 1, "fold": 1, "val": 0.9181818181818182, "epoch": 29, "test": 0.9236363636363636, "train_time_s": 15.485025644302368}
+{"dataset": "Bsub-native", "model": "DeePromoter", "rep": 1, "fold": 2, "val": 0.9545454545454546, "epoch": 29, "test": 0.9381818181818182, "train_time_s": 15.58580470085144}
+{"dataset": "Bsub-native", "model": "DeePromoter", "rep": 1, "fold": 3, "val": 0.9363636363636364, "epoch": 29, "test": 0.9014598540145985, "train_time_s": 16.049538135528564}
+{"dataset": "Bsub-native", "model": "DeePromoter", "rep": 1, "fold": 4, "val": 0.9363636363636364, "epoch": 29, "test": 0.9087591240875912, "train_time_s": 15.72175669670105}
+{"dataset": "Bsub-native", "model": "DeePromoter", "rep": 2, "fold": 0, "val": 0.9363636363636364, "epoch": 29, "test": 0.8945454545454545, "train_time_s": 15.138091087341309}
+{"dataset": "Bsub-native", "model": "DeePromoter", "rep": 2, "fold": 1, "val": 0.9545454545454546, "epoch": 22, "test": 0.9345454545454546, "train_time_s": 15.149922370910645}
+{"dataset": "Bsub-native", "model": "DeePromoter", "rep": 2, "fold": 2, "val": 0.9727272727272728, "epoch": 21, "test": 0.9054545454545454, "train_time_s": 14.367464065551758}
+{"dataset": "Bsub-native", "model": "DeePromoter", "rep": 2, "fold": 3, "val": 0.9636363636363636, "epoch": 24, "test": 0.9124087591240876, "train_time_s": 15.193619966506958}
+{"dataset": "Bsub-native", "model": "DeePromoter", "rep": 2, "fold": 4, "val": 0.9454545454545454, "epoch": 18, "test": 0.9379562043795621, "train_time_s": 15.093632698059082}

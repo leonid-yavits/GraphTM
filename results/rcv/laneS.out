@@ -1,0 +1,22 @@
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+Synth-spacing DeePromoter 0 0 1.0 0.988 54s
+Synth-spacing DeePromoter 0 1 1.0 0.995 42s
+Synth-spacing DeePromoter 0 2 0.983 0.992 39s
+Synth-spacing DeePromoter 0 3 0.983 0.982 43s
+Synth-spacing DeePromoter 0 4 0.988 0.995 38s
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+Synth-spacing DeePromoter 1 0 0.996 0.99 38s
+Synth-spacing DeePromoter 1 1 0.996 0.978 39s
+Synth-spacing DeePromoter 1 2 0.992 0.988 39s
+Synth-spacing DeePromoter 1 3 0.992 0.98 41s
+Synth-spacing DeePromoter 1 4 1.0 0.983 39s
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+Synth-spacing DeePromoter 2 0 0.992 0.985 39s
+Synth-spacing DeePromoter 2 1 0.992 0.98 40s
+Synth-spacing DeePromoter 2 2 0.971 0.983 41s
+Synth-spacing DeePromoter 2 3 1.0 0.978 43s
+Synth-spacing DeePromoter 2 4 1.0 0.99 45s
+LANES_DONE

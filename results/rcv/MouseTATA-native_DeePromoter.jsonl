@@ -1,0 +1,15 @@
+{"dataset": "MouseTATA-native", "model": "DeePromoter", "rep": 0, "fold": 0, "val": 0.9351851851851852, "epoch": 21, "test": 0.9354243542435424, "train_time_s": 59.73390579223633}
+{"dataset": "MouseTATA-native", "model": "DeePromoter", "rep": 0, "fold": 1, "val": 0.9722222222222222, "epoch": 27, "test": 0.9298892988929889, "train_time_s": 59.56140756607056}
+{"dataset": "MouseTATA-native", "model": "DeePromoter", "rep": 0, "fold": 2, "val": 0.9444444444444444, "epoch": 13, "test": 0.9391143911439115, "train_time_s": 60.96494197845459}
+{"dataset": "MouseTATA-native", "model": "DeePromoter", "rep": 0, "fold": 3, "val": 0.9722222222222222, "epoch": 27, "test": 0.9075785582255084, "train_time_s": 60.42533087730408}
+{"dataset": "MouseTATA-native", "model": "DeePromoter", "rep": 0, "fold": 4, "val": 0.9398148148148148, "epoch": 24, "test": 0.9408502772643254, "train_time_s": 57.564616441726685}
+{"dataset": "MouseTATA-native", "model": "DeePromoter", "rep": 1, "fold": 0, "val": 0.9583333333333334, "epoch": 25, "test": 0.9354243542435424, "train_time_s": 57.38447880744934}
+{"dataset": "MouseTATA-native", "model": "DeePromoter", "rep": 1, "fold": 1, "val": 0.9490740740740741, "epoch": 20, "test": 0.9095940959409594, "train_time_s": 56.88276743888855}
+{"dataset": "MouseTATA-native", "model": "DeePromoter", "rep": 1, "fold": 2, "val": 0.9629629629629629, "epoch": 29, "test": 0.9464944649446494, "train_time_s": 60.42847776412964}
+{"dataset": "MouseTATA-native", "model": "DeePromoter", "rep": 1, "fold": 3, "val": 0.9583333333333334, "epoch": 16, "test": 0.9297597042513863, "train_time_s": 59.98201513290405}
+{"dataset": "MouseTATA-native", "model": "DeePromoter", "rep": 1, "fold": 4, "val": 0.9398148148148148, "epoch": 26, "test": 0.9242144177449169, "train_time_s": 60.88532209396362}
+{"dataset": "MouseTATA-native", "model": "DeePromoter", "rep": 2, "fold": 0, "val": 0.9351851851851852, "epoch": 29, "test": 0.9372693726937269, "train_time_s": 60.163949966430664}
+{"dataset": "MouseTATA-native", "model": "DeePromoter", "rep": 2, "fold": 1, "val": 0.9537037037037037, "epoch": 14, "test": 0.9243542435424354, "train_time_s": 59.96285057067871}
+{"dataset": "MouseTATA-native", "model": "DeePromoter", "rep": 2, "fold": 2, "val": 0.9583333333333334, "epoch": 17, "test": 0.9520295202952029, "train_time_s": 58.920761823654175}
+{"dataset": "MouseTATA-native", "model": "DeePromoter", "rep": 2, "fold": 3, "val": 0.9490740740740741, "epoch": 16, "test": 0.933456561922366, "train_time_s": 58.912654876708984}
+{"dataset": "MouseTATA-native", "model": "DeePromoter", "rep": 2, "fold": 4, "val": 0.9305555555555556, "epoch": 26, "test": 0.9390018484288355, "train_time_s": 62.43043351173401}

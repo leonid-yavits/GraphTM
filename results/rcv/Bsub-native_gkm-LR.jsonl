@@ -1,0 +1,15 @@
+{"dataset": "Bsub-native", "model": "gkm-LR", "rep": 0, "fold": 0, "val": 0.9181818181818182, "feat": "g6k4", "C": 10, "test": 0.8727272727272727, "train_time_s": 6.496248722076416}
+{"dataset": "Bsub-native", "model": "gkm-LR", "rep": 0, "fold": 1, "val": 0.9272727272727272, "feat": "g6k4", "C": 0.1, "test": 0.9163636363636364, "train_time_s": 6.9162986278533936}
+{"dataset": "Bsub-native", "model": "gkm-LR", "rep": 0, "fold": 2, "val": 0.9, "feat": "g6k4", "C": 0.01, "test": 0.9054545454545454, "train_time_s": 7.043144226074219}
+{"dataset": "Bsub-native", "model": "gkm-LR", "rep": 0, "fold": 3, "val": 0.9181818181818182, "feat": "g8k4", "C": 0.1, "test": 0.9087591240875912, "train_time_s": 6.590425729751587}
+{"dataset": "Bsub-native", "model": "gkm-LR", "rep": 0, "fold": 4, "val": 0.9, "feat": "g6k4", "C": 10, "test": 0.8832116788321168, "train_time_s": 6.712332010269165}
+{"dataset": "Bsub-native", "model": "gkm-LR", "rep": 1, "fold": 0, "val": 0.8818181818181818, "feat": "g8k4", "C": 0.01, "test": 0.9127272727272727, "train_time_s": 6.788362503051758}
+{"dataset": "Bsub-native", "model": "gkm-LR", "rep": 1, "fold": 1, "val": 0.9090909090909091, "feat": "g6k4", "C": 10, "test": 0.92, "train_time_s": 7.043530702590942}
+{"dataset": "Bsub-native", "model": "gkm-LR", "rep": 1, "fold": 2, "val": 0.8272727272727273, "feat": "g6k4", "C": 0.001, "test": 0.8763636363636363, "train_time_s": 6.068374395370483}
+{"dataset": "Bsub-native", "model": "gkm-LR", "rep": 1, "fold": 3, "val": 0.9, "feat": "g6k4", "C": 10, "test": 0.9014598540145985, "train_time_s": 6.042786121368408}
+{"dataset": "Bsub-native", "model": "gkm-LR", "rep": 1, "fold": 4, "val": 0.8727272727272727, "feat": "g8k4", "C": 0.01, "test": 0.8868613138686131, "train_time_s": 6.294835805892944}
+{"dataset": "Bsub-native", "model": "gkm-LR", "rep": 2, "fold": 0, "val": 0.8909090909090909, "feat": "g6k4", "C": 0.1, "test": 0.88, "train_time_s": 6.817200660705566}
+{"dataset": "Bsub-native", "model": "gkm-LR", "rep": 2, "fold": 1, "val": 0.9272727272727272, "feat": "g6k4", "C": 1, "test": 0.9163636363636364, "train_time_s": 6.978759527206421}
+{"dataset": "Bsub-native", "model": "gkm-LR", "rep": 2, "fold": 2, "val": 0.9272727272727272, "feat": "g8k4", "C": 0.1, "test": 0.8981818181818182, "train_time_s": 6.673593282699585}
+{"dataset": "Bsub-native", "model": "gkm-LR", "rep": 2, "fold": 3, "val": 0.9363636363636364, "feat": "g6k4", "C": 1, "test": 0.8978102189781022, "train_time_s": 6.323662757873535}
+{"dataset": "Bsub-native", "model": "gkm-LR", "rep": 2, "fold": 4, "val": 0.9545454545454546, "feat": "g6k4", "C": 1, "test": 0.9051094890510949, "train_time_s": 6.5429980754852295}

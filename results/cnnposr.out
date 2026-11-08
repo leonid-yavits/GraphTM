@@ -1,0 +1,15 @@
+MouseTATA-shuf CNN-posR 0 0.949 0.921
+MouseTATA-shuf CNN-posR 1 0.958 0.924
+MouseTATA-shuf CNN-posR 2 0.935 0.939
+MouseTATA-shuf CNN-posR 3 0.949 0.941
+MouseTATA-shuf CNN-posR 4 0.94 0.926
+MouseTATA-native CNN-posR 0 0.926 0.919
+MouseTATA-native CNN-posR 1 0.954 0.932
+MouseTATA-native CNN-posR 2 0.935 0.93
+MouseTATA-native CNN-posR 3 0.963 0.878
+MouseTATA-native CNN-posR 4 0.921 0.904
+Synth-spacing CNN-posR 0 0.567 0.508
+Synth-spacing CNN-posR 1 0.554 0.548
+Synth-spacing CNN-posR 2 0.542 0.487
+Synth-spacing CNN-posR 3 0.617 0.483
+Synth-spacing CNN-posR 4 0.558 0.502

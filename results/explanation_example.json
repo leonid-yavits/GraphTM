@@ -1,0 +1,67 @@
+{
+ "task": "Ecoli-native",
+ "split": "rep0 fold0",
+ "cfg": "w3-pub",
+ "score": 526.0,
+ "n_pos_correct": 131,
+ "seq_m15_m1": "CCTATTTTGCTTCTC",
+ "seq": "TCATAAAACTGTCATATTCCTTACATATAACTGTCACCTGTTTGTCCTATTTTGCTTCTCGTAGCCAACAAACAATGCTTT",
+ "fired": [
+  {
+   "rank": 5,
+   "weight": 143,
+   "pos": [
+    "A@1",
+    "A@2",
+    "T@-3",
+    "P0"
+   ],
+   "nneg": 4,
+   "nodes": [
+    -57
+   ]
+  },
+  {
+   "rank": 13,
+   "weight": 115,
+   "pos": [
+    "A@-1",
+    "C@-3",
+    "T@-2",
+    "P6"
+   ],
+   "nneg": 9,
+   "nodes": [
+    -11
+   ]
+  },
+  {
+   "rank": 19,
+   "weight": 96,
+   "pos": [
+    "A@2",
+    "T@3",
+    "P5"
+   ],
+   "nneg": 10,
+   "nodes": [
+    -14
+   ]
+  },
+  {
+   "rank": 20,
+   "weight": 95,
+   "pos": [
+    "A@1",
+    "T@0",
+    "T@2",
+    "P5"
+   ],
+   "nneg": 5,
+   "nodes": [
+    -13
+   ]
+  }
+ ],
+ "total_top20_weight": 2542
+}

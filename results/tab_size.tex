@@ -1,0 +1,12 @@
+\begin{tabular}{lcccccc}
+\toprule
+Model & MUTAG & PTC & PROTEINS & NCI1 & IMDB-B & IMDB-M \\
+\midrule
+Bag-of-labels LR (fp32) & 0.3 & 0.6 & 0.1 & 1.2 & 2.1 & 5.8 \\
+GCN (fp32) & 551 & 576 & 543 & 612 & 670 & 660 \\
+GraphSAGE (fp32) & 827 & 877 & 811 & 950 & 1065 & 1043 \\
+GIN (fp32) & 998 & 1023 & 990 & 1062 & 1121 & 1118 \\
+GraphTM, dense masks & 18 & 25 & 9.4 & 549 & 573 & 70 \\
+GraphTM-thr, dense masks & 18 & 29 & 14 & 49 & 72 & 70 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,15 @@
+{"dataset": "MouseTATA-native", "model": "CNN-pos", "rep": 0, "fold": 0, "val": 0.9259259259259259, "epoch": 50, "restarts": 1, "test": 0.9188191881918819, "train_time_s": 102.91855978965759}
+{"dataset": "MouseTATA-native", "model": "CNN-pos", "rep": 0, "fold": 1, "val": 0.9537037037037037, "epoch": 50, "restarts": 0, "test": 0.9317343173431735, "train_time_s": 52.92624354362488}
+{"dataset": "MouseTATA-native", "model": "CNN-pos", "rep": 0, "fold": 2, "val": 0.9351851851851852, "epoch": 52, "restarts": 0, "test": 0.9298892988929889, "train_time_s": 51.76059818267822}
+{"dataset": "MouseTATA-native", "model": "CNN-pos", "rep": 0, "fold": 3, "val": 0.9629629629629629, "epoch": 40, "restarts": 0, "test": 0.878003696857671, "train_time_s": 53.007967710494995}
+{"dataset": "MouseTATA-native", "model": "CNN-pos", "rep": 0, "fold": 4, "val": 0.9212962962962963, "epoch": 41, "restarts": 0, "test": 0.9038817005545287, "train_time_s": 52.73567032814026}
+{"dataset": "MouseTATA-native", "model": "CNN-pos", "rep": 1, "fold": 0, "val": 0.9537037037037037, "epoch": 11, "restarts": 0, "test": 0.9188191881918819, "train_time_s": 49.50421094894409}
+{"dataset": "MouseTATA-native", "model": "CNN-pos", "rep": 1, "fold": 1, "val": 0.9629629629629629, "epoch": 43, "restarts": 0, "test": 0.9077490774907749, "train_time_s": 51.85847020149231}
+{"dataset": "MouseTATA-native", "model": "CNN-pos", "rep": 1, "fold": 2, "val": 0.9305555555555556, "epoch": 57, "restarts": 0, "test": 0.9059040590405905, "train_time_s": 51.331780195236206}
+{"dataset": "MouseTATA-native", "model": "CNN-pos", "rep": 1, "fold": 3, "val": 0.9398148148148148, "epoch": 58, "restarts": 0, "test": 0.922365988909427, "train_time_s": 50.45639657974243}
+{"dataset": "MouseTATA-native", "model": "CNN-pos", "rep": 1, "fold": 4, "val": 0.9444444444444444, "epoch": 52, "restarts": 0, "test": 0.9131238447319778, "train_time_s": 50.79224419593811}
+{"dataset": "MouseTATA-native", "model": "CNN-pos", "rep": 2, "fold": 0, "val": 0.9259259259259259, "epoch": 29, "restarts": 0, "test": 0.915129151291513, "train_time_s": 51.53919959068298}
+{"dataset": "MouseTATA-native", "model": "CNN-pos", "rep": 2, "fold": 1, "val": 0.9120370370370371, "epoch": 21, "restarts": 0, "test": 0.9077490774907749, "train_time_s": 56.330721378326416}
+{"dataset": "MouseTATA-native", "model": "CNN-pos", "rep": 2, "fold": 2, "val": 0.9398148148148148, "epoch": 55, "restarts": 0, "test": 0.915129151291513, "train_time_s": 54.31178069114685}
+{"dataset": "MouseTATA-native", "model": "CNN-pos", "rep": 2, "fold": 3, "val": 0.9259259259259259, "epoch": 19, "restarts": 0, "test": 0.8964879852125693, "train_time_s": 53.137534618377686}
+{"dataset": "MouseTATA-native", "model": "CNN-pos", "rep": 2, "fold": 4, "val": 0.9351851851851852, "epoch": 43, "restarts": 0, "test": 0.9168207024029574, "train_time_s": 55.228798627853394}

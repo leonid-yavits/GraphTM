@@ -1,0 +1,37 @@
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+& & \multicolumn{3}{c}{GraphTM on AP} & \multicolumn{6}{c}{Digital datapath, nJ/graph} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-11}
+& & & & & \multicolumn{2}{c}{GraphTM} & & & & \\
+\cmidrule(lr){6-7}
+Task & $N$ & nJ & ns & kbit & dense & sparse & GIN8 & CNN8 & DeePr8 & Linear \\
+\midrule
+MUTAG & 18 & \hyp{0.43} & \hyp{304.4} & 19 & \hyp{0.98} & \hyp{0.71} & \hyp{150} & -- & -- & \hyp{0.013} \\
+PTC & 26 & \hyp{0.71} & \hyp{384.2} & 31 & \hyp{1.91} & \hyp{1.13} & \hyp{222} & -- & -- & \hyp{0.022} \\
+PROTEINS & 39 & \hyp{0.99} & \hyp{513.6} & 14 & \hyp{1.59} & \hyp{1.59} & \hyp{324} & -- & -- & \hyp{0.026} \\
+NCI1 & 30 & \hyp{0.99} & \hyp{424.1} & 50 & \hyp{3.76} & \hyp{1.51} & \hyp{264} & -- & -- & \hyp{0.027} \\
+IMDB-B & 20 & \hyp{1.11} & \hyp{324.4} & 74 & \hyp{3.88} & \hyp{1.48} & \hyp{186} & -- & -- & \hyp{0.018} \\
+IMDB-M & 13 & \hyp{0.68} & \hyp{317.0} & 71 & \hyp{2.28} & \hyp{0.92} & \hyp{120} & -- & -- & \hyp{0.018} \\
+\midrule
+Synthetic & 100 & \hyp{3.77} & \hyp{1125.0} & 112 & \hyp{23.84} & \hyp{7.34} & \hyp{830} & \hyp{4.8} & \hyp{330} & \hyp{0.121} \\
+E.\,coli shuf. & 81 & \hyp{1.43} & \hyp{933.0} & 55 & \hyp{8.93} & \hyp{4.07} & \hyp{672} & \hyp{14.6} & \hyp{241} & \hyp{0.078} \\
+Mouse shuf. & 251 & \hyp{3.56} & \hyp{2633.0} & 47 & \hyp{22.92} & \hyp{11.63} & \hyp{2083}$^\dagger$ & \hyp{93.9} & \hyp{904} & \hyp{0.301} \\
+Human shuf. & 251 & \hyp{9.29} & \hyp{2637.0} & 70 & \hyp{40.29} & \hyp{14.18} & \hyp{2083}$^\dagger$ & \hyp{6.7} & \hyp{1442} & \hyp{0.302} \\
+E.\,coli nat. & 81 & \hyp{1.76} & \hyp{933.0} & 66 & \hyp{11.01} & \hyp{4.45} & \hyp{672} & \hyp{14.6} & \hyp{241} & \hyp{0.174} \\
+B.\,sub.\ nat. & 81 & \hyp{1.77} & \hyp{933.0} & 64 & \hyp{10.77} & \hyp{4.37} & \hyp{672} & \hyp{14.6} & \hyp{241} & \hyp{0.097} \\
+Mouse nat. & 251 & \hyp{4.65} & \hyp{2634.3} & 47 & \hyp{24.02} & \hyp{11.47} & \hyp{2083}$^\dagger$ & \hyp{93.9} & \hyp{904} & \hyp{0.301} \\
+\bottomrule
+\end{tabular}
+MUTAG {'input fetch': 78.7, 'load (write node features)': 30.9, 'clause search, layer 0': 19.8, 'message writes': 0.0, 'clause search, message layers': 0.0, 'tag readout (count/OR)': 255.0, 'class sums': 30.0, 'model fetch (amortized)': 13.1}
+PTC {'input fetch': 121.8, 'load (write node features)': 93.4, 'clause search, layer 0': 59.8, 'message writes': 0.0, 'clause search, message layers': 0.0, 'tag readout (count/OR)': 375.0, 'class sums': 30.0, 'model fetch (amortized)': 30.9}
+PROTEINS {'input fetch': 297.4, 'load (write node features)': 42.7, 'clause search, layer 0': 27.3, 'message writes': 0.0, 'clause search, message layers': 0.0, 'tag readout (count/OR)': 570.0, 'class sums': 30.0, 'model fetch (amortized)': 20.8}
+NCI1 {'input fetch': 157.2, 'load (write node features)': 192.2, 'clause search, layer 0': 123.0, 'message writes': 0.0, 'clause search, message layers': 0.0, 'tag readout (count/OR)': 435.0, 'class sums': 30.0, 'model fetch (amortized)': 57.4}
+IMDBBINARY {'input fetch': 345.4, 'load (write node features)': 203.1, 'clause search, layer 0': 130.0, 'message writes': 0.0, 'clause search, message layers': 0.0, 'tag readout (count/OR)': 285.0, 'class sums': 30.0, 'model fetch (amortized)': 113.4}
+IMDBMULTI {'input fetch': 189.2, 'load (write node features)': 119.8, 'clause search, layer 0': 76.7, 'message writes': 0.0, 'clause search, message layers': 0.0, 'tag readout (count/OR)': 180.0, 'class sums': 45.0, 'model fetch (amortized)': 70.4}
+Synth-spacing {'input fetch': 62.5, 'load (write node features)': 1593.8, 'clause search, layer 0': 1020.0, 'message writes': 0.0, 'clause search, message layers': 0.0, 'tag readout (count/OR)': 187.5, 'class sums': 30.0, 'model fetch (amortized)': 875.0}
+Ecoli-shuf {'input fetch': 50.6, 'load (write node features)': 582.2, 'clause search, layer 0': 372.6, 'message writes': 0.0, 'clause search, message layers': 0.0, 'tag readout (count/OR)': 151.9, 'class sums': 30.0, 'model fetch (amortized)': 245.8}
+MouseTATA-shuf {'input fetch': 156.9, 'load (write node features)': 1490.3, 'clause search, layer 0': 953.8, 'message writes': 0.0, 'clause search, message layers': 0.0, 'tag readout (count/OR)': 470.6, 'class sums': 30.0, 'model fetch (amortized)': 459.0}
+HumanNonTATA-shuf {'input fetch': 156.9, 'load (write node features)': 2431.6, 'clause search, layer 0': 1556.2, 'message writes': 0.0, 'clause search, message layers': 0.0, 'tag readout (count/OR)': 3750.0, 'class sums': 30.0, 'model fetch (amortized)': 1367.2}
+Ecoli-native {'input fetch': 50.6, 'load (write node features)': 723.9, 'clause search, layer 0': 463.3, 'message writes': 0.0, 'clause search, message layers': 0.0, 'tag readout (count/OR)': 151.9, 'class sums': 30.0, 'model fetch (amortized)': 335.4}
+Bsub-native {'input fetch': 50.6, 'load (write node features)': 703.7, 'clause search, layer 0': 450.4, 'message writes': 0.0, 'clause search, message layers': 0.0, 'tag readout (count/OR)': 221.8, 'class sums': 30.0, 'model fetch (amortized)': 311.2}
+MouseTATA-native {'input fetch': 156.9, 'load (write node features)': 1490.3, 'clause search, layer 0': 953.8, 'message writes': 0.0, 'clause search, message layers': 0.0, 'tag readout (count/OR)': 1563.8, 'class sums': 30.0, 'model fetch (amortized)': 459.0}

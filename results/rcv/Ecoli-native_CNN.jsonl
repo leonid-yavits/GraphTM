@@ -1,0 +1,15 @@
+{"dataset": "Ecoli-native", "model": "CNN", "rep": 0, "fold": 0, "val": 0.9250814332247557, "epoch": 30, "test": 0.91015625, "train_time_s": 15.311105251312256}
+{"dataset": "Ecoli-native", "model": "CNN", "rep": 0, "fold": 1, "val": 0.9413680781758957, "epoch": 54, "test": 0.91796875, "train_time_s": 14.957865476608276}
+{"dataset": "Ecoli-native", "model": "CNN", "rep": 0, "fold": 2, "val": 0.9381107491856677, "epoch": 44, "test": 0.9088541666666666, "train_time_s": 15.377710819244385}
+{"dataset": "Ecoli-native", "model": "CNN", "rep": 0, "fold": 3, "val": 0.9283387622149837, "epoch": 56, "test": 0.9361979166666666, "train_time_s": 15.170546770095825}
+{"dataset": "Ecoli-native", "model": "CNN", "rep": 0, "fold": 4, "val": 0.9511400651465798, "epoch": 37, "test": 0.9335071707953064, "train_time_s": 14.557101249694824}
+{"dataset": "Ecoli-native", "model": "CNN", "rep": 1, "fold": 0, "val": 0.9218241042345277, "epoch": 28, "test": 0.92578125, "train_time_s": 16.428580284118652}
+{"dataset": "Ecoli-native", "model": "CNN", "rep": 1, "fold": 1, "val": 0.9478827361563518, "epoch": 39, "test": 0.9192708333333334, "train_time_s": 16.099440336227417}
+{"dataset": "Ecoli-native", "model": "CNN", "rep": 1, "fold": 2, "val": 0.9153094462540716, "epoch": 57, "test": 0.93359375, "train_time_s": 15.268072843551636}
+{"dataset": "Ecoli-native", "model": "CNN", "rep": 1, "fold": 3, "val": 0.9120521172638436, "epoch": 30, "test": 0.93359375, "train_time_s": 15.571410179138184}
+{"dataset": "Ecoli-native", "model": "CNN", "rep": 1, "fold": 4, "val": 0.9283387622149837, "epoch": 45, "test": 0.9165580182529335, "train_time_s": 17.284400701522827}
+{"dataset": "Ecoli-native", "model": "CNN", "rep": 2, "fold": 0, "val": 0.9315960912052117, "epoch": 20, "test": 0.9088541666666666, "train_time_s": 17.94403052330017}
+{"dataset": "Ecoli-native", "model": "CNN", "rep": 2, "fold": 1, "val": 0.9381107491856677, "epoch": 43, "test": 0.9244791666666666, "train_time_s": 16.015633821487427}
+{"dataset": "Ecoli-native", "model": "CNN", "rep": 2, "fold": 2, "val": 0.9478827361563518, "epoch": 25, "test": 0.9322916666666666, "train_time_s": 17.053162097930908}
+{"dataset": "Ecoli-native", "model": "CNN", "rep": 2, "fold": 3, "val": 0.9218241042345277, "epoch": 52, "test": 0.9114583333333334, "train_time_s": 17.151305437088013}
+{"dataset": "Ecoli-native", "model": "CNN", "rep": 2, "fold": 4, "val": 0.9511400651465798, "epoch": 31, "test": 0.9230769230769231, "train_time_s": 17.70815920829773}

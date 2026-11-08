@@ -1,0 +1,16 @@
+MouseTATA-native GraphTM {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 3, 'pos': 1, 'cap': 0} 0.829 19s
+MouseTATA-native GraphTM {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 6, 'pos': 1, 'cap': 0} 0.787 20s
+MouseTATA-native GraphTM {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 11, 'pos': 1, 'cap': 0} 0.769 25s
+MouseTATA-native GraphTM {'C': 500, 'T': 250, 's': 10.0, 'depth': 2, 'mil': 16, 'w': 3, 'pos': 1, 'cap': 0} 0.532 209s
+MouseTATA-native GraphTM {'C': 500, 'T': 250, 's': 10.0, 'depth': 2, 'mil': 16, 'w': 6, 'pos': 1, 'cap': 0} 0.574 152s
+MouseTATA-native GraphTM-thr {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 3, 'pos': 1, 'cap': -4} 0.838 10s
+MouseTATA-native GraphTM-thr {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 6, 'pos': 1, 'cap': -4} 0.764 13s
+MouseTATA-native GraphTM-thr {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 11, 'pos': 1, 'cap': -4} 0.778 19s
+MouseTATA-native GraphTM-thr {'C': 500, 'T': 250, 's': 10.0, 'depth': 2, 'mil': 16, 'w': 3, 'pos': 1, 'cap': -4} 0.593 194s
+MouseTATA-native GraphTM-thr {'C': 500, 'T': 250, 's': 10.0, 'depth': 2, 'mil': 16, 'w': 6, 'pos': 1, 'cap': -4} 0.69 188s
+MouseTATA-native GraphTM-thr 0 0.838 0.788
+MouseTATA-native GraphTM-thr 1 0.852 0.784
+MouseTATA-native GraphTM-thr 2 0.81 0.821
+MouseTATA-native GraphTM-thr 3 0.833 0.804
+MouseTATA-native GraphTM-thr 4 0.801 0.786
+LANE_DONE

@@ -1,0 +1,92 @@
+PTC GraphTM-match 0 0.6774193548387096 0.5882352941176471
+PTC GraphTM-match 1 0.7096774193548387 0.47058823529411764
+PTC GraphTM-match 2 0.6774193548387096 0.4411764705882353
+PTC GraphTM-match 3 0.5806451612903226 0.5
+PTC GraphTM-match 4 0.7419354838709677 0.7352941176470589
+PTC GraphTM-match 5 0.6129032258064516 0.6470588235294118
+PTC GraphTM-match 6 0.7096774193548387 0.5294117647058824
+PTC GraphTM-match 7 0.6129032258064516 0.5294117647058824
+PTC GraphTM-match 8 0.6774193548387096 0.7352941176470589
+PTC GraphTM-match 9 0.6451612903225806 0.5882352941176471
+PROTEINS GraphTM-match 0 0.67 0.6306306306306306
+PROTEINS GraphTM-match 1 0.6633663366336634 0.5855855855855856
+PROTEINS GraphTM-match 2 0.67 0.5855855855855856
+PROTEINS GraphTM-match 3 0.6039603960396039 0.6306306306306306
+PROTEINS GraphTM-match 4 0.69 0.5855855855855856
+PROTEINS GraphTM-match 5 0.66 0.4954954954954955
+PROTEINS GraphTM-match 6 0.65 0.7027027027027027
+PROTEINS GraphTM-match 7 0.68 0.6846846846846847
+PROTEINS GraphTM-match 8 0.6237623762376238 0.6396396396396397
+PROTEINS GraphTM-match 9 0.67 0.6396396396396397
+IMDBMULTI GraphTM-match 0 0.4888888888888889 0.42
+IMDBMULTI GraphTM-match 1 0.4962962962962963 0.52
+IMDBMULTI GraphTM-match 2 0.5111111111111111 0.41333333333333333
+IMDBMULTI GraphTM-match 3 0.4552238805970149 0.4266666666666667
+IMDBMULTI GraphTM-match 4 0.47794117647058826 0.3466666666666667
+IMDBMULTI GraphTM-match 5 0.4740740740740741 0.42
+IMDBMULTI GraphTM-match 6 0.5259259259259259 0.41333333333333333
+IMDBMULTI GraphTM-match 7 0.42962962962962964 0.4266666666666667
+IMDBMULTI GraphTM-match 8 0.4740740740740741 0.46
+IMDBMULTI GraphTM-match 9 0.47058823529411764 0.49333333333333335
+NCI1 GraphTM-match 0 0.5621621621621622 0.5693430656934306
+NCI1 GraphTM-match 1 0.5783783783783784 0.51338199513382
+NCI1 GraphTM-match 2 0.5756756756756757 0.5912408759124088
+NCI1 GraphTM-match 3 0.5826558265582655 0.5523114355231143
+NCI1 GraphTM-match 4 0.5864864864864865 0.6253041362530414
+NCI1 GraphTM-match 5 0.5864864864864865 0.5693430656934306
+NCI1 GraphTM-match 6 0.5934959349593496 0.5401459854014599
+NCI1 GraphTM-match 7 0.5945945945945946 0.537712895377129
+NCI1 GraphTM-match 8 0.5864864864864865 0.537712895377129
+NCI1 GraphTM-match 9 0.5756756756756757 0.5790754257907542
+{'task': 'noisy-xor', 'depth': 2, 'epoch': 0, 'train': 0.9886, 'test_noise_free': 1.0}
+{'task': 'noisy-xor', 'depth': 2, 'epoch': 1, 'train': 0.9886, 'test_noise_free': 1.0}
+{'task': 'noisy-xor', 'depth': 2, 'epoch': 2, 'train': 0.9886, 'test_noise_free': 1.0}
+{'task': 'noisy-xor', 'depth': 2, 'epoch': 3, 'train': 0.9886, 'test_noise_free': 1.0}
+{'task': 'noisy-xor', 'depth': 2, 'epoch': 4, 'train': 0.9886, 'test_noise_free': 1.0}
+{'task': 'sequence-count', 'depth': 3, 'epoch': 0, 'train': 0.989125, 'test_noise_free': 1.0}
+{'task': 'sequence-count', 'depth': 3, 'epoch': 1, 'train': 0.989125, 'test_noise_free': 1.0}
+{'task': 'sequence-count', 'depth': 3, 'epoch': 2, 'train': 0.989125, 'test_noise_free': 1.0}
+{'task': 'sequence-count', 'depth': 3, 'epoch': 3, 'train': 0.989125, 'test_noise_free': 1.0}
+{'task': 'sequence-count', 'depth': 3, 'epoch': 4, 'train': 0.989125, 'test_noise_free': 1.0}
+{'task': 'sequence-count', 'depth': 3, 'epoch': 5, 'train': 0.989125, 'test_noise_free': 1.0}
+{'task': 'sequence-count', 'depth': 3, 'epoch': 6, 'train': 0.989125, 'test_noise_free': 1.0}
+{'task': 'sequence-count', 'depth': 3, 'epoch': 7, 'train': 0.989125, 'test_noise_free': 1.0}
+{'task': 'sequence-count', 'depth': 3, 'epoch': 8, 'train': 0.989125, 'test_noise_free': 1.0}
+{'task': 'sequence-count', 'depth': 3, 'epoch': 9, 'train': 0.989125, 'test_noise_free': 1.0}
+pos frac 0.702
+{'task': 'relational-edge', 'n_train': 150, 'epochs': 100, 'depth': 1, 'clauses': 200, 'T': 100, 's': 10.0, 'train': 0.2866666666666667, 'test': 0.311, 'pos_frac': 0.702}
+{'task': 'relational-edge', 'n_train': 150, 'epochs': 100, 'depth': 2, 'clauses': 200, 'T': 100, 's': 10.0, 'train': 1.0, 'test': 1.0, 'pos_frac': 0.702}
+pos frac 0.702
+{'task': 'relational-edge', 'n_train': 2000, 'epochs': 15, 'depth': 1, 'clauses': 200, 'T': 100, 's': 10.0, 'train': 0.7085, 'test': 0.689, 'pos_frac': 0.702}
+{'task': 'relational-edge', 'n_train': 2000, 'epochs': 15, 'depth': 2, 'clauses': 200, 'T': 100, 's': 10.0, 'train': 0.7085, 'test': 0.689, 'pos_frac': 0.702}
+Ecoli-shuf CNN-pos 0 0.791 0.72
+Ecoli-shuf CNN-pos 1 0.791 0.795
+Ecoli-shuf CNN-pos 2 0.828 0.759
+Ecoli-shuf CNN-pos 3 0.784 0.764
+Ecoli-shuf CNN-pos 4 0.866 0.77
+Ecoli-native CNN-pos 0 0.928 0.932
+Ecoli-native CNN-pos 1 0.941 0.941
+Ecoli-native CNN-pos 2 0.954 0.913
+Ecoli-native CNN-pos 3 0.941 0.927
+Ecoli-native CNN-pos 4 0.945 0.927
+Bsub-native CNN-pos 0 0.909 0.924
+Bsub-native CNN-pos 1 0.945 0.916
+Bsub-native CNN-pos 2 0.936 0.938
+Bsub-native CNN-pos 3 0.927 0.909
+Bsub-native CNN-pos 4 0.936 0.905
+MouseTATA-shuf CNN-pos 0 0.5 0.5
+MouseTATA-shuf CNN-pos 1 0.958 0.924
+MouseTATA-shuf CNN-pos 2 0.935 0.939
+MouseTATA-shuf CNN-pos 3 0.949 0.941
+MouseTATA-shuf CNN-pos 4 0.94 0.926
+MouseTATA-native CNN-pos 0 0.5 0.5
+MouseTATA-native CNN-pos 1 0.954 0.932
+MouseTATA-native CNN-pos 2 0.935 0.93
+MouseTATA-native CNN-pos 3 0.963 0.878
+MouseTATA-native CNN-pos 4 0.921 0.904
+HumanNonTATA-shuf CNN-pos 0 0.804 0.763
+HumanNonTATA-shuf CNN-pos 1 0.808 0.762
+HumanNonTATA-shuf CNN-pos 2 0.821 0.763
+HumanNonTATA-shuf CNN-pos 3 0.825 0.777
+HumanNonTATA-shuf CNN-pos 4 0.779 0.763
+LANE_Y_DONE

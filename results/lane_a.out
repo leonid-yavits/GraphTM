@@ -1,0 +1,81 @@
+Synth-spacing GraphTM {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 3, 'pos': 0, 'cap': 0} 0.542 9s
+Synth-spacing GraphTM {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 6, 'pos': 0, 'cap': 0} 0.554 10s
+Synth-spacing GraphTM {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 11, 'pos': 0, 'cap': 0} 1.0 8s
+Synth-spacing GraphTM {'C': 500, 'T': 250, 's': 10.0, 'depth': 2, 'mil': 16, 'w': 3, 'pos': 0, 'cap': 0} 0.558 111s
+Synth-spacing GraphTM {'C': 500, 'T': 250, 's': 10.0, 'depth': 2, 'mil': 16, 'w': 6, 'pos': 0, 'cap': 0} 0.508 164s
+Synth-spacing GraphTM-thr {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 3, 'pos': 0, 'cap': -4} 0.542 13s
+Synth-spacing GraphTM-thr {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 6, 'pos': 0, 'cap': -4} 0.596 15s
+Synth-spacing GraphTM-thr {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 11, 'pos': 0, 'cap': -4} 1.0 14s
+Synth-spacing GraphTM-thr {'C': 500, 'T': 250, 's': 10.0, 'depth': 2, 'mil': 16, 'w': 3, 'pos': 0, 'cap': -4} 0.521 184s
+Synth-spacing GraphTM-thr {'C': 500, 'T': 250, 's': 10.0, 'depth': 2, 'mil': 16, 'w': 6, 'pos': 0, 'cap': -4} 0.525 176s
+Synth-spacing GraphTM 0 1.0 0.995
+Synth-spacing GraphTM 1 1.0 0.998
+Synth-spacing GraphTM 2 1.0 0.998
+Synth-spacing GraphTM 3 1.0 0.99
+Synth-spacing GraphTM 4 1.0 0.993
+Synth-spacing GraphTM-thr 0 1.0 0.995
+Synth-spacing GraphTM-thr 1 1.0 1.0
+Synth-spacing GraphTM-thr 2 0.996 0.995
+Synth-spacing GraphTM-thr 3 1.0 0.998
+Synth-spacing GraphTM-thr 4 1.0 0.995
+Ecoli-shuf GraphTM {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 3, 'pos': 1, 'cap': 0} 0.806 6s
+Ecoli-shuf GraphTM {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 6, 'pos': 1, 'cap': 0} 0.701 7s
+Ecoli-shuf GraphTM {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 11, 'pos': 1, 'cap': 0} 0.657 9s
+Ecoli-shuf GraphTM {'C': 500, 'T': 250, 's': 10.0, 'depth': 2, 'mil': 16, 'w': 3, 'pos': 1, 'cap': 0} 0.545 82s
+Ecoli-shuf GraphTM {'C': 500, 'T': 250, 's': 10.0, 'depth': 2, 'mil': 16, 'w': 6, 'pos': 1, 'cap': 0} 0.575 85s
+Ecoli-shuf GraphTM-thr {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 3, 'pos': 1, 'cap': -4} 0.754 7s
+Ecoli-shuf GraphTM-thr {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 6, 'pos': 1, 'cap': -4} 0.716 8s
+Ecoli-shuf GraphTM-thr {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 11, 'pos': 1, 'cap': -4} 0.679 11s
+Ecoli-shuf GraphTM-thr {'C': 500, 'T': 250, 's': 10.0, 'depth': 2, 'mil': 16, 'w': 3, 'pos': 1, 'cap': -4} 0.537 95s
+Ecoli-shuf GraphTM-thr {'C': 500, 'T': 250, 's': 10.0, 'depth': 2, 'mil': 16, 'w': 6, 'pos': 1, 'cap': -4} 0.515 91s
+Ecoli-shuf GraphTM 0 0.806 0.711
+Ecoli-shuf GraphTM 1 0.746 0.759
+Ecoli-shuf GraphTM 2 0.784 0.744
+Ecoli-shuf GraphTM 3 0.776 0.713
+Ecoli-shuf GraphTM 4 0.799 0.696
+Ecoli-shuf GraphTM-thr 0 0.754 0.655
+Ecoli-shuf GraphTM-thr 1 0.739 0.696
+Ecoli-shuf GraphTM-thr 2 0.776 0.735
+Ecoli-shuf GraphTM-thr 3 0.754 0.704
+Ecoli-shuf GraphTM-thr 4 0.813 0.704
+Ecoli-native GraphTM {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 3, 'pos': 1, 'cap': 0} 0.932 10s
+Ecoli-native GraphTM {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 6, 'pos': 1, 'cap': 0} 0.906 12s
+Ecoli-native GraphTM {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 11, 'pos': 1, 'cap': 0} 0.899 16s
+Ecoli-native GraphTM {'C': 500, 'T': 250, 's': 10.0, 'depth': 2, 'mil': 16, 'w': 3, 'pos': 1, 'cap': 0} 0.85 139s
+Ecoli-native GraphTM {'C': 500, 'T': 250, 's': 10.0, 'depth': 2, 'mil': 16, 'w': 6, 'pos': 1, 'cap': 0} 0.857 133s
+Ecoli-native GraphTM-thr {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 3, 'pos': 1, 'cap': -4} 0.902 11s
+Ecoli-native GraphTM-thr {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 6, 'pos': 1, 'cap': -4} 0.912 15s
+Ecoli-native GraphTM-thr {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 11, 'pos': 1, 'cap': -4} 0.899 20s
+Ecoli-native GraphTM-thr {'C': 500, 'T': 250, 's': 10.0, 'depth': 2, 'mil': 16, 'w': 3, 'pos': 1, 'cap': -4} 0.831 180s
+Ecoli-native GraphTM-thr {'C': 500, 'T': 250, 's': 10.0, 'depth': 2, 'mil': 16, 'w': 6, 'pos': 1, 'cap': -4} 0.84 169s
+Ecoli-native GraphTM 0 0.932 0.918
+Ecoli-native GraphTM 1 0.925 0.927
+Ecoli-native GraphTM 2 0.951 0.908
+Ecoli-native GraphTM 3 0.935 0.911
+Ecoli-native GraphTM 4 0.938 0.917
+Ecoli-native GraphTM-thr 0 0.912 0.896
+Ecoli-native GraphTM-thr 1 0.928 0.928
+Ecoli-native GraphTM-thr 2 0.922 0.896
+Ecoli-native GraphTM-thr 3 0.928 0.908
+Ecoli-native GraphTM-thr 4 0.919 0.909
+Bsub-native GraphTM {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 3, 'pos': 1, 'cap': 0} 0.918 4s
+Bsub-native GraphTM {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 6, 'pos': 1, 'cap': 0} 0.936 4s
+Bsub-native GraphTM {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 11, 'pos': 1, 'cap': 0} 0.909 6s
+Bsub-native GraphTM {'C': 500, 'T': 250, 's': 10.0, 'depth': 2, 'mil': 16, 'w': 3, 'pos': 1, 'cap': 0} 0.882 54s
+Bsub-native GraphTM {'C': 500, 'T': 250, 's': 10.0, 'depth': 2, 'mil': 16, 'w': 6, 'pos': 1, 'cap': 0} 0.864 52s
+Bsub-native GraphTM-thr {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 3, 'pos': 1, 'cap': -4} 0.909 4s
+Bsub-native GraphTM-thr {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 6, 'pos': 1, 'cap': -4} 0.9 5s
+Bsub-native GraphTM-thr {'C': 500, 'T': 250, 's': 10.0, 'depth': 1, 'mil': 16, 'w': 11, 'pos': 1, 'cap': -4} 0.909 7s
+Bsub-native GraphTM-thr {'C': 500, 'T': 250, 's': 10.0, 'depth': 2, 'mil': 16, 'w': 3, 'pos': 1, 'cap': -4} 0.845 67s
+Bsub-native GraphTM-thr {'C': 500, 'T': 250, 's': 10.0, 'depth': 2, 'mil': 16, 'w': 6, 'pos': 1, 'cap': -4} 0.827 63s
+Bsub-native GraphTM 0 0.936 0.895
+Bsub-native GraphTM 1 0.955 0.887
+Bsub-native GraphTM 2 0.964 0.935
+Bsub-native GraphTM 3 0.927 0.898
+Bsub-native GraphTM 4 0.927 0.927
+Bsub-native GraphTM-thr 0 0.936 0.895
+Bsub-native GraphTM-thr 1 0.945 0.916
+Bsub-native GraphTM-thr 2 0.9 0.92
+Bsub-native GraphTM-thr 3 0.9 0.887
+Bsub-native GraphTM-thr 4 0.918 0.891
+LANE_DONE

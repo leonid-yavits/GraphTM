@@ -1,0 +1,4832 @@
+[
+ {
+  "cnn_name": null,
+  "lin_name": "Bag-LR",
+  "model_name": "GraphTM-thr6",
+  "lin_nJ": 0.019069052863436124,
+  "lin_kbit": 0.064,
+  "cnn8_nJ": null,
+  "cnn8_kbit": null,
+  "deep8_nJ": null,
+  "deep8_kbit": null,
+  "dataset": "MUTAG",
+  "N": 18,
+  "F": 11.0,
+  "depth": 1,
+  "C": 500,
+  "wbits": 8,
+  "acc": 82.77777777777777,
+  "ap_nJ": 0.4275424225560035,
+  "ap_breakdown": {
+   "input fetch": 78.72672872340426,
+   "load (write node features)": 30.9375,
+   "clause search, layer 0": 19.799999999999997,
+   "message writes": 0.0,
+   "clause search, message layers": 0.0,
+   "tag readout (count/OR)": 255.0,
+   "class sums": 30.0,
+   "model fetch (amortized)": 13.078193832599123
+  },
+  "ap_us": 0.3043876651982379,
+  "dig_nJ": 0.9786799225560031,
+  "digsp_nJ": 0.7086799225560031,
+  "lit_per_clause": 3.2691999999999997,
+  "F_max": 11,
+  "configs": {
+   "": 30
+  },
+  "recs": [
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 22,
+    "n_msg_literals": 1000,
+    "included_literals": 1843
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 22,
+    "n_msg_literals": 1000,
+    "included_literals": 1780
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 22,
+    "n_msg_literals": 1000,
+    "included_literals": 1498
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 22,
+    "n_msg_literals": 1000,
+    "included_literals": 1466
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 22,
+    "n_msg_literals": 1000,
+    "included_literals": 1703
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 22,
+    "n_msg_literals": 1000,
+    "included_literals": 1529
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 22,
+    "n_msg_literals": 1000,
+    "included_literals": 1789
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 22,
+    "n_msg_literals": 1000,
+    "included_literals": 1690
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 22,
+    "n_msg_literals": 1000,
+    "included_literals": 1487
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 22,
+    "n_msg_literals": 1000,
+    "included_literals": 1652
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 22,
+    "n_msg_literals": 1000,
+    "included_literals": 1795
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 22,
+    "n_msg_literals": 1000,
+    "included_literals": 1692
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 22,
+    "n_msg_literals": 1000,
+    "included_literals": 1643
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 22,
+    "n_msg_literals": 1000,
+    "included_literals": 1420
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 22,
+    "n_msg_literals": 1000,
+    "included_literals": 1563
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 22,
+    "n_msg_literals": 1000,
+    "included_literals": 1764
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 22,
+    "n_msg_literals": 1000,
+    "included_literals": 1519
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 22,
+    "n_msg_literals": 1000,
+    "included_literals": 1769
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 22,
+    "n_msg_literals": 1000,
+    "included_literals": 1530
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 22,
+    "n_msg_literals": 1000,
+    "included_literals": 1485
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 22,
+    "n_msg_literals": 1000,
+    "included_literals": 1707
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 22,
+    "n_msg_literals": 1000,
+    "included_literals": 1652
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 22,
+    "n_msg_literals": 1000,
+    "included_literals": 1695
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 22,
+    "n_msg_literals": 1000,
+    "included_literals": 1683
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 22,
+    "n_msg_literals": 1000,
+    "included_literals": 1529
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 22,
+    "n_msg_literals": 1000,
+    "included_literals": 1639
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 22,
+    "n_msg_literals": 1000,
+    "included_literals": 1743
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 22,
+    "n_msg_literals": 1000,
+    "included_literals": 1660
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 22,
+    "n_msg_literals": 1000,
+    "included_literals": 1536
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 22,
+    "n_msg_literals": 1000,
+    "included_literals": 1577
+   }
+  ],
+  "ap_cycles_batch": 8637.0,
+  "ap_batch": 227,
+  "ap_model_kbit": 19.0,
+  "ap_array_Mbit": 0.045056,
+  "gin32_nJ": 2547.4272999233845,
+  "gin8_nJ": 150.41205404290466,
+  "gin_macs": 524800,
+  "gin32_kbit": 998.144,
+  "gin8_kbit": 249.536,
+  "gin_us": 2.05,
+  "gin32_breakdown": {
+   "input fetch": 78.72672872340425,
+   "MACs": 2414080.0000000005,
+   "aggregation/readout adds": 14574.092553191489,
+   "activation SRAM": 115200.0,
+   "model fetch (amortized)": 3494.4806414692885
+  }
+ },
+ {
+  "cnn_name": null,
+  "lin_name": "Bag-LR",
+  "model_name": "GraphTM-thr6",
+  "lin_nJ": 0.04593423566878981,
+  "lin_kbit": 0.16,
+  "cnn8_nJ": null,
+  "cnn8_kbit": null,
+  "deep8_nJ": null,
+  "deep8_kbit": null,
+  "dataset": "PTC",
+  "N": 26,
+  "F": 23.0,
+  "depth": 1,
+  "C": 500,
+  "wbits": 8,
+  "acc": 55.58823529411765,
+  "ap_nJ": 0.710846314897793,
+  "ap_breakdown": {
+   "input fetch": 121.75690406976749,
+   "load (write node features)": 93.4375,
+   "clause search, layer 0": 59.79999999999999,
+   "message writes": 0.0,
+   "clause search, message layers": 0.0,
+   "tag readout (count/OR)": 375.0,
+   "class sums": 30.0,
+   "model fetch (amortized)": 30.85191082802547
+  },
+  "ap_us": 0.38420382165605094,
+  "dig_nJ": 1.9144838148977934,
+  "digsp_nJ": 1.1344838148977932,
+  "lit_per_clause": 3.2820000000000005,
+  "F_max": 23,
+  "configs": {
+   "": 30
+  },
+  "recs": [
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 46,
+    "n_msg_literals": 1000,
+    "included_literals": 1469
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 46,
+    "n_msg_literals": 1000,
+    "included_literals": 1510
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 46,
+    "n_msg_literals": 1000,
+    "included_literals": 1510
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 46,
+    "n_msg_literals": 1000,
+    "included_literals": 1506
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 46,
+    "n_msg_literals": 1000,
+    "included_literals": 1689
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 46,
+    "n_msg_literals": 1000,
+    "included_literals": 1695
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 46,
+    "n_msg_literals": 1000,
+    "included_literals": 1939
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 46,
+    "n_msg_literals": 1000,
+    "included_literals": 1717
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 46,
+    "n_msg_literals": 1000,
+    "included_literals": 1533
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 46,
+    "n_msg_literals": 1000,
+    "included_literals": 1688
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 46,
+    "n_msg_literals": 1000,
+    "included_literals": 1512
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 46,
+    "n_msg_literals": 1000,
+    "included_literals": 1676
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 46,
+    "n_msg_literals": 1000,
+    "included_literals": 1479
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 46,
+    "n_msg_literals": 1000,
+    "included_literals": 1612
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 46,
+    "n_msg_literals": 1000,
+    "included_literals": 1607
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 46,
+    "n_msg_literals": 1000,
+    "included_literals": 1538
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 46,
+    "n_msg_literals": 1000,
+    "included_literals": 1514
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 46,
+    "n_msg_literals": 1000,
+    "included_literals": 1754
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 46,
+    "n_msg_literals": 1000,
+    "included_literals": 1494
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 46,
+    "n_msg_literals": 1000,
+    "included_literals": 1559
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 46,
+    "n_msg_literals": 1000,
+    "included_literals": 1513
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 46,
+    "n_msg_literals": 1000,
+    "included_literals": 1572
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 46,
+    "n_msg_literals": 1000,
+    "included_literals": 2150
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 46,
+    "n_msg_literals": 1000,
+    "included_literals": 1549
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 46,
+    "n_msg_literals": 1000,
+    "included_literals": 1781
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 46,
+    "n_msg_literals": 1000,
+    "included_literals": 1950
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 46,
+    "n_msg_literals": 1000,
+    "included_literals": 1539
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 46,
+    "n_msg_literals": 1000,
+    "included_literals": 1604
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 46,
+    "n_msg_literals": 1000,
+    "included_literals": 1748
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 46,
+    "n_msg_literals": 1000,
+    "included_literals": 1823
+   }
+  ],
+  "ap_cycles_batch": 7540.0,
+  "ap_batch": 157,
+  "ap_model_kbit": 31.0,
+  "ap_array_Mbit": 0.094208,
+  "gin32_nJ": 3770.5431781225316,
+  "gin8_nJ": 221.81625783689455,
+  "gin_macs": 777728,
+  "gin32_kbit": 1023.488,
+  "gin8_kbit": 255.872,
+  "gin_us": 3.038,
+  "gin32_breakdown": {
+   "input fetch": 121.75690406976744,
+   "MACs": 3577548.8000000003,
+   "aggregation/readout adds": 21232.847093023258,
+   "activation SRAM": 166400.0,
+   "model fetch (amortized)": 5239.77412543797
+  }
+ },
+ {
+  "cnn_name": null,
+  "lin_name": "Bag-LR",
+  "model_name": "GraphTM-thr6",
+  "lin_nJ": 0.02628261904761905,
+  "lin_kbit": 0.032,
+  "cnn8_nJ": null,
+  "cnn8_kbit": null,
+  "deep8_nJ": null,
+  "deep8_kbit": null,
+  "dataset": "PROTEINS",
+  "N": 39,
+  "F": 7.0,
+  "depth": 1,
+  "C": 500,
+  "wbits": 7,
+  "acc": 71.62162162162161,
+  "ap_nJ": 0.9882238825247079,
+  "ap_breakdown": {
+   "input fetch": 297.43429919137463,
+   "load (write node features)": 42.65625,
+   "clause search, layer 0": 27.299999999999994,
+   "message writes": 0.0,
+   "clause search, message layers": 0.0,
+   "tag readout (count/OR)": 570.0,
+   "class sums": 30.0,
+   "model fetch (amortized)": 20.83333333333334
+  },
+  "ap_us": 0.5136000000000001,
+  "dig_nJ": 1.588580132524708,
+  "digsp_nJ": 1.588580132524708,
+  "lit_per_clause": 3.313600000000001,
+  "F_max": 7,
+  "configs": {
+   "": 30
+  },
+  "recs": [
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 14,
+    "n_msg_literals": 1000,
+    "included_literals": 1812
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 14,
+    "n_msg_literals": 1000,
+    "included_literals": 1598
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 14,
+    "n_msg_literals": 1000,
+    "included_literals": 1610
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 14,
+    "n_msg_literals": 1000,
+    "included_literals": 1665
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 14,
+    "n_msg_literals": 1000,
+    "included_literals": 1661
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 14,
+    "n_msg_literals": 1000,
+    "included_literals": 1664
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 14,
+    "n_msg_literals": 1000,
+    "included_literals": 1590
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 14,
+    "n_msg_literals": 1000,
+    "included_literals": 1686
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 14,
+    "n_msg_literals": 1000,
+    "included_literals": 1695
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 14,
+    "n_msg_literals": 1000,
+    "included_literals": 1568
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 14,
+    "n_msg_literals": 1000,
+    "included_literals": 1697
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 14,
+    "n_msg_literals": 1000,
+    "included_literals": 1682
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 14,
+    "n_msg_literals": 1000,
+    "included_literals": 1704
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 14,
+    "n_msg_literals": 1000,
+    "included_literals": 1610
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 14,
+    "n_msg_literals": 1000,
+    "included_literals": 1666
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 14,
+    "n_msg_literals": 1000,
+    "included_literals": 1594
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 14,
+    "n_msg_literals": 1000,
+    "included_literals": 1584
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 14,
+    "n_msg_literals": 1000,
+    "included_literals": 1668
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 14,
+    "n_msg_literals": 1000,
+    "included_literals": 1772
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 14,
+    "n_msg_literals": 1000,
+    "included_literals": 1706
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 14,
+    "n_msg_literals": 1000,
+    "included_literals": 1601
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 14,
+    "n_msg_literals": 1000,
+    "included_literals": 1788
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 14,
+    "n_msg_literals": 1000,
+    "included_literals": 1628
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 14,
+    "n_msg_literals": 1000,
+    "included_literals": 1610
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 14,
+    "n_msg_literals": 1000,
+    "included_literals": 1642
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 14,
+    "n_msg_literals": 1000,
+    "included_literals": 1673
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 14,
+    "n_msg_literals": 1000,
+    "included_literals": 1636
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 14,
+    "n_msg_literals": 1000,
+    "included_literals": 1658
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 14,
+    "n_msg_literals": 1000,
+    "included_literals": 1533
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 14,
+    "n_msg_literals": 1000,
+    "included_literals": 1703
+   }
+  ],
+  "ap_cycles_batch": 6741.0,
+  "ap_batch": 105,
+  "ap_model_kbit": 14.0,
+  "ap_array_Mbit": 0.028672,
+  "gin32_nJ": 5479.998682343287,
+  "gin8_nJ": 323.87422026504936,
+  "gin_macs": 1126336,
+  "gin32_kbit": 989.696,
+  "gin8_kbit": 247.424,
+  "gin_us": 4.39975,
+  "gin32_breakdown": {
+   "input fetch": 297.43429919137463,
+   "MACs": 5181145.600000001,
+   "aggregation/readout adds": 41493.75040431266,
+   "activation SRAM": 249600.0,
+   "model fetch (amortized)": 7461.897639782789
+  }
+ },
+ {
+  "cnn_name": null,
+  "lin_name": "Bag-LR",
+  "model_name": "GraphTM-thr6",
+  "lin_nJ": 0.06439926470588235,
+  "lin_kbit": 0.304,
+  "cnn8_nJ": null,
+  "cnn8_kbit": null,
+  "deep8_nJ": null,
+  "deep8_kbit": null,
+  "dataset": "NCI1",
+  "N": 30,
+  "F": 41.0,
+  "depth": 1,
+  "C": 500,
+  "wbits": 9,
+  "acc": 64.42822384428223,
+  "ap_nJ": 0.9948198529411761,
+  "ap_breakdown": {
+   "input fetch": 157.1875,
+   "load (write node features)": 192.1875,
+   "clause search, layer 0": 123.0,
+   "message writes": 0.0,
+   "clause search, message layers": 0.0,
+   "tag readout (count/OR)": 435.0,
+   "class sums": 30.0,
+   "model fetch (amortized)": 57.44485294117649
+  },
+  "ap_us": 0.4241176470588235,
+  "dig_nJ": 3.764007352941176,
+  "digsp_nJ": 1.5140073529411762,
+  "lit_per_clause": 2.1138,
+  "F_max": 41,
+  "configs": {
+   "": 30
+  },
+  "recs": [
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 82,
+    "n_msg_literals": 1000,
+    "included_literals": 1057
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 82,
+    "n_msg_literals": 1000,
+    "included_literals": 968
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 82,
+    "n_msg_literals": 1000,
+    "included_literals": 959
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 82,
+    "n_msg_literals": 1000,
+    "included_literals": 1035
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 82,
+    "n_msg_literals": 1000,
+    "included_literals": 867
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 82,
+    "n_msg_literals": 1000,
+    "included_literals": 1009
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 82,
+    "n_msg_literals": 1000,
+    "included_literals": 1115
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 82,
+    "n_msg_literals": 1000,
+    "included_literals": 1055
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 82,
+    "n_msg_literals": 1000,
+    "included_literals": 1013
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 82,
+    "n_msg_literals": 1000,
+    "included_literals": 1049
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 82,
+    "n_msg_literals": 1000,
+    "included_literals": 971
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 82,
+    "n_msg_literals": 1000,
+    "included_literals": 1119
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 82,
+    "n_msg_literals": 1000,
+    "included_literals": 927
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 82,
+    "n_msg_literals": 1000,
+    "included_literals": 1112
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 82,
+    "n_msg_literals": 1000,
+    "included_literals": 964
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 82,
+    "n_msg_literals": 1000,
+    "included_literals": 1077
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 82,
+    "n_msg_literals": 1000,
+    "included_literals": 878
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 82,
+    "n_msg_literals": 1000,
+    "included_literals": 1332
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 82,
+    "n_msg_literals": 1000,
+    "included_literals": 1100
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 82,
+    "n_msg_literals": 1000,
+    "included_literals": 1068
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 82,
+    "n_msg_literals": 1000,
+    "included_literals": 1272
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 82,
+    "n_msg_literals": 1000,
+    "included_literals": 985
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 82,
+    "n_msg_literals": 1000,
+    "included_literals": 981
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 82,
+    "n_msg_literals": 1000,
+    "included_literals": 1084
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 82,
+    "n_msg_literals": 1000,
+    "included_literals": 1418
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 82,
+    "n_msg_literals": 1000,
+    "included_literals": 1087
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 82,
+    "n_msg_literals": 1000,
+    "included_literals": 1003
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 82,
+    "n_msg_literals": 1000,
+    "included_literals": 1113
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 82,
+    "n_msg_literals": 1000,
+    "included_literals": 1011
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 4,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 82,
+    "n_msg_literals": 1000,
+    "included_literals": 1078
+   }
+  ],
+  "ap_cycles_batch": 7210.0,
+  "ap_batch": 136,
+  "ap_model_kbit": 50.0,
+  "ap_array_Mbit": 0.167936,
+  "gin32_nJ": 4512.405449095397,
+  "gin8_nJ": 264.01239284002537,
+  "gin_macs": 931840,
+  "gin32_kbit": 1061.504,
+  "gin8_kbit": 265.376,
+  "gin_us": 3.6399999999999997,
+  "gin32_breakdown": {
+   "input fetch": 157.1875,
+   "MACs": 4286464.000000001,
+   "aggregation/readout adds": 27408.059999999998,
+   "activation SRAM": 192000.0,
+   "model fetch (amortized)": 6376.20159539552
+  }
+ },
+ {
+  "cnn_name": null,
+  "lin_name": "Bag-LR",
+  "model_name": "GraphTM-thr6",
+  "lin_nJ": 0.04935441176470589,
+  "lin_kbit": 0.528,
+  "cnn8_nJ": null,
+  "cnn8_kbit": null,
+  "deep8_nJ": null,
+  "deep8_kbit": null,
+  "dataset": "IMDBBINARY",
+  "N": 20,
+  "F": 65.0,
+  "depth": 1,
+  "C": 500,
+  "wbits": 9,
+  "acc": 70.46666666666668,
+  "ap_nJ": 1.1068922181372547,
+  "ap_breakdown": {
+   "input fetch": 345.40937499999984,
+   "load (write node features)": 203.125,
+   "clause search, layer 0": 130.0,
+   "message writes": 0.0,
+   "clause search, message layers": 0.0,
+   "tag readout (count/OR)": 285.0,
+   "class sums": 30.0,
+   "model fetch (amortized)": 113.35784313725487
+  },
+  "ap_us": 0.324392156862745,
+  "dig_nJ": 3.8800172181372563,
+  "digsp_nJ": 1.4800172181372548,
+  "lit_per_clause": 2.1327999999999996,
+  "F_max": 65,
+  "configs": {
+   "": 30
+  },
+  "recs": [
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 130,
+    "n_msg_literals": 1000,
+    "included_literals": 1029
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 130,
+    "n_msg_literals": 1000,
+    "included_literals": 1001
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 130,
+    "n_msg_literals": 1000,
+    "included_literals": 883
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 130,
+    "n_msg_literals": 1000,
+    "included_literals": 1034
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 130,
+    "n_msg_literals": 1000,
+    "included_literals": 912
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 130,
+    "n_msg_literals": 1000,
+    "included_literals": 882
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 130,
+    "n_msg_literals": 1000,
+    "included_literals": 1144
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 130,
+    "n_msg_literals": 1000,
+    "included_literals": 1219
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 130,
+    "n_msg_literals": 1000,
+    "included_literals": 1489
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 130,
+    "n_msg_literals": 1000,
+    "included_literals": 854
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 130,
+    "n_msg_literals": 1000,
+    "included_literals": 1115
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 130,
+    "n_msg_literals": 1000,
+    "included_literals": 961
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 130,
+    "n_msg_literals": 1000,
+    "included_literals": 970
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 130,
+    "n_msg_literals": 1000,
+    "included_literals": 959
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 130,
+    "n_msg_literals": 1000,
+    "included_literals": 910
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 130,
+    "n_msg_literals": 1000,
+    "included_literals": 1405
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 130,
+    "n_msg_literals": 1000,
+    "included_literals": 978
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 130,
+    "n_msg_literals": 1000,
+    "included_literals": 937
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 130,
+    "n_msg_literals": 1000,
+    "included_literals": 804
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 130,
+    "n_msg_literals": 1000,
+    "included_literals": 867
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 130,
+    "n_msg_literals": 1000,
+    "included_literals": 1003
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 130,
+    "n_msg_literals": 1000,
+    "included_literals": 1162
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 130,
+    "n_msg_literals": 1000,
+    "included_literals": 1242
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 130,
+    "n_msg_literals": 1000,
+    "included_literals": 1642
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 130,
+    "n_msg_literals": 1000,
+    "included_literals": 877
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 130,
+    "n_msg_literals": 1000,
+    "included_literals": 944
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 130,
+    "n_msg_literals": 1000,
+    "included_literals": 964
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 130,
+    "n_msg_literals": 1000,
+    "included_literals": 1777
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 130,
+    "n_msg_literals": 1000,
+    "included_literals": 1032
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 130,
+    "n_msg_literals": 1000,
+    "included_literals": 996
+   }
+  ],
+  "ap_cycles_batch": 8272.0,
+  "ap_batch": 204,
+  "ap_model_kbit": 74.0,
+  "ap_array_Mbit": 0.26624,
+  "gin32_nJ": 3211.4876742512947,
+  "gin8_nJ": 185.81720679740684,
+  "gin_macs": 657280,
+  "gin32_kbit": 1120.64,
+  "gin8_kbit": 280.16,
+  "gin_us": 2.5675,
+  "gin32_breakdown": {
+   "input fetch": 345.40937499999995,
+   "MACs": 3023488.0000000005,
+   "aggregation/readout adds": 55059.240600000005,
+   "activation SRAM": 128000.0,
+   "model fetch (amortized)": 4595.024276294063
+  }
+ },
+ {
+  "cnn_name": null,
+  "lin_name": "Bag-LR",
+  "model_name": "GraphTM-thr6",
+  "lin_nJ": 0.03444928571428572,
+  "lin_kbit": 1.44,
+  "cnn8_nJ": null,
+  "cnn8_kbit": null,
+  "deep8_nJ": null,
+  "deep8_kbit": null,
+  "dataset": "IMDBMULTI",
+  "N": 13,
+  "F": 59.0,
+  "depth": 1,
+  "C": 500,
+  "wbits": 8,
+  "acc": 47.37777777777777,
+  "ap_nJ": 0.6811935912698416,
+  "ap_breakdown": {
+   "input fetch": 189.21333333333328,
+   "load (write node features)": 119.84375,
+   "clause search, layer 0": 76.69999999999999,
+   "message writes": 0.0,
+   "clause search, message layers": 0.0,
+   "tag readout (count/OR)": 180.0,
+   "class sums": 45.0,
+   "model fetch (amortized)": 70.43650793650794
+  },
+  "ap_us": 0.3169777777777778,
+  "dig_nJ": 2.284337341269841,
+  "digsp_nJ": 0.9193373412698416,
+  "lit_per_clause": 3.431533333333333,
+  "F_max": 59,
+  "configs": {
+   "": 30
+  },
+  "recs": [
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 118,
+    "n_msg_literals": 1000,
+    "included_literals": 1559
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 118,
+    "n_msg_literals": 1000,
+    "included_literals": 1744
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 118,
+    "n_msg_literals": 1000,
+    "included_literals": 1653
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 118,
+    "n_msg_literals": 1000,
+    "included_literals": 1766
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 118,
+    "n_msg_literals": 1000,
+    "included_literals": 1703
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 118,
+    "n_msg_literals": 1000,
+    "included_literals": 1812
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 118,
+    "n_msg_literals": 1000,
+    "included_literals": 1468
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 118,
+    "n_msg_literals": 1000,
+    "included_literals": 1769
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 118,
+    "n_msg_literals": 1000,
+    "included_literals": 1789
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 118,
+    "n_msg_literals": 1000,
+    "included_literals": 1645
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 118,
+    "n_msg_literals": 1000,
+    "included_literals": 1730
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 118,
+    "n_msg_literals": 1000,
+    "included_literals": 1677
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 118,
+    "n_msg_literals": 1000,
+    "included_literals": 1679
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 118,
+    "n_msg_literals": 1000,
+    "included_literals": 1716
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 118,
+    "n_msg_literals": 1000,
+    "included_literals": 1840
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 118,
+    "n_msg_literals": 1000,
+    "included_literals": 1856
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 118,
+    "n_msg_literals": 1000,
+    "included_literals": 1755
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 118,
+    "n_msg_literals": 1000,
+    "included_literals": 1756
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 118,
+    "n_msg_literals": 1000,
+    "included_literals": 1742
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 118,
+    "n_msg_literals": 1000,
+    "included_literals": 1719
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 118,
+    "n_msg_literals": 1000,
+    "included_literals": 1746
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 118,
+    "n_msg_literals": 1000,
+    "included_literals": 1724
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 118,
+    "n_msg_literals": 1000,
+    "included_literals": 1888
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 118,
+    "n_msg_literals": 1000,
+    "included_literals": 1642
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 118,
+    "n_msg_literals": 1000,
+    "included_literals": 1753
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 118,
+    "n_msg_literals": 1000,
+    "included_literals": 1684
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 118,
+    "n_msg_literals": 1000,
+    "included_literals": 1778
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 118,
+    "n_msg_literals": 1000,
+    "included_literals": 1649
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 118,
+    "n_msg_literals": 1000,
+    "included_literals": 1666
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "deg": 0,
+     "depth": 1,
+     "mil": 16,
+     "s": 10.0,
+     "cap": -6
+    },
+    "n_literals": 118,
+    "n_msg_literals": 1000,
+    "included_literals": 1565
+   }
+  ],
+  "ap_cycles_batch": 12481.0,
+  "ap_batch": 315,
+  "ap_model_kbit": 71.0,
+  "ap_array_Mbit": 0.241664,
+  "gin32_nJ": 2067.573982470662,
+  "gin8_nJ": 119.74117250433208,
+  "gin_macs": 422784,
+  "gin32_kbit": 1118.208,
+  "gin8_kbit": 279.552,
+  "gin_us": 1.6515,
+  "gin32_breakdown": {
+   "input fetch": 189.21333333333334,
+   "MACs": 1944806.4000000001,
+   "aggregation/readout adds": 36411.7836,
+   "activation SRAM": 83200.0,
+   "model fetch (amortized)": 2966.5855373283384
+  }
+ },
+ {
+  "cnn_name": "CNN24",
+  "lin_name": "5-mer LR",
+  "model_name": "GraphTM",
+  "lin_nJ": 0.12053125,
+  "lin_kbit": 8.2,
+  "cnn8_nJ": 4.778545,
+  "cnn8_kbit": 66.832,
+  "deep8_nJ": 329.90456803342164,
+  "deep8_kbit": 2873.104,
+  "dataset": "Synth-spacing",
+  "N": 100,
+  "F": 102.0,
+  "depth": 1,
+  "C": 500,
+  "wbits": 10,
+  "acc": 99.48888888888888,
+  "ap_nJ": 3.76875,
+  "ap_breakdown": {
+   "input fetch": 62.5,
+   "load (write node features)": 1593.75,
+   "clause search, layer 0": 1020.0,
+   "message writes": 0.0,
+   "clause search, message layers": 0.0,
+   "tag readout (count/OR)": 187.5,
+   "class sums": 30.0,
+   "model fetch (amortized)": 875.0
+  },
+  "ap_us": 1.125,
+  "dig_nJ": 23.8425,
+  "digsp_nJ": 7.3425,
+  "lit_per_clause": 8.8448,
+  "F_max": 102,
+  "configs": {
+   "w11-pub": 15
+  },
+  "recs": [
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 11,
+     "pos": 0,
+     "cap": 0
+    },
+    "n_literals": 204,
+    "n_msg_literals": 0,
+    "included_literals": 4377
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 11,
+     "pos": 0,
+     "cap": 0
+    },
+    "n_literals": 204,
+    "n_msg_literals": 0,
+    "included_literals": 4468
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 11,
+     "pos": 0,
+     "cap": 0
+    },
+    "n_literals": 204,
+    "n_msg_literals": 0,
+    "included_literals": 4464
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 11,
+     "pos": 0,
+     "cap": 0
+    },
+    "n_literals": 204,
+    "n_msg_literals": 0,
+    "included_literals": 4287
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 11,
+     "pos": 0,
+     "cap": 0
+    },
+    "n_literals": 204,
+    "n_msg_literals": 0,
+    "included_literals": 4442
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 11,
+     "pos": 0,
+     "cap": 0
+    },
+    "n_literals": 204,
+    "n_msg_literals": 0,
+    "included_literals": 4592
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 11,
+     "pos": 0,
+     "cap": 0
+    },
+    "n_literals": 204,
+    "n_msg_literals": 0,
+    "included_literals": 4471
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 11,
+     "pos": 0,
+     "cap": 0
+    },
+    "n_literals": 204,
+    "n_msg_literals": 0,
+    "included_literals": 4338
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 11,
+     "pos": 0,
+     "cap": 0
+    },
+    "n_literals": 204,
+    "n_msg_literals": 0,
+    "included_literals": 4434
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 11,
+     "pos": 0,
+     "cap": 0
+    },
+    "n_literals": 204,
+    "n_msg_literals": 0,
+    "included_literals": 4542
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 11,
+     "pos": 0,
+     "cap": 0
+    },
+    "n_literals": 204,
+    "n_msg_literals": 0,
+    "included_literals": 4343
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 11,
+     "pos": 0,
+     "cap": 0
+    },
+    "n_literals": 204,
+    "n_msg_literals": 0,
+    "included_literals": 4552
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 11,
+     "pos": 0,
+     "cap": 0
+    },
+    "n_literals": 204,
+    "n_msg_literals": 0,
+    "included_literals": 4514
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 11,
+     "pos": 0,
+     "cap": 0
+    },
+    "n_literals": 204,
+    "n_msg_literals": 0,
+    "included_literals": 4155
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 11,
+     "pos": 0,
+     "cap": 0
+    },
+    "n_literals": 204,
+    "n_msg_literals": 0,
+    "included_literals": 4357
+   }
+  ],
+  "ap_cycles_batch": 5625.0,
+  "ap_batch": 40,
+  "ap_model_kbit": 112.0,
+  "ap_array_Mbit": 0.417792,
+  "gin32_nJ": 14045.502044646091,
+  "gin8_nJ": 830.0230650000001,
+  "gin_macs": 2893440,
+  "gin32_kbit": 991.808,
+  "gin8_kbit": 247.952,
+  "gin_us": 11.3025,
+  "gin32_breakdown": {
+   "input fetch": 62.5,
+   "MACs": 13309824.000000002,
+   "aggregation/readout adds": 75967.2,
+   "activation SRAM": 640000.0,
+   "model fetch (amortized)": 19648.34464609003
+  }
+ },
+ {
+  "cnn_name": "CNN-pos",
+  "lin_name": "4-mer LR",
+  "model_name": "GraphTM",
+  "lin_nJ": 0.07811,
+  "lin_kbit": 2.056,
+  "cnn8_nJ": 14.636481644249528,
+  "cnn8_kbit": 304.4,
+  "deep8_nJ": 241.4326073768535,
+  "deep8_kbit": 2283.28,
+  "dataset": "Ecoli-shuf",
+  "N": 81,
+  "F": 46.0,
+  "depth": 1,
+  "C": 500,
+  "wbits": 9,
+  "acc": 72.54740518962076,
+  "ap_nJ": 1.4331208333333332,
+  "ap_breakdown": {
+   "input fetch": 50.625,
+   "load (write node features)": 582.1875,
+   "clause search, layer 0": 372.6000000000001,
+   "message writes": 0.0,
+   "clause search, message layers": 0.0,
+   "tag readout (count/OR)": 151.875,
+   "class sums": 30.0,
+   "model fetch (amortized)": 245.83333333333334
+  },
+  "ap_us": 0.9329599999999998,
+  "dig_nJ": 8.932708333333334,
+  "digsp_nJ": 4.072708333333334,
+  "lit_per_clause": 9.485866666666668,
+  "F_max": 62,
+  "configs": {
+   "w6-pub": 5,
+   "w3-pub": 10
+  },
+  "recs": [
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 6,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 124,
+    "n_msg_literals": 0,
+    "included_literals": 4809
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 6,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 124,
+    "n_msg_literals": 0,
+    "included_literals": 4981
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 6,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 124,
+    "n_msg_literals": 0,
+    "included_literals": 4793
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 6,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 124,
+    "n_msg_literals": 0,
+    "included_literals": 4845
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4799
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 6,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 124,
+    "n_msg_literals": 0,
+    "included_literals": 4778
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4698
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4861
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4662
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4728
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4635
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4770
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4420
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4665
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4700
+   }
+  ],
+  "ap_cycles_batch": 5831.0,
+  "ap_batch": 50,
+  "ap_model_kbit": 55.0,
+  "ap_array_Mbit": 0.188416,
+  "gin32_nJ": 11377.152500716873,
+  "gin8_nJ": 672.3250449999999,
+  "gin_macs": 2343808,
+  "gin32_kbit": 991.808,
+  "gin8_kbit": 247.952,
+  "gin_us": 9.1555,
+  "gin32_breakdown": {
+   "input fetch": 50.625,
+   "MACs": 10781516.8,
+   "aggregation/readout adds": 61466.4,
+   "activation SRAM": 518400.0,
+   "model fetch (amortized)": 15718.675716872025
+  }
+ },
+ {
+  "cnn_name": "CNN-pos",
+  "lin_name": "PosOH-LR",
+  "model_name": "GraphTM",
+  "lin_nJ": 0.300650625,
+  "lin_kbit": 8.04,
+  "cnn8_nJ": 93.92042514527749,
+  "cnn8_kbit": 1008.912,
+  "deep8_nJ": 904.3970369512858,
+  "deep8_kbit": 5159.44,
+  "dataset": "MouseTATA-shuf",
+  "N": 251,
+  "F": 38.0,
+  "depth": 1,
+  "C": 500,
+  "wbits": 9,
+  "acc": 82.86469864698648,
+  "ap_nJ": 3.560596875000001,
+  "ap_breakdown": {
+   "input fetch": 156.875,
+   "load (write node features)": 1490.3125,
+   "clause search, layer 0": 953.7999999999997,
+   "message writes": 0.0,
+   "clause search, message layers": 0.0,
+   "tag readout (count/OR)": 470.625,
+   "class sums": 30.0,
+   "model fetch (amortized)": 458.984375
+  },
+  "ap_us": 2.6330000000000005,
+  "dig_nJ": 22.922109375,
+  "digsp_nJ": 11.627109375,
+  "lit_per_clause": 8.884133333333331,
+  "F_max": 38,
+  "configs": {
+   "w3-pub": 15
+  },
+  "recs": [
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4179
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4370
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4507
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4437
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4547
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4429
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4553
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4417
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4367
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4466
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4563
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4621
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4342
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4419
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4414
+   }
+  ],
+  "ap_cycles_batch": 5266.0,
+  "ap_batch": 16,
+  "ap_model_kbit": 47.0,
+  "ap_array_Mbit": 0.155648,
+  "gin32_nJ": 35250.10093661523,
+  "gin8_nJ": 2083.1340075000003,
+  "gin_macs": 7261568,
+  "gin32_kbit": 991.808,
+  "gin8_kbit": 247.952,
+  "gin_us": 28.3655,
+  "gin32_breakdown": {
+   "input fetch": 156.875,
+   "MACs": 33403212.800000004,
+   "aggregation/readout adds": 191210.4,
+   "activation SRAM": 1606400.0,
+   "model fetch (amortized)": 49120.861615225076
+  }
+ },
+ {
+  "cnn_name": "CNN",
+  "lin_name": "5-mer LR",
+  "model_name": "GraphTM",
+  "lin_nJ": 0.30221312499999997,
+  "lin_kbit": 8.2,
+  "cnn8_nJ": 6.744891249999999,
+  "cnn8_kbit": 42.256,
+  "deep8_nJ": 1441.9611719455622,
+  "deep8_kbit": 7788.304,
+  "dataset": "HumanNonTATA-shuf",
+  "N": 251,
+  "F": 62.0,
+  "depth": 1,
+  "C": 500,
+  "wbits": 8,
+  "acc": 72.02222222222223,
+  "ap_nJ": 9.291825000000001,
+  "ap_breakdown": {
+   "input fetch": 156.875,
+   "load (write node features)": 2431.5625,
+   "clause search, layer 0": 1556.2000000000003,
+   "message writes": 0.0,
+   "clause search, message layers": 0.0,
+   "tag readout (count/OR)": 3750.0,
+   "class sums": 30.0,
+   "model fetch (amortized)": 1367.1875
+  },
+  "ap_us": 2.637,
+  "dig_nJ": 40.2871875,
+  "digsp_nJ": 14.1831875,
+  "lit_per_clause": 7.635333333333333,
+  "F_max": 62,
+  "configs": {
+   "w6-thr": 15
+  },
+  "recs": [
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 6,
+     "pos": 1,
+     "cap": -6
+    },
+    "n_literals": 124,
+    "n_msg_literals": 0,
+    "included_literals": 3954
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 6,
+     "pos": 1,
+     "cap": -6
+    },
+    "n_literals": 124,
+    "n_msg_literals": 0,
+    "included_literals": 3696
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 6,
+     "pos": 1,
+     "cap": -6
+    },
+    "n_literals": 124,
+    "n_msg_literals": 0,
+    "included_literals": 3823
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 6,
+     "pos": 1,
+     "cap": -6
+    },
+    "n_literals": 124,
+    "n_msg_literals": 0,
+    "included_literals": 3734
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 6,
+     "pos": 1,
+     "cap": -6
+    },
+    "n_literals": 124,
+    "n_msg_literals": 0,
+    "included_literals": 4003
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 6,
+     "pos": 1,
+     "cap": -6
+    },
+    "n_literals": 124,
+    "n_msg_literals": 0,
+    "included_literals": 3853
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 6,
+     "pos": 1,
+     "cap": -6
+    },
+    "n_literals": 124,
+    "n_msg_literals": 0,
+    "included_literals": 3857
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 6,
+     "pos": 1,
+     "cap": -6
+    },
+    "n_literals": 124,
+    "n_msg_literals": 0,
+    "included_literals": 3820
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 6,
+     "pos": 1,
+     "cap": -6
+    },
+    "n_literals": 124,
+    "n_msg_literals": 0,
+    "included_literals": 3857
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 6,
+     "pos": 1,
+     "cap": -6
+    },
+    "n_literals": 124,
+    "n_msg_literals": 0,
+    "included_literals": 3882
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 6,
+     "pos": 1,
+     "cap": -6
+    },
+    "n_literals": 124,
+    "n_msg_literals": 0,
+    "included_literals": 3967
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 6,
+     "pos": 1,
+     "cap": -6
+    },
+    "n_literals": 124,
+    "n_msg_literals": 0,
+    "included_literals": 3776
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 6,
+     "pos": 1,
+     "cap": -6
+    },
+    "n_literals": 124,
+    "n_msg_literals": 0,
+    "included_literals": 3453
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 6,
+     "pos": 1,
+     "cap": -6
+    },
+    "n_literals": 124,
+    "n_msg_literals": 0,
+    "included_literals": 3824
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 6,
+     "pos": 1,
+     "cap": -6
+    },
+    "n_literals": 124,
+    "n_msg_literals": 0,
+    "included_literals": 3766
+   }
+  ],
+  "ap_cycles_batch": 5274.0,
+  "ap_batch": 16,
+  "ap_model_kbit": 70.0,
+  "ap_array_Mbit": 0.253952,
+  "gin32_nJ": 35250.10093661523,
+  "gin8_nJ": 2083.1340075000003,
+  "gin_macs": 7261568,
+  "gin32_kbit": 991.808,
+  "gin8_kbit": 247.952,
+  "gin_us": 28.3655,
+  "gin32_breakdown": {
+   "input fetch": 156.875,
+   "MACs": 33403212.800000004,
+   "aggregation/readout adds": 191210.4,
+   "activation SRAM": 1606400.0,
+   "model fetch (amortized)": 49120.861615225076
+  }
+ },
+ {
+  "cnn_name": "CNN-pos",
+  "lin_name": "6-mer LR",
+  "model_name": "GraphTM",
+  "lin_nJ": 0.17411000000000001,
+  "lin_kbit": 32.776,
+  "cnn8_nJ": 14.636481644249528,
+  "cnn8_kbit": 304.4,
+  "deep8_nJ": 241.4326073768535,
+  "deep8_kbit": 2283.28,
+  "dataset": "Ecoli-native",
+  "N": 81,
+  "F": 57.2,
+  "depth": 1,
+  "C": 500,
+  "wbits": 9,
+  "acc": 91.84686458786034,
+  "ap_nJ": 1.7551741666666667,
+  "ap_breakdown": {
+   "input fetch": 50.625,
+   "load (write node features)": 723.9375,
+   "clause search, layer 0": 463.32,
+   "message writes": 0.0,
+   "clause search, message layers": 0.0,
+   "tag readout (count/OR)": 151.875,
+   "class sums": 30.0,
+   "model fetch (amortized)": 335.4166666666667
+  },
+  "ap_us": 0.9329599999999998,
+  "dig_nJ": 11.006791666666667,
+  "digsp_nJ": 4.445791666666667,
+  "lit_per_clause": 9.9592,
+  "F_max": 102,
+  "configs": {
+   "w3-pub": 8,
+   "w6-pub": 4,
+   "w11-pub": 3
+  },
+  "recs": [
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4762
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 6,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 124,
+    "n_msg_literals": 0,
+    "included_literals": 5173
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4925
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4888
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 6,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 124,
+    "n_msg_literals": 0,
+    "included_literals": 4978
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 6,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 124,
+    "n_msg_literals": 0,
+    "included_literals": 5050
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4940
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 11,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 204,
+    "n_msg_literals": 0,
+    "included_literals": 5162
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 11,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 204,
+    "n_msg_literals": 0,
+    "included_literals": 5077
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4660
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 11,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 204,
+    "n_msg_literals": 0,
+    "included_literals": 5204
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 6,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 124,
+    "n_msg_literals": 0,
+    "included_literals": 5077
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4869
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4917
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 5012
+   }
+  ],
+  "ap_cycles_batch": 5831.0,
+  "ap_batch": 50,
+  "ap_model_kbit": 66.2,
+  "ap_array_Mbit": 0.2342912,
+  "gin32_nJ": 11377.152500716873,
+  "gin8_nJ": 672.3250449999999,
+  "gin_macs": 2343808,
+  "gin32_kbit": 991.808,
+  "gin8_kbit": 247.952,
+  "gin_us": 9.1555,
+  "gin32_breakdown": {
+   "input fetch": 50.625,
+   "MACs": 10781516.8,
+   "aggregation/readout adds": 61466.4,
+   "activation SRAM": 518400.0,
+   "model fetch (amortized)": 15718.675716872025
+  }
+ },
+ {
+  "cnn_name": "CNN-pos",
+  "lin_name": "5-mer LR",
+  "model_name": "GraphTM",
+  "lin_nJ": 0.09731000000000001,
+  "lin_kbit": 8.2,
+  "cnn8_nJ": 14.636481644249528,
+  "cnn8_kbit": 304.4,
+  "deep8_nJ": 241.4326073768535,
+  "deep8_kbit": 2283.28,
+  "dataset": "Bsub-native",
+  "N": 81,
+  "F": 55.6,
+  "depth": 1,
+  "C": 500,
+  "wbits": 8,
+  "acc": 90.21526211015262,
+  "ap_nJ": 1.7676725,
+  "ap_breakdown": {
+   "input fetch": 50.625,
+   "load (write node features)": 703.6875,
+   "clause search, layer 0": 450.36,
+   "message writes": 0.0,
+   "clause search, message layers": 0.0,
+   "tag readout (count/OR)": 221.75,
+   "class sums": 30.0,
+   "model fetch (amortized)": 311.25
+  },
+  "ap_us": 0.9330346666666665,
+  "dig_nJ": 10.769,
+  "digsp_nJ": 4.37,
+  "lit_per_clause": 9.875866666666669,
+  "F_max": 102,
+  "configs": {
+   "w6-pub": 3,
+   "w3-pub": 9,
+   "w11-pub": 2,
+   "w11-thr": 1
+  },
+  "recs": [
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 6,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 124,
+    "n_msg_literals": 0,
+    "included_literals": 5104
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4857
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 6,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 124,
+    "n_msg_literals": 0,
+    "included_literals": 5293
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 6,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 124,
+    "n_msg_literals": 0,
+    "included_literals": 5394
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 5247
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4780
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 5039
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4990
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 11,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 204,
+    "n_msg_literals": 0,
+    "included_literals": 5149
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4877
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 11,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 204,
+    "n_msg_literals": 0,
+    "included_literals": 5241
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 5031
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4921
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 11,
+     "pos": 1,
+     "cap": -6
+    },
+    "n_literals": 204,
+    "n_msg_literals": 0,
+    "included_literals": 3258
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4888
+   }
+  ],
+  "ap_cycles_batch": 5831.466666666666,
+  "ap_batch": 50,
+  "ap_model_kbit": 63.6,
+  "ap_array_Mbit": 0.2277376,
+  "gin32_nJ": 11377.152500716873,
+  "gin8_nJ": 672.3250449999999,
+  "gin_macs": 2343808,
+  "gin32_kbit": 991.808,
+  "gin8_kbit": 247.952,
+  "gin_us": 9.1555,
+  "gin32_breakdown": {
+   "input fetch": 50.625,
+   "MACs": 10781516.8,
+   "aggregation/readout adds": 61466.4,
+   "activation SRAM": 518400.0,
+   "model fetch (amortized)": 15718.675716872025
+  }
+ },
+ {
+  "cnn_name": "CNN-pos",
+  "lin_name": "PosOH-LR",
+  "model_name": "GraphTM",
+  "lin_nJ": 0.300650625,
+  "lin_kbit": 8.04,
+  "cnn8_nJ": 93.92042514527749,
+  "cnn8_kbit": 1008.912,
+  "deep8_nJ": 904.3970369512858,
+  "deep8_kbit": 5159.44,
+  "dataset": "MouseTATA-native",
+  "N": 251,
+  "F": 38.0,
+  "depth": 1,
+  "C": 500,
+  "wbits": 9,
+  "acc": 77.97855095001967,
+  "ap_nJ": 4.653721875000001,
+  "ap_breakdown": {
+   "input fetch": 156.875,
+   "load (write node features)": 1490.3125,
+   "clause search, layer 0": 953.7999999999997,
+   "message writes": 0.0,
+   "clause search, message layers": 0.0,
+   "tag readout (count/OR)": 1563.75,
+   "class sums": 30.0,
+   "model fetch (amortized)": 458.984375
+  },
+  "ap_us": 2.6343333333333336,
+  "dig_nJ": 24.015234375,
+  "digsp_nJ": 11.465234375,
+  "lit_per_clause": 8.104933333333333,
+  "F_max": 38,
+  "configs": {
+   "w3-pub": 10,
+   "w3-thr": 5
+  },
+  "recs": [
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4392
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": -6
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 3330
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4419
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4407
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": -6
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 3207
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4355
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4607
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": -6
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 3177
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": -6
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 3333
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": -6
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 3428
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4424
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4330
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4357
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4484
+   },
+   {
+    "cfg": {
+     "C": 500,
+     "T": 250,
+     "s": 10.0,
+     "depth": 1,
+     "mil": 16,
+     "w": 3,
+     "pos": 1,
+     "cap": 0
+    },
+    "n_literals": 76,
+    "n_msg_literals": 0,
+    "included_literals": 4537
+   }
+  ],
+  "ap_cycles_batch": 5268.666666666667,
+  "ap_batch": 16,
+  "ap_model_kbit": 47.0,
+  "ap_array_Mbit": 0.155648,
+  "gin32_nJ": 35250.10093661523,
+  "gin8_nJ": 2083.1340075000003,
+  "gin_macs": 7261568,
+  "gin32_kbit": 991.808,
+  "gin8_kbit": 247.952,
+  "gin_us": 28.3655,
+  "gin32_breakdown": {
+   "input fetch": 156.875,
+   "MACs": 33403212.800000004,
+   "aggregation/readout adds": 191210.4,
+   "activation SRAM": 1606400.0,
+   "model fetch (amortized)": 49120.861615225076
+  }
+ }
+]

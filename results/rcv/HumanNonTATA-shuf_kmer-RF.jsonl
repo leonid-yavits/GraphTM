@@ -1,0 +1,15 @@
+{"dataset": "HumanNonTATA-shuf", "model": "kmer-RF", "rep": 0, "fold": 0, "val": 0.8125, "feat": "k5", "test": 0.79, "train_time_s": 23.585352182388306}
+{"dataset": "HumanNonTATA-shuf", "model": "kmer-RF", "rep": 0, "fold": 1, "val": 0.7875, "feat": "k5", "test": 0.7966666666666666, "train_time_s": 21.454062938690186}
+{"dataset": "HumanNonTATA-shuf", "model": "kmer-RF", "rep": 0, "fold": 2, "val": 0.775, "feat": "k5", "test": 0.7883333333333333, "train_time_s": 21.23939847946167}
+{"dataset": "HumanNonTATA-shuf", "model": "kmer-RF", "rep": 0, "fold": 3, "val": 0.7875, "feat": "k5", "test": 0.7933333333333333, "train_time_s": 20.224674940109253}
+{"dataset": "HumanNonTATA-shuf", "model": "kmer-RF", "rep": 0, "fold": 4, "val": 0.8, "feat": "k5", "test": 0.7866666666666666, "train_time_s": 20.821014642715454}
+{"dataset": "HumanNonTATA-shuf", "model": "kmer-RF", "rep": 1, "fold": 0, "val": 0.8083333333333333, "feat": "k5", "test": 0.795, "train_time_s": 19.625224351882935}
+{"dataset": "HumanNonTATA-shuf", "model": "kmer-RF", "rep": 1, "fold": 1, "val": 0.7875, "feat": "k5", "test": 0.7983333333333333, "train_time_s": 20.106590032577515}
+{"dataset": "HumanNonTATA-shuf", "model": "kmer-RF", "rep": 1, "fold": 2, "val": 0.7875, "feat": "k5", "test": 0.79, "train_time_s": 18.618727207183838}
+{"dataset": "HumanNonTATA-shuf", "model": "kmer-RF", "rep": 1, "fold": 3, "val": 0.8416666666666667, "feat": "k5", "test": 0.79, "train_time_s": 19.047809600830078}
+{"dataset": "HumanNonTATA-shuf", "model": "kmer-RF", "rep": 1, "fold": 4, "val": 0.75, "feat": "k5", "test": 0.7766666666666666, "train_time_s": 20.74948000907898}
+{"dataset": "HumanNonTATA-shuf", "model": "kmer-RF", "rep": 2, "fold": 0, "val": 0.8, "feat": "k5", "test": 0.755, "train_time_s": 19.941011905670166}
+{"dataset": "HumanNonTATA-shuf", "model": "kmer-RF", "rep": 2, "fold": 1, "val": 0.775, "feat": "k5", "test": 0.8016666666666666, "train_time_s": 20.003464221954346}
+{"dataset": "HumanNonTATA-shuf", "model": "kmer-RF", "rep": 2, "fold": 2, "val": 0.8416666666666667, "feat": "k5", "test": 0.7966666666666666, "train_time_s": 20.34928059577942}
+{"dataset": "HumanNonTATA-shuf", "model": "kmer-RF", "rep": 2, "fold": 3, "val": 0.8041666666666667, "feat": "k5", "test": 0.795, "train_time_s": 19.966018676757812}
+{"dataset": "HumanNonTATA-shuf", "model": "kmer-RF", "rep": 2, "fold": 4, "val": 0.8291666666666667, "feat": "k5", "test": 0.7866666666666666, "train_time_s": 18.404123306274414}

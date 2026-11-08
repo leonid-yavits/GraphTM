@@ -1,0 +1,15 @@
+{"dataset": "Bsub-native", "model": "CNN-pos", "rep": 0, "fold": 0, "val": 0.9090909090909091, "epoch": 27, "restarts": 0, "test": 0.9236363636363636, "train_time_s": 11.966145992279053}
+{"dataset": "Bsub-native", "model": "CNN-pos", "rep": 0, "fold": 1, "val": 0.9454545454545454, "epoch": 14, "restarts": 0, "test": 0.9163636363636364, "train_time_s": 9.84349536895752}
+{"dataset": "Bsub-native", "model": "CNN-pos", "rep": 0, "fold": 2, "val": 0.9363636363636364, "epoch": 42, "restarts": 0, "test": 0.9381818181818182, "train_time_s": 9.270951271057129}
+{"dataset": "Bsub-native", "model": "CNN-pos", "rep": 0, "fold": 3, "val": 0.9272727272727272, "epoch": 17, "restarts": 0, "test": 0.9087591240875912, "train_time_s": 10.37386703491211}
+{"dataset": "Bsub-native", "model": "CNN-pos", "rep": 0, "fold": 4, "val": 0.9363636363636364, "epoch": 38, "restarts": 0, "test": 0.9051094890510949, "train_time_s": 9.15138864517212}
+{"dataset": "Bsub-native", "model": "CNN-pos", "rep": 1, "fold": 0, "val": 0.9181818181818182, "epoch": 46, "restarts": 0, "test": 0.9272727272727272, "train_time_s": 9.25090217590332}
+{"dataset": "Bsub-native", "model": "CNN-pos", "rep": 1, "fold": 1, "val": 0.9272727272727272, "epoch": 40, "restarts": 0, "test": 0.9381818181818182, "train_time_s": 9.45989465713501}
+{"dataset": "Bsub-native", "model": "CNN-pos", "rep": 1, "fold": 2, "val": 0.9090909090909091, "epoch": 28, "restarts": 0, "test": 0.9127272727272727, "train_time_s": 9.60673213005066}
+{"dataset": "Bsub-native", "model": "CNN-pos", "rep": 1, "fold": 3, "val": 0.9545454545454546, "epoch": 18, "restarts": 0, "test": 0.9197080291970803, "train_time_s": 9.158792972564697}
+{"dataset": "Bsub-native", "model": "CNN-pos", "rep": 1, "fold": 4, "val": 0.9090909090909091, "epoch": 22, "restarts": 0, "test": 0.8868613138686131, "train_time_s": 8.713970184326172}
+{"dataset": "Bsub-native", "model": "CNN-pos", "rep": 2, "fold": 0, "val": 0.9, "epoch": 25, "restarts": 0, "test": 0.8872727272727273, "train_time_s": 8.465632200241089}
+{"dataset": "Bsub-native", "model": "CNN-pos", "rep": 2, "fold": 1, "val": 0.9363636363636364, "epoch": 56, "restarts": 0, "test": 0.8981818181818182, "train_time_s": 9.139938116073608}
+{"dataset": "Bsub-native", "model": "CNN-pos", "rep": 2, "fold": 2, "val": 0.9636363636363636, "epoch": 12, "restarts": 0, "test": 0.9054545454545454, "train_time_s": 10.325920104980469}
+{"dataset": "Bsub-native", "model": "CNN-pos", "rep": 2, "fold": 3, "val": 0.9636363636363636, "epoch": 7, "restarts": 0, "test": 0.8905109489051095, "train_time_s": 10.18241000175476}
+{"dataset": "Bsub-native", "model": "CNN-pos", "rep": 2, "fold": 4, "val": 0.9454545454545454, "epoch": 33, "restarts": 0, "test": 0.916058394160584, "train_time_s": 9.810809850692749}

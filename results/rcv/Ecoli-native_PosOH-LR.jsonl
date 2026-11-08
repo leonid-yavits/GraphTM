@@ -1,0 +1,15 @@
+{"dataset": "Ecoli-native", "model": "PosOH-LR", "rep": 0, "fold": 0, "val": 0.8892508143322475, "feat": "pos", "C": 1, "test": 0.890625, "train_time_s": 0.24900102615356445}
+{"dataset": "Ecoli-native", "model": "PosOH-LR", "rep": 0, "fold": 1, "val": 0.9120521172638436, "feat": "pos", "C": 0.1, "test": 0.890625, "train_time_s": 0.171553373336792}
+{"dataset": "Ecoli-native", "model": "PosOH-LR", "rep": 0, "fold": 2, "val": 0.9022801302931596, "feat": "pos", "C": 0.1, "test": 0.8802083333333334, "train_time_s": 0.20551824569702148}
+{"dataset": "Ecoli-native", "model": "PosOH-LR", "rep": 0, "fold": 3, "val": 0.8990228013029316, "feat": "pos", "C": 0.1, "test": 0.890625, "train_time_s": 0.17337512969970703}
+{"dataset": "Ecoli-native", "model": "PosOH-LR", "rep": 0, "fold": 4, "val": 0.8957654723127035, "feat": "pos", "C": 0.1, "test": 0.8839634941329857, "train_time_s": 0.18763422966003418}
+{"dataset": "Ecoli-native", "model": "PosOH-LR", "rep": 1, "fold": 0, "val": 0.8631921824104235, "feat": "pos", "C": 0.01, "test": 0.8893229166666666, "train_time_s": 0.21899700164794922}
+{"dataset": "Ecoli-native", "model": "PosOH-LR", "rep": 1, "fold": 1, "val": 0.8892508143322475, "feat": "pos", "C": 0.1, "test": 0.8802083333333334, "train_time_s": 0.24272823333740234}
+{"dataset": "Ecoli-native", "model": "PosOH-LR", "rep": 1, "fold": 2, "val": 0.8827361563517915, "feat": "pos", "C": 0.01, "test": 0.8854166666666666, "train_time_s": 0.1753096580505371}
+{"dataset": "Ecoli-native", "model": "PosOH-LR", "rep": 1, "fold": 3, "val": 0.8762214983713354, "feat": "pos", "C": 0.01, "test": 0.8828125, "train_time_s": 0.18914556503295898}
+{"dataset": "Ecoli-native", "model": "PosOH-LR", "rep": 1, "fold": 4, "val": 0.8892508143322475, "feat": "pos", "C": 10, "test": 0.8670143415906127, "train_time_s": 0.2408583164215088}
+{"dataset": "Ecoli-native", "model": "PosOH-LR", "rep": 2, "fold": 0, "val": 0.8957654723127035, "feat": "pos", "C": 0.01, "test": 0.8658854166666666, "train_time_s": 0.20243382453918457}
+{"dataset": "Ecoli-native", "model": "PosOH-LR", "rep": 2, "fold": 1, "val": 0.8925081433224755, "feat": "pos", "C": 0.01, "test": 0.890625, "train_time_s": 0.22289109230041504}
+{"dataset": "Ecoli-native", "model": "PosOH-LR", "rep": 2, "fold": 2, "val": 0.8925081433224755, "feat": "pos", "C": 0.1, "test": 0.8841145833333334, "train_time_s": 0.28312015533447266}
+{"dataset": "Ecoli-native", "model": "PosOH-LR", "rep": 2, "fold": 3, "val": 0.9055374592833876, "feat": "pos", "C": 0.1, "test": 0.8854166666666666, "train_time_s": 0.1775221824645996}
+{"dataset": "Ecoli-native", "model": "PosOH-LR", "rep": 2, "fold": 4, "val": 0.9055374592833876, "feat": "pos", "C": 0.01, "test": 0.8891786179921773, "train_time_s": 0.18771958351135254}

@@ -1,0 +1,15 @@
+{"dataset": "Synth-spacing", "model": "kmer-GBM", "rep": 0, "fold": 0, "val": 0.5208333333333334, "feat": "k3", "test": 0.5033333333333333, "train_time_s": 53.05099129676819}
+{"dataset": "Synth-spacing", "model": "kmer-GBM", "rep": 0, "fold": 1, "val": 0.525, "feat": "k3", "test": 0.5283333333333333, "train_time_s": 54.96799063682556}
+{"dataset": "Synth-spacing", "model": "kmer-GBM", "rep": 0, "fold": 2, "val": 0.4875, "feat": "k3", "test": 0.5, "train_time_s": 58.098073959350586}
+{"dataset": "Synth-spacing", "model": "kmer-GBM", "rep": 0, "fold": 3, "val": 0.525, "feat": "k4", "test": 0.47833333333333333, "train_time_s": 54.523969888687134}
+{"dataset": "Synth-spacing", "model": "kmer-GBM", "rep": 0, "fold": 4, "val": 0.5208333333333334, "feat": "k5", "test": 0.4716666666666667, "train_time_s": 56.55315899848938}
+{"dataset": "Synth-spacing", "model": "kmer-GBM", "rep": 1, "fold": 0, "val": 0.5416666666666666, "feat": "k3", "test": 0.545, "train_time_s": 55.12040734291077}
+{"dataset": "Synth-spacing", "model": "kmer-GBM", "rep": 1, "fold": 1, "val": 0.5041666666666667, "feat": "k3", "test": 0.5183333333333333, "train_time_s": 53.240830183029175}
+{"dataset": "Synth-spacing", "model": "kmer-GBM", "rep": 1, "fold": 2, "val": 0.5916666666666667, "feat": "k3", "test": 0.47333333333333333, "train_time_s": 52.100595235824585}
+{"dataset": "Synth-spacing", "model": "kmer-GBM", "rep": 1, "fold": 3, "val": 0.5166666666666667, "feat": "k5", "test": 0.5016666666666667, "train_time_s": 51.07555961608887}
+{"dataset": "Synth-spacing", "model": "kmer-GBM", "rep": 1, "fold": 4, "val": 0.5, "feat": "k4", "test": 0.4816666666666667, "train_time_s": 37.59797477722168}
+{"dataset": "Synth-spacing", "model": "kmer-GBM", "rep": 2, "fold": 0, "val": 0.5083333333333333, "feat": "k4", "test": 0.5066666666666667, "train_time_s": 32.056037187576294}
+{"dataset": "Synth-spacing", "model": "kmer-GBM", "rep": 2, "fold": 1, "val": 0.4875, "feat": "k5", "test": 0.48333333333333334, "train_time_s": 32.71311044692993}
+{"dataset": "Synth-spacing", "model": "kmer-GBM", "rep": 2, "fold": 2, "val": 0.5291666666666667, "feat": "k5", "test": 0.5266666666666666, "train_time_s": 33.890889406204224}
+{"dataset": "Synth-spacing", "model": "kmer-GBM", "rep": 2, "fold": 3, "val": 0.49583333333333335, "feat": "k5", "test": 0.47833333333333333, "train_time_s": 44.700697898864746}
+{"dataset": "Synth-spacing", "model": "kmer-GBM", "rep": 2, "fold": 4, "val": 0.5458333333333333, "feat": "k3", "test": 0.5183333333333333, "train_time_s": 51.290913820266724}

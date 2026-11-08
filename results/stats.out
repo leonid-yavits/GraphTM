@@ -1,0 +1,173 @@
+depth2_vs_depth1             MUTAG                GraphTM-d2  67.78 vs         GraphTM  75.56  d= -7.78  p=0.242  n=10
+depth2_vs_depth1             PTC                  GraphTM-d2  61.47 vs         GraphTM  59.41  d= +2.06  p=0.613  n=10
+depth2_vs_depth1             IMDBBINARY              GraphTM  66.90 vs      GraphTM-d1  67.60  d= -0.70  p=0.730  n=10
+depth2_vs_depth1             IMDBMULTI            GraphTM-d2  44.87 vs         GraphTM  45.27  d= -0.40  p=0.900  n=10
+depth2_vs_depth1             NCI1                    GraphTM  59.68 vs   GraphTM-match  56.16  d= +3.53  p=0.027  n=10
+depth2_vs_depth1             Ecoli-shuf           GraphTM-d2  50.95 vs         GraphTM  72.46  d=-21.51  p=0.000  n=5
+thr_vs_matched_exist         MUTAG               GraphTM-thr  79.44 vs         GraphTM  75.56  d= +3.89  p=0.439  n=10
+thr_vs_GIN                   MUTAG               GraphTM-thr  79.44 vs             GIN  82.22  d= -2.78  p=0.621  n=10
+thr_vs_bag                   MUTAG               GraphTM-thr  79.44 vs    BagOfTags-LR  81.67  d= -2.22  p=0.620  n=10
+thr_vs_bagdeg                MUTAG               GraphTM-thr  79.44 vs BagOfTagsDeg-LR  86.67  d= -7.22  p=0.141  n=10
+thr6_vs_matched_exist        MUTAG              GraphTM-thr6  83.89 vs         GraphTM  75.56  d= +8.33  p=0.259  n=10
+thr6_vs_thr4                 MUTAG              GraphTM-thr6  83.89 vs     GraphTM-thr  79.44  d= +4.44  p=0.359  n=10
+thr6_vs_GIN                  MUTAG              GraphTM-thr6  83.89 vs             GIN  82.22  d= +1.67  p=0.759  n=10
+thr6_vs_bag                  MUTAG              GraphTM-thr6  83.89 vs    BagOfTags-LR  81.67  d= +2.22  p=0.656  n=10
+thr6_vs_bagdeg               MUTAG              GraphTM-thr6  83.89 vs BagOfTagsDeg-LR  86.67  d= -2.78  p=0.393  n=10
+thr6avg_vs_GIN               MUTAG              GraphTM-thr6-avg  82.78 vs             GIN  82.22  d= +0.56  p=0.912  n=10
+thr6avg_vs_GCN               MUTAG              GraphTM-thr6-avg  82.78 vs             GCN  75.56  d= +7.22  p=0.299  n=10
+thr6avg_vs_SAGE              MUTAG              GraphTM-thr6-avg  82.78 vs            SAGE  73.89  d= +8.89  p=0.162  n=10
+thr6avg_vs_GIN-tuned         MUTAG              GraphTM-thr6-avg  82.78 vs       GIN-tuned  81.67  d= +1.11  p=0.817  n=10
+thr6avg_vs_GCN-tuned         MUTAG              GraphTM-thr6-avg  82.78 vs       GCN-tuned  75.00  d= +7.78  p=0.218  n=10
+thr6avg_vs_SAGE-tuned        MUTAG              GraphTM-thr6-avg  82.78 vs      SAGE-tuned  75.00  d= +7.78  p=0.202  n=10
+thr6avg_vs_GNN-tuned         MUTAG              GraphTM-thr6-avg  82.78 vs       GNN-tuned  81.67  d= +1.11  p=0.817  n=10
+thr6avg_vs_WL-SVM            MUTAG              GraphTM-thr6-avg  82.78 vs          WL-SVM  85.56  d= -2.78  p=0.487  n=10
+thr6avg_vs_BagOfTags-LR      MUTAG              GraphTM-thr6-avg  82.78 vs    BagOfTags-LR  81.67  d= +1.11  p=0.788  n=10
+thr6avg_vs_BagOfTagsDeg-LR   MUTAG              GraphTM-thr6-avg  82.78 vs BagOfTagsDeg-LR  86.67  d= -3.89  p=0.182  n=10
+thr6avg_vs_BagOfTagsDeg-RF   MUTAG              GraphTM-thr6-avg  82.78 vs BagOfTagsDeg-RF  87.78  d= -5.00  p=0.190  n=10
+thr6avg_vs_BagOfTagsDeg-GBM  MUTAG              GraphTM-thr6-avg  82.78 vs BagOfTagsDeg-GBM  87.78  d= -5.00  p=0.078  n=10
+thr6avg_vs_GraphTM           MUTAG              GraphTM-thr6-avg  82.78 vs         GraphTM  75.56  d= +7.22  p=0.291  n=10
+thr_vs_matched_exist         PTC                 GraphTM-thr  55.88 vs   GraphTM-match  57.65  d= -1.76  p=0.507  n=10
+thr_vs_GIN                   PTC                 GraphTM-thr  55.88 vs             GIN  57.06  d= -1.18  p=0.743  n=10
+thr_vs_bag                   PTC                 GraphTM-thr  55.88 vs    BagOfTags-LR  56.47  d= -0.59  p=0.886  n=10
+thr_vs_bagdeg                PTC                 GraphTM-thr  55.88 vs BagOfTagsDeg-LR  56.18  d= -0.29  p=0.932  n=10
+thr6_vs_matched_exist        PTC                GraphTM-thr6  57.65 vs   GraphTM-match  57.65  d= -0.00  p=1.000  n=10
+thr6_vs_thr4                 PTC                GraphTM-thr6  57.65 vs     GraphTM-thr  55.88  d= +1.76  p=0.723  n=10
+thr6_vs_GIN                  PTC                GraphTM-thr6  57.65 vs             GIN  57.06  d= +0.59  p=0.918  n=10
+thr6_vs_bag                  PTC                GraphTM-thr6  57.65 vs    BagOfTags-LR  56.47  d= +1.18  p=0.815  n=10
+thr6_vs_bagdeg               PTC                GraphTM-thr6  57.65 vs BagOfTagsDeg-LR  56.18  d= +1.47  p=0.688  n=10
+thr6avg_vs_GIN               PTC                GraphTM-thr6-avg  55.59 vs             GIN  57.06  d= -1.47  p=0.740  n=10
+thr6avg_vs_GCN               PTC                GraphTM-thr6-avg  55.59 vs             GCN  57.06  d= -1.47  p=0.629  n=10
+thr6avg_vs_SAGE              PTC                GraphTM-thr6-avg  55.59 vs            SAGE  60.29  d= -4.71  p=0.038  n=10
+thr6avg_vs_GIN-tuned         PTC                GraphTM-thr6-avg  55.59 vs       GIN-tuned  54.41  d= +1.18  p=0.829  n=10
+thr6avg_vs_GCN-tuned         PTC                GraphTM-thr6-avg  55.59 vs       GCN-tuned  58.24  d= -2.65  p=0.428  n=10
+thr6avg_vs_SAGE-tuned        PTC                GraphTM-thr6-avg  55.59 vs      SAGE-tuned  57.94  d= -2.35  p=0.357  n=10
+thr6avg_vs_GNN-tuned         PTC                GraphTM-thr6-avg  55.59 vs       GNN-tuned  55.00  d= +0.59  p=0.909  n=10
+thr6avg_vs_WL-SVM            PTC                GraphTM-thr6-avg  55.59 vs          WL-SVM  58.82  d= -3.24  p=0.343  n=10
+thr6avg_vs_BagOfTags-LR      PTC                GraphTM-thr6-avg  55.59 vs    BagOfTags-LR  56.47  d= -0.88  p=0.813  n=10
+thr6avg_vs_BagOfTagsDeg-LR   PTC                GraphTM-thr6-avg  55.59 vs BagOfTagsDeg-LR  56.18  d= -0.59  p=0.799  n=10
+thr6avg_vs_BagOfTagsDeg-RF   PTC                GraphTM-thr6-avg  55.59 vs BagOfTagsDeg-RF  62.35  d= -6.76  p=0.150  n=10
+thr6avg_vs_BagOfTagsDeg-GBM  PTC                GraphTM-thr6-avg  55.59 vs BagOfTagsDeg-GBM  60.29  d= -4.71  p=0.395  n=10
+thr6avg_vs_GraphTM           PTC                GraphTM-thr6-avg  55.59 vs         GraphTM  59.41  d= -3.82  p=0.102  n=10
+thr_vs_matched_exist         PROTEINS            GraphTM-thr  71.98 vs   GraphTM-match  61.80  d=+10.18  p=0.004  n=10
+thr_vs_GIN                   PROTEINS            GraphTM-thr  71.98 vs             GIN  74.05  d= -2.07  p=0.336  n=10
+thr_vs_bag                   PROTEINS            GraphTM-thr  71.98 vs    BagOfTags-LR  72.43  d= -0.45  p=0.836  n=10
+thr_vs_bagdeg                PROTEINS            GraphTM-thr  71.98 vs BagOfTagsDeg-LR  73.24  d= -1.26  p=0.540  n=10
+thr6_vs_matched_exist        PROTEINS           GraphTM-thr6  72.97 vs   GraphTM-match  61.80  d=+11.17  p=0.001  n=10
+thr6_vs_thr4                 PROTEINS           GraphTM-thr6  72.97 vs     GraphTM-thr  71.98  d= +0.99  p=0.541  n=10
+thr6_vs_GIN                  PROTEINS           GraphTM-thr6  72.97 vs             GIN  74.05  d= -1.08  p=0.640  n=10
+thr6_vs_bag                  PROTEINS           GraphTM-thr6  72.97 vs    BagOfTags-LR  72.43  d= +0.54  p=0.833  n=10
+thr6_vs_bagdeg               PROTEINS           GraphTM-thr6  72.97 vs BagOfTagsDeg-LR  73.24  d= -0.27  p=0.913  n=10
+thr6avg_vs_GIN               PROTEINS           GraphTM-thr6-avg  71.62 vs             GIN  74.05  d= -2.43  p=0.333  n=10
+thr6avg_vs_GCN               PROTEINS           GraphTM-thr6-avg  71.62 vs             GCN  74.23  d= -2.61  p=0.171  n=10
+thr6avg_vs_SAGE              PROTEINS           GraphTM-thr6-avg  71.62 vs            SAGE  73.60  d= -1.98  p=0.328  n=10
+thr6avg_vs_GIN-tuned         PROTEINS           GraphTM-thr6-avg  71.62 vs       GIN-tuned  75.14  d= -3.51  p=0.080  n=10
+thr6avg_vs_GCN-tuned         PROTEINS           GraphTM-thr6-avg  71.62 vs       GCN-tuned  74.23  d= -2.61  p=0.171  n=10
+thr6avg_vs_SAGE-tuned        PROTEINS           GraphTM-thr6-avg  71.62 vs      SAGE-tuned  73.60  d= -1.98  p=0.328  n=10
+thr6avg_vs_GNN-tuned         PROTEINS           GraphTM-thr6-avg  71.62 vs       GNN-tuned  74.68  d= -3.06  p=0.137  n=10
+thr6avg_vs_WL-SVM            PROTEINS           GraphTM-thr6-avg  71.62 vs          WL-SVM  73.15  d= -1.53  p=0.482  n=10
+thr6avg_vs_BagOfTags-LR      PROTEINS           GraphTM-thr6-avg  71.62 vs    BagOfTags-LR  72.43  d= -0.81  p=0.726  n=10
+thr6avg_vs_BagOfTagsDeg-LR   PROTEINS           GraphTM-thr6-avg  71.62 vs BagOfTagsDeg-LR  73.24  d= -1.62  p=0.446  n=10
+thr6avg_vs_BagOfTagsDeg-RF   PROTEINS           GraphTM-thr6-avg  71.62 vs BagOfTagsDeg-RF  75.32  d= -3.69  p=0.104  n=10
+thr6avg_vs_BagOfTagsDeg-GBM  PROTEINS           GraphTM-thr6-avg  71.62 vs BagOfTagsDeg-GBM  74.68  d= -3.06  p=0.238  n=10
+thr6avg_vs_GraphTM           PROTEINS           GraphTM-thr6-avg  71.62 vs         GraphTM  64.32  d= +7.30  p=0.006  n=10
+thr_vs_matched_exist         NCI1                GraphTM-thr  64.40 vs   GraphTM-match  56.16  d= +8.25  p=0.001  n=10
+thr_vs_GIN                   NCI1                GraphTM-thr  64.40 vs             GIN  73.58  d= -9.17  p=0.000  n=10
+thr_vs_bag                   NCI1                GraphTM-thr  64.40 vs    BagOfTags-LR  65.01  d= -0.61  p=0.475  n=10
+thr_vs_bagdeg                NCI1                GraphTM-thr  64.40 vs BagOfTagsDeg-LR  67.83  d= -3.43  p=0.002  n=10
+thr6_vs_matched_exist        NCI1               GraphTM-thr6  65.26 vs   GraphTM-match  56.16  d= +9.10  p=0.004  n=10
+thr6_vs_thr4                 NCI1               GraphTM-thr6  65.26 vs     GraphTM-thr  64.40  d= +0.85  p=0.462  n=10
+thr6_vs_GIN                  NCI1               GraphTM-thr6  65.26 vs             GIN  73.58  d= -8.32  p=0.000  n=10
+thr6_vs_bag                  NCI1               GraphTM-thr6  65.26 vs    BagOfTags-LR  65.01  d= +0.24  p=0.815  n=10
+thr6_vs_bagdeg               NCI1               GraphTM-thr6  65.26 vs BagOfTagsDeg-LR  67.83  d= -2.58  p=0.068  n=10
+thr6avg_vs_GIN               NCI1               GraphTM-thr6-avg  64.43 vs             GIN  73.58  d= -9.15  p=0.000  n=10
+thr6avg_vs_GCN               NCI1               GraphTM-thr6-avg  64.43 vs             GCN  73.38  d= -8.95  p=0.000  n=10
+thr6avg_vs_SAGE              NCI1               GraphTM-thr6-avg  64.43 vs            SAGE  74.82  d=-10.39  p=0.000  n=10
+thr6avg_vs_GIN-tuned         NCI1               GraphTM-thr6-avg  64.43 vs       GIN-tuned  74.45  d=-10.02  p=0.000  n=10
+thr6avg_vs_GCN-tuned         NCI1               GraphTM-thr6-avg  64.43 vs       GCN-tuned  73.38  d= -8.95  p=0.000  n=10
+thr6avg_vs_SAGE-tuned        NCI1               GraphTM-thr6-avg  64.43 vs      SAGE-tuned  74.82  d=-10.39  p=0.000  n=10
+thr6avg_vs_GNN-tuned         NCI1               GraphTM-thr6-avg  64.43 vs       GNN-tuned  74.09  d= -9.66  p=0.000  n=10
+thr6avg_vs_WL-SVM            NCI1               GraphTM-thr6-avg  64.43 vs          WL-SVM  84.28  d=-19.85  p=0.000  n=10
+thr6avg_vs_BagOfTags-LR      NCI1               GraphTM-thr6-avg  64.43 vs    BagOfTags-LR  65.01  d= -0.58  p=0.346  n=10
+thr6avg_vs_BagOfTagsDeg-LR   NCI1               GraphTM-thr6-avg  64.43 vs BagOfTagsDeg-LR  67.83  d= -3.41  p=0.003  n=10
+thr6avg_vs_BagOfTagsDeg-RF   NCI1               GraphTM-thr6-avg  64.43 vs BagOfTagsDeg-RF  75.09  d=-10.66  p=0.000  n=10
+thr6avg_vs_BagOfTagsDeg-GBM  NCI1               GraphTM-thr6-avg  64.43 vs BagOfTagsDeg-GBM  73.41  d= -8.98  p=0.000  n=10
+thr6avg_vs_GraphTM           NCI1               GraphTM-thr6-avg  64.43 vs         GraphTM  59.68  d= +4.74  p=0.046  n=10
+thr_vs_matched_exist         IMDBBINARY          GraphTM-thr  69.10 vs      GraphTM-d1  67.60  d= +1.50  p=0.333  n=10
+thr_vs_GIN                   IMDBBINARY          GraphTM-thr  69.10 vs             GIN  73.20  d= -4.10  p=0.159  n=10
+thr_vs_bag                   IMDBBINARY          GraphTM-thr  69.10 vs    BagOfTags-LR  71.80  d= -2.70  p=0.140  n=10
+thr_vs_bagdeg                IMDBBINARY          GraphTM-thr  69.10 vs BagOfTagsDeg-LR  72.50  d= -3.40  p=0.131  n=10
+thr6_vs_matched_exist        IMDBBINARY         GraphTM-thr6  71.90 vs      GraphTM-d1  67.60  d= +4.30  p=0.012  n=10
+thr6_vs_thr4                 IMDBBINARY         GraphTM-thr6  71.90 vs     GraphTM-thr  69.10  d= +2.80  p=0.153  n=10
+thr6_vs_GIN                  IMDBBINARY         GraphTM-thr6  71.90 vs             GIN  73.20  d= -1.30  p=0.540  n=10
+thr6_vs_bag                  IMDBBINARY         GraphTM-thr6  71.90 vs    BagOfTags-LR  71.80  d= +0.10  p=0.955  n=10
+thr6_vs_bagdeg               IMDBBINARY         GraphTM-thr6  71.90 vs BagOfTagsDeg-LR  72.50  d= -0.60  p=0.768  n=10
+thr6avg_vs_GIN               IMDBBINARY         GraphTM-thr6-avg  70.47 vs             GIN  73.20  d= -2.73  p=0.204  n=10
+thr6avg_vs_GCN               IMDBBINARY         GraphTM-thr6-avg  70.47 vs             GCN  73.70  d= -3.23  p=0.102  n=10
+thr6avg_vs_SAGE              IMDBBINARY         GraphTM-thr6-avg  70.47 vs            SAGE  71.20  d= -0.73  p=0.617  n=10
+thr6avg_vs_GIN-tuned         IMDBBINARY         GraphTM-thr6-avg  70.47 vs       GIN-tuned  72.80  d= -2.33  p=0.280  n=10
+thr6avg_vs_GCN-tuned         IMDBBINARY         GraphTM-thr6-avg  70.47 vs       GCN-tuned  73.10  d= -2.63  p=0.194  n=10
+thr6avg_vs_SAGE-tuned        IMDBBINARY         GraphTM-thr6-avg  70.47 vs      SAGE-tuned  71.00  d= -0.53  p=0.637  n=10
+thr6avg_vs_GNN-tuned         IMDBBINARY         GraphTM-thr6-avg  70.47 vs       GNN-tuned  72.90  d= -2.43  p=0.226  n=10
+thr6avg_vs_WL-SVM            IMDBBINARY         GraphTM-thr6-avg  70.47 vs          WL-SVM  70.50  d= -0.03  p=0.986  n=10
+thr6avg_vs_BagOfTags-LR      IMDBBINARY         GraphTM-thr6-avg  70.47 vs    BagOfTags-LR  71.80  d= -1.33  p=0.368  n=10
+thr6avg_vs_BagOfTagsDeg-LR   IMDBBINARY         GraphTM-thr6-avg  70.47 vs BagOfTagsDeg-LR  72.50  d= -2.03  p=0.234  n=10
+thr6avg_vs_BagOfTagsDeg-RF   IMDBBINARY         GraphTM-thr6-avg  70.47 vs BagOfTagsDeg-RF  71.50  d= -1.03  p=0.525  n=10
+thr6avg_vs_BagOfTagsDeg-GBM  IMDBBINARY         GraphTM-thr6-avg  70.47 vs BagOfTagsDeg-GBM  71.20  d= -0.73  p=0.695  n=10
+thr6avg_vs_GraphTM           IMDBBINARY         GraphTM-thr6-avg  70.47 vs         GraphTM  66.90  d= +3.57  p=0.048  n=10
+thr_vs_matched_exist         IMDBMULTI           GraphTM-thr  46.07 vs   GraphTM-match  43.40  d= +2.67  p=0.301  n=10
+thr_vs_GIN                   IMDBMULTI           GraphTM-thr  46.07 vs             GIN  49.60  d= -3.53  p=0.043  n=10
+thr_vs_bag                   IMDBMULTI           GraphTM-thr  46.07 vs    BagOfTags-LR  50.67  d= -4.60  p=0.018  n=10
+thr_vs_bagdeg                IMDBMULTI           GraphTM-thr  46.07 vs BagOfTagsDeg-LR  51.07  d= -5.00  p=0.014  n=10
+thr6_vs_matched_exist        IMDBMULTI          GraphTM-thr6  47.60 vs   GraphTM-match  43.40  d= +4.20  p=0.125  n=10
+thr6_vs_thr4                 IMDBMULTI          GraphTM-thr6  47.60 vs     GraphTM-thr  46.07  d= +1.53  p=0.423  n=10
+thr6_vs_GIN                  IMDBMULTI          GraphTM-thr6  47.60 vs             GIN  49.60  d= -2.00  p=0.225  n=10
+thr6_vs_bag                  IMDBMULTI          GraphTM-thr6  47.60 vs    BagOfTags-LR  50.67  d= -3.07  p=0.091  n=10
+thr6_vs_bagdeg               IMDBMULTI          GraphTM-thr6  47.60 vs BagOfTagsDeg-LR  51.07  d= -3.47  p=0.072  n=10
+thr6avg_vs_GIN               IMDBMULTI          GraphTM-thr6-avg  47.38 vs             GIN  49.60  d= -2.22  p=0.062  n=10
+thr6avg_vs_GCN               IMDBMULTI          GraphTM-thr6-avg  47.38 vs             GCN  50.33  d= -2.96  p=0.022  n=10
+thr6avg_vs_SAGE              IMDBMULTI          GraphTM-thr6-avg  47.38 vs            SAGE  49.40  d= -2.02  p=0.110  n=10
+thr6avg_vs_GIN-tuned         IMDBMULTI          GraphTM-thr6-avg  47.38 vs       GIN-tuned  50.27  d= -2.89  p=0.011  n=10
+thr6avg_vs_GCN-tuned         IMDBMULTI          GraphTM-thr6-avg  47.38 vs       GCN-tuned  50.47  d= -3.09  p=0.007  n=10
+thr6avg_vs_SAGE-tuned        IMDBMULTI          GraphTM-thr6-avg  47.38 vs      SAGE-tuned  49.27  d= -1.89  p=0.133  n=10
+thr6avg_vs_GNN-tuned         IMDBMULTI          GraphTM-thr6-avg  47.38 vs       GNN-tuned  50.33  d= -2.96  p=0.009  n=10
+thr6avg_vs_WL-SVM            IMDBMULTI          GraphTM-thr6-avg  47.38 vs          WL-SVM  50.60  d= -3.22  p=0.060  n=10
+thr6avg_vs_BagOfTags-LR      IMDBMULTI          GraphTM-thr6-avg  47.38 vs    BagOfTags-LR  50.67  d= -3.29  p=0.017  n=10
+thr6avg_vs_BagOfTagsDeg-LR   IMDBMULTI          GraphTM-thr6-avg  47.38 vs BagOfTagsDeg-LR  51.07  d= -3.69  p=0.006  n=10
+thr6avg_vs_BagOfTagsDeg-RF   IMDBMULTI          GraphTM-thr6-avg  47.38 vs BagOfTagsDeg-RF  49.67  d= -2.29  p=0.231  n=10
+thr6avg_vs_BagOfTagsDeg-GBM  IMDBMULTI          GraphTM-thr6-avg  47.38 vs BagOfTagsDeg-GBM  49.47  d= -2.09  p=0.180  n=10
+thr6avg_vs_GraphTM           IMDBMULTI          GraphTM-thr6-avg  47.38 vs         GraphTM  45.27  d= +2.11  p=0.336  n=10
+motif_GraphTM_vs_kmer-LR     Synth-spacing           GraphTM  99.50 vs         kmer-LR  49.87  d=+49.63  p=0.000  n=5
+motif_GraphTM_vs_PosOH-LR    Synth-spacing           GraphTM  99.50 vs        PosOH-LR  50.57  d=+48.93  p=0.000  n=5
+motif_GraphTM_vs_CNN         Synth-spacing           GraphTM  99.50 vs             CNN  52.73  d=+46.77  p=0.000  n=5
+motif_GraphTM_vs_CNN24       Synth-spacing           GraphTM  99.50 vs           CNN24  99.47  d= +0.03  p=0.913  n=5
+motif_GraphTM_vs_CNN-pos     Synth-spacing           GraphTM  99.50 vs         CNN-pos  50.57  d=+48.93  p=0.000  n=5
+motif_GraphTM_vs_kmer-LR     Ecoli-shuf              GraphTM  72.46 vs         kmer-LR  68.35  d= +4.12  p=0.065  n=5
+motif_GraphTM_vs_PosOH-LR    Ecoli-shuf              GraphTM  72.46 vs        PosOH-LR  67.52  d= +4.94  p=0.149  n=5
+motif_GraphTM_vs_CNN         Ecoli-shuf              GraphTM  72.46 vs             CNN  67.94  d= +4.53  p=0.088  n=5
+motif_GraphTM_vs_CNN24       Ecoli-shuf              GraphTM  72.46 vs           CNN24  65.20  d= +7.27  p=0.001  n=5
+motif_GraphTM_vs_CNN-pos     Ecoli-shuf              GraphTM  72.46 vs         CNN-pos  76.16  d= -3.70  p=0.073  n=5
+motif_GraphTM_vs_kmer-LR     MouseTATA-shuf          GraphTM  83.01 vs         kmer-LR  79.21  d= +3.80  p=0.010  n=5
+motif_GraphTM_vs_PosOH-LR    MouseTATA-shuf          GraphTM  83.01 vs        PosOH-LR  86.56  d= -3.55  p=0.001  n=5
+motif_GraphTM_vs_CNN         MouseTATA-shuf          GraphTM  83.01 vs             CNN  81.46  d= +1.55  p=0.343  n=5
+motif_GraphTM_vs_CNN24       MouseTATA-shuf          GraphTM  83.01 vs           CNN24  77.70  d= +5.32  p=0.038  n=5
+motif_GraphTM_vs_CNN-pos     MouseTATA-shuf          GraphTM  83.01 vs         CNN-pos  93.02  d=-10.01  p=0.000  n=5
+motif_GraphTM_vs_kmer-LR     HumanNonTATA-shuf       GraphTM  67.43 vs         kmer-LR  81.47  d=-14.03  p=0.001  n=5
+motif_GraphTM_vs_PosOH-LR    HumanNonTATA-shuf       GraphTM  67.43 vs        PosOH-LR  72.90  d= -5.47  p=0.031  n=5
+motif_GraphTM_vs_CNN         HumanNonTATA-shuf       GraphTM  67.43 vs             CNN  79.07  d=-11.63  p=0.003  n=5
+motif_GraphTM_vs_CNN24       HumanNonTATA-shuf       GraphTM  67.43 vs           CNN24  76.33  d= -8.90  p=0.029  n=5
+motif_GraphTM_vs_CNN-pos     HumanNonTATA-shuf       GraphTM  67.43 vs         CNN-pos  76.57  d= -9.13  p=0.005  n=5
+motif_GraphTM_vs_kmer-LR     Ecoli-native            GraphTM  91.61 vs         kmer-LR  91.93  d= -0.31  p=0.788  n=5
+motif_GraphTM_vs_PosOH-LR    Ecoli-native            GraphTM  91.61 vs        PosOH-LR  88.72  d= +2.89  p=0.001  n=5
+motif_GraphTM_vs_CNN         Ecoli-native            GraphTM  91.61 vs             CNN  92.13  d= -0.52  p=0.576  n=5
+motif_GraphTM_vs_CNN24       Ecoli-native            GraphTM  91.61 vs           CNN24  91.30  d= +0.31  p=0.407  n=5
+motif_GraphTM_vs_CNN-pos     Ecoli-native            GraphTM  91.61 vs         CNN-pos  92.81  d= -1.20  p=0.008  n=5
+motif_GraphTM_vs_kmer-LR     Bsub-native             GraphTM  90.82 vs         kmer-LR  88.49  d= +2.33  p=0.143  n=5
+motif_GraphTM_vs_PosOH-LR    Bsub-native             GraphTM  90.82 vs        PosOH-LR  87.62  d= +3.20  p=0.176  n=5
+motif_GraphTM_vs_CNN         Bsub-native             GraphTM  90.82 vs             CNN  88.86  d= +1.97  p=0.207  n=5
+motif_GraphTM_vs_CNN24       Bsub-native             GraphTM  90.82 vs           CNN24  89.80  d= +1.02  p=0.431  n=5
+motif_GraphTM_vs_CNN-pos     Bsub-native             GraphTM  90.82 vs         CNN-pos  91.84  d= -1.02  p=0.445  n=5
+motif_GraphTM_vs_kmer-LR     MouseTATA-native        GraphTM  77.51 vs         kmer-LR  69.05  d= +8.46  p=0.015  n=5
+motif_GraphTM_vs_PosOH-LR    MouseTATA-native        GraphTM  77.51 vs        PosOH-LR  84.79  d= -7.28  p=0.006  n=5
+motif_GraphTM_vs_CNN         MouseTATA-native        GraphTM  77.51 vs             CNN  72.19  d= +5.32  p=0.042  n=5
+motif_GraphTM_vs_CNN24       MouseTATA-native        GraphTM  77.51 vs           CNN24  70.64  d= +6.87  p=0.003  n=5
+motif_GraphTM_vs_CNN-pos     MouseTATA-native        GraphTM  77.51 vs         CNN-pos  91.25  d=-13.74  p=0.000  n=5
