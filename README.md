@@ -1,8 +1,8 @@
-# GraphTM: benchmark and in-memory deployment analysis
+# GraphTM and Graph FPTM: benchmark and in-memory deployment analysis
 
 Code, per-split logs, and analysis scripts for the manuscript
-"Graph Tsetlin Machines for interpretable motif and graph classification: a statistically controlled
-benchmark and an in-memory deployment analysis" (Leonid Yavits, Bar-Ilan University). The manuscript is under review.
+"A fuzzy-pattern Graph Tsetlin Machine for interpretable DNA motif and graph classification and its
+deployment on content-addressable memory" (Harel Shrot, Artem Hnilov, Leonid Yavits). The manuscript is under review.
 
 The repository contains:
 
@@ -14,7 +14,8 @@ The repository contains:
 - the benchmark on six TU graph datasets and seven DNA motif tasks, with all baselines;
 - the statistical analysis (corrected resampled t-test, Holm correction, Friedman and Nemenyi tests);
 - the interpretability evaluation on *E. coli* promoters;
-- the analytical cost model of GraphTM inference on a CAM-based associative processor.
+- the analytical cost model of GraphTM inference on a CAM-based associative processor;
+- Graph FPTM, a graph extension of the Fuzzy-Pattern Tsetlin Machine, and its training-length study.
 
 ## Layout
 
@@ -51,6 +52,29 @@ The repository contains:
 
 `baselines_contended_mutag.jsonl` holds MUTAG GIN and GCN runs that were discarded because of CPU contention.
 Their accuracy is valid, but their timing is not. They were rerun.
+
+## Graph FPTM
+
+| Path | Content |
+|---|---|
+| `bench/fptm_graph.py` | Graph FPTM (Numba). FPTM clauses of [BooBSD/FuzzyPatternTM](https://github.com/BooBSD/FuzzyPatternTM) (commit e25a51e) evaluated on every node; graph vote = $k_j$-th largest node vote; feedback on one node that reaches the graph vote. |
+| `bench/fptm_epochs.py` | Graph FPTM at a fixed configuration, first five splits, specificity $s \in \{1,2\}$, 300 epochs, accuracy logged after every epoch. |
+| `bench/gtm_epochs.py` | GraphTM at the configuration of the main comparison, same splits, 300 epochs. |
+| `bench/fptm_epochs_report.py` | Test accuracy at the epoch selected on validation within each budget; writes `results/tab_fptm_epochs.tex`. |
+| `results/fptm_epochs/`, `results/gtm_epochs/` | Per-split logs, one JSON record per split with the per-epoch accuracies. |
+
+In the reference FPTM code the specificity is `s = round(F/S)`, with `F` the number of features.
+Our `s = 2` therefore corresponds to `S = F/2`, and `s = 1` to `S = F`.
+
+`fptm_graph.py` is a second implementation of Graph FPTM. The first implementation, which produced the
+Graph FPTM results of the main tables, was lost before it was committed. At a fixed configuration, the
+second implementation reproduces the reported DNA accuracies within 1.8%.
+
+```bash
+GTM_THREADS=1 python3 bench/fptm_epochs.py Ecoli-native,MUTAG 2,1 300 5
+GTM_THREADS=1 python3 bench/gtm_epochs.py Ecoli-native,MUTAG 300 5
+python3 bench/fptm_epochs_report.py
+```
 
 ## Requirements
 
