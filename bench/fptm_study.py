@@ -79,7 +79,7 @@ def all_splits(name, y, folds):
     else:
         from motif_rcv import splits, inner
         for rep in range(3):
-            sp, g = splits(name, y, rep)
+            sp, g = splits(name.split('@')[0], y, rep)
             for f in range(5):
                 trf, te = sp[f]
                 seed = 1000 * rep + f
@@ -144,6 +144,9 @@ def run(stage, name):
     flat = stage.startswith('flat')
     D, y, F, K, folds = data_for(name, flat)
     sp = all_splits(name, y, folds)
+    if os.environ.get('SPLIT_MOD'):        # 'k/n': this process handles every n-th split, from k
+        k, n = map(int, os.environ['SPLIT_MOD'].split('/'))
+        sp = sp[k::n]
     alpha = float(REBAL.get(name, 0.0))
     E0 = base_epochs(name)
     EF = FINAL_EPOCHS or E0

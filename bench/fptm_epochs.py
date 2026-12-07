@@ -13,7 +13,8 @@ OUT = './results/fptm_epochs'
 os.makedirs(OUT, exist_ok=True)
 TU = {'MUTAG', 'PTC', 'PROTEINS', 'NCI1', 'IMDBBINARY', 'IMDBMULTI'}
 WIN = {'Synth-spacing': (11, 0), 'Ecoli-shuf': (3, 1), 'Ecoli-native': (3, 1), 'MouseTATA-shuf': (3, 1),
-       'MouseTATA-native': (3, 1), 'Bsub-native': (6, 1), 'HumanNonTATA-shuf': (11, 1)}
+       'MouseTATA-native': (3, 1), 'Bsub-native': (6, 1), 'HumanNonTATA-shuf': (11, 1),
+       'HumanNonTATA-shuf@w6': (6, 1)}
 NB = 10
 CFG_DNA = dict(C=200, LF=4, m=0)     # most frequent choices of the full study: L_F = 4, maximum readout
 CFG_TU = dict(C=100, LF=4, m=6)      # threshold readout, chosen in 52 of 60 TU folds
@@ -21,7 +22,8 @@ CFG_TU = dict(C=100, LF=4, m=6)      # threshold readout, chosen in 52 of 60 TU 
 
 def dna_data(name):
     from seqdata import task, CAP
-    seqs, y = task(name, max_per_class=CAP.get(name))
+    base = name.split('@')[0]          # 'HumanNonTATA-shuf@w6': the same task with another window
+    seqs, y = task(base, max_per_class=CAP.get(base))
     w, pos = WIN[name]
     syms = [f'{c}@{o}' for c in 'ACGT' for o in range(-w, w + 1)] + [f'P{b}' for b in range(NB)]
     sid = {s: i for i, s in enumerate(syms)}
