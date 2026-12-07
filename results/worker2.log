@@ -1,0 +1,50 @@
+11:17 start select Synth-spacing left 44
+11:38 done select Synth-spacing
+11:38 start select NCI1 left 42
+12:20 done select NCI1
+12:20 start select Ecoli-shuf left 41
+12:36 done select Ecoli-shuf
+12:36 start select HumanNonTATA-shuf left 39
+13:47 done select HumanNonTATA-shuf
+13:47 start gtm_extra budget left 37
+Traceback (most recent call last):
+  File "/home/claude/graphtm/bench/gtm_extra.py", line 85, in <module>
+    tu_run(t)
+    ~~~~~~^^^
+  File "/home/claude/graphtm/bench/gtm_extra.py", line 75, in tu_run
+    append(path, dict(dataset=name, rep=0, fold=f, seed=f, tag=f'C{C}', cfg=cfg,
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                      train_time_s=time.time() - t0, **b))
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: dict() got multiple values for keyword argument 'train_time_s'
+13:47 done gtm_extra budget
+13:47 start select Ecoli-native left 36
+14:13 done select Ecoli-native
+14:13 start gtm_extra budget left 36
+15:23 done gtm_extra budget
+15:23 start ctrl MouseTATA-native left 25
+15:27 done ctrl MouseTATA-native
+15:27 start ctrl Ecoli-native left 23
+15:29 done ctrl Ecoli-native
+15:29 start perm Ecoli-native left 22
+15:32 done perm Ecoli-native
+15:32 start final Bsub-native left 21
+15:34 done final Bsub-native
+15:34 start ctrl Ecoli-shuf left 18
+15:35 done ctrl Ecoli-shuf
+15:35 start perm Ecoli-shuf left 17
+15:37 done perm Ecoli-shuf
+15:37 start final NCI1 left 16
+15:48 done final NCI1
+15:48 start ctrl MouseTATA-shuf left 13
+15:52 done ctrl MouseTATA-shuf
+15:52 start final HumanNonTATA-shuf left 12
+16:13 done final HumanNonTATA-shuf
+16:13 start flat NCI1 left 7
+16:30 done flat NCI1
+16:30 start flat MouseTATA-shuf left 4
+16:44 done flat MouseTATA-shuf
+16:44 start flat Ecoli-native left 2
+16:55 done flat Ecoli-native
+16:55 start flat MouseTATA-native left 0
+17:09 done flat MouseTATA-native

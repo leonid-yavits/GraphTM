@@ -1,11 +1,13 @@
-\begin{tabular}{lcccccccc}
+\begin{tabular}{llccccccccccc}
 \toprule
-& \multicolumn{5}{c}{$-10$ element, top-20 clauses (\%)} & & & \\
-\cmidrule(lr){2-6}
-Negatives & Match & Permuted & Clause & Strict & Best & Rank of & Splits & Profile $r$ \\
-& & labels & shuffle & rule & decoy & \texttt{TATAAT} & (strict) & (perm.) \\
+& & & \multicolumn{5}{c}{Lenient rule} & \multicolumn{4}{c}{Strict rule} & \\
+\cmidrule(lr){4-8}\cmidrule(lr){9-12}
+Negatives & Model & nt per & Match & Permuted & Clause & Best & Ratio & Match & Best & Ratio & Splits & Profile $r$ \\
+& & clause & & labels & shuffle & decoy & to decoy & & decoy & to decoy & & (perm.) \\
 \midrule
-Shuffled neg. & 19.3 & 0.0 & 9.9 & 4.7 & 15.3 & 1/20 & 10/15 & 0.86 (0.02) \\
-Native neg. & 27.0 & 0.0 & 10.6 & 5.0 & 19.0 & 1/20 & 9/15 & 0.88 (0.01) \\
+Shuffled & GraphTM & 3.0 & 19.3 & 0.0 & 9.9 & 15.3 & 1.26 & 4.7 & 2.7 & 1.75 & 10/15 & 0.86 (0.02) \\
+ & G-FPTM & 4.6 & 41.7 & 0.3 & 18.1 & 33.0 & 1.26 & 24.0 & 15.0 & 1.60 & 15/15 & 0.95 (0.01) \\
+Native & GraphTM & 3.3 & 27.0 & 0.0 & 10.6 & 19.0 & 1.42 & 5.0 & 1.7 & 3.00 & 9/15 & 0.88 (0.01) \\
+ & G-FPTM & 4.6 & 49.7 & 0.0 & 23.8 & 38.7 & 1.28 & 31.7 & 13.7 & 2.32 & 15/15 & 0.97 (0.01) \\
 \bottomrule
 \end{tabular}

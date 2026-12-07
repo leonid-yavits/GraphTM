@@ -221,66 +221,71 @@ def posoh_stats(W, gtm_prof):
     return out
 
 
-sys.path.insert(0, './bench'); sys.path.insert(0, './cpugtm')
-from nested_sel import selected
-import os
-res = []; profs = {}
-for t in ('Ecoli-shuf', 'Ecoli-native'):
-    recs = selected(t)
-    if not recs:
-        continue
-    pf = f'{R}/interp_perm/{t}.jsonl'
-    perm = [json.loads(l) for l in open(pf)] if os.path.exists(pf) else None
-    if perm is not None and len(perm) < 15:
-        perm = None
-    o, p = analyse(t, recs, perm)
-    o['posoh'] = posoh_stats(posoh_weights(t), p)
-    res.append(o); profs[t] = p; print(json.dumps(o, indent=1))
-json.dump(res, open(f'{R}/interp.json', 'w'), indent=1)
+def main():
+    sys.path.insert(0, './bench'); sys.path.insert(0, './cpugtm')
+    from nested_sel import selected
+    import os
+    res = []; profs = {}
+    for t in ('Ecoli-shuf', 'Ecoli-native'):
+        recs = selected(t)
+        if not recs:
+            continue
+        pf = f'{R}/interp_perm/{t}.jsonl'
+        perm = [json.loads(l) for l in open(pf)] if os.path.exists(pf) else None
+        if perm is not None and len(perm) < 15:
+            perm = None
+        o, p = analyse(t, recs, perm)
+        o['posoh'] = posoh_stats(posoh_weights(t), p)
+        res.append(o); profs[t] = p; print(json.dumps(o, indent=1))
+    json.dump(res, open(f'{R}/interp.json', 'w'), indent=1)
 
-if profs:
-    fig = plt.figure(figsize=(7.2, 1.4 + 1.6 * len(profs)))
-    gs = GridSpec(len(profs) + 1, 1, height_ratios=[1] * len(profs) + [0.12], figure=fig, hspace=1.6)
-    xs = np.arange(L) + OFF
-    for i, (t, P) in enumerate(profs.items()):
-        ax = fig.add_subplot(gs[i])
-        im = ax.imshow(P, aspect='auto', cmap='Greens', extent=(xs[0] - 0.5, xs[-1] + 0.5, 3.5, -0.5))
-        ax.set_yticks(range(4)); ax.set_yticklabels(list('ACGT'), fontsize=10)
-        ax.set_title({'Ecoli-shuf': 'E. coli, shuffled negatives', 'Ecoli-native': 'E. coli, native negatives'}[t],
-                     fontsize=11, pad=18)
-        for bx, (cons, st) in BOXES.items():   # bracket above the panel marks each consensus hexamer
-            ax.plot([st - 0.5, st + 5.5], [-0.95, -0.95], color='#d94801', lw=3, clip_on=False,
-                    solid_capstyle='butt')
-            ax.text(st + 2.5, -1.25, f'{bx} {cons}', ha='center', va='bottom', fontsize=9.5, color='#d94801',
-                    clip_on=False)
-        ax.tick_params(labelsize=10)
-        ax.set_xlabel('Position relative to the transcription start site (nt)', fontsize=10)
-        cb = fig.colorbar(im, ax=ax, pad=0.01, fraction=0.025); cb.ax.tick_params(labelsize=9.5)
-        cb.set_label('Clause weight', fontsize=9.5)
-    axl = fig.add_subplot(gs[-1]); axl.axis('off')
-    axl.legend([plt.Line2D([0], [0], color='#d94801', lw=3)],
-               ['Consensus -35 (TTGACA) and -10 (TATAAT) hexamers'], loc='center', frameon=False, fontsize=10)
-    fig.savefig(f'{R}/fig_profile.png', dpi=200, bbox_inches='tight'); fig.savefig(f'{R}/fig_profile.pdf', bbox_inches='tight')
+    if profs:
+        fig = plt.figure(figsize=(7.2, 1.4 + 1.6 * len(profs)))
+        gs = GridSpec(len(profs) + 1, 1, height_ratios=[1] * len(profs) + [0.12], figure=fig, hspace=1.6)
+        xs = np.arange(L) + OFF
+        for i, (t, P) in enumerate(profs.items()):
+            ax = fig.add_subplot(gs[i])
+            im = ax.imshow(P, aspect='auto', cmap='Greens', extent=(xs[0] - 0.5, xs[-1] + 0.5, 3.5, -0.5))
+            ax.set_yticks(range(4)); ax.set_yticklabels(list('ACGT'), fontsize=10)
+            ax.set_title({'Ecoli-shuf': 'E. coli, shuffled negatives', 'Ecoli-native': 'E. coli, native negatives'}[t],
+                         fontsize=11, pad=18)
+            for bx, (cons, st) in BOXES.items():   # bracket above the panel marks each consensus hexamer
+                ax.plot([st - 0.5, st + 5.5], [-0.95, -0.95], color='#d94801', lw=3, clip_on=False,
+                        solid_capstyle='butt')
+                ax.text(st + 2.5, -1.25, f'{bx} {cons}', ha='center', va='bottom', fontsize=9.5, color='#d94801',
+                        clip_on=False)
+            ax.tick_params(labelsize=10)
+            ax.set_xlabel('Position relative to the transcription start site (nt)', fontsize=10)
+            cb = fig.colorbar(im, ax=ax, pad=0.01, fraction=0.025); cb.ax.tick_params(labelsize=9.5)
+            cb.set_label('Clause weight', fontsize=9.5)
+        axl = fig.add_subplot(gs[-1]); axl.axis('off')
+        axl.legend([plt.Line2D([0], [0], color='#d94801', lw=3)],
+                   ['Consensus -35 (TTGACA) and -10 (TATAAT) hexamers'], loc='center', frameon=False, fontsize=10)
+        fig.savefig(f'{R}/fig_profile_gtm_only.png', dpi=200, bbox_inches='tight'); fig.savefig(f'{R}/fig_profile_gtm_only.pdf', bbox_inches='tight')
 
-lab = {'Ecoli-shuf': 'Shuffled neg.', 'Ecoli-native': 'Native neg.'}
-
-
-def pc(x):
-    return '--' if x is None else f'{100 * x:.1f}'
+    lab = {'Ecoli-shuf': 'Shuffled neg.', 'Ecoli-native': 'Native neg.'}
 
 
-T = [r'\begin{tabular}{lcccccccc}', r'\toprule',
-     r'& \multicolumn{5}{c}{$-10$ element, top-20 clauses (\%)} & & & \\',
-     r'\cmidrule(lr){2-6}',
-     r'Negatives & Match & Permuted & Clause & Strict & Best & Rank of & Splits & Profile $r$ \\',
-     r'& & labels & shuffle & rule & decoy & \texttt{TATAAT} & (strict) & (perm.) \\', r'\midrule']
-for o in res:
-    d10 = o['decoy']['-10']
-    pr = o.get('permlabel_profile_r_mean')
-    T.append(f"{lab[o['task']]} & {pc(o['frac_m10'])} & {pc(o.get('permlabel_m10'))} & {pc(o['null_perm_m10'])} & "
-             f"{pc(o['frac_m10_strict'])} & {pc(d10['best_decoy'])} & {d10['rank']}/{d10['n']} & "
-             f"{o['folds_any_m10_strict']}/{o['folds']} & {o['profile_r_mean']:.2f} "
-             f"({'--' if pr is None else f'{pr:.2f}'}) \\\\")
-T += [r'\bottomrule', r'\end{tabular}']
-open(f'{R}/tab_interp.tex', 'w').write('\n'.join(T))
-print('\n'.join(T))
+    def pc(x):
+        return '--' if x is None else f'{100 * x:.1f}'
+
+
+    T = [r'\begin{tabular}{lcccccccc}', r'\toprule',
+         r'& \multicolumn{5}{c}{$-10$ element, top-20 clauses (\%)} & & & \\',
+         r'\cmidrule(lr){2-6}',
+         r'Negatives & Match & Permuted & Clause & Strict & Best & Rank of & Splits & Profile $r$ \\',
+         r'& & labels & shuffle & rule & decoy & \texttt{TATAAT} & (strict) & (perm.) \\', r'\midrule']
+    for o in res:
+        d10 = o['decoy']['-10']
+        pr = o.get('permlabel_profile_r_mean')
+        T.append(f"{lab[o['task']]} & {pc(o['frac_m10'])} & {pc(o.get('permlabel_m10'))} & {pc(o['null_perm_m10'])} & "
+                 f"{pc(o['frac_m10_strict'])} & {pc(d10['best_decoy'])} & {d10['rank']}/{d10['n']} & "
+                 f"{o['folds_any_m10_strict']}/{o['folds']} & {o['profile_r_mean']:.2f} "
+                 f"({'--' if pr is None else f'{pr:.2f}'}) \\\\")
+    T += [r'\bottomrule', r'\end{tabular}']
+    open(f'{R}/tab_interp_gtm.tex', 'w').write('\n'.join(T))
+    print('\n'.join(T))
+
+
+if __name__ == '__main__':
+    main()

@@ -162,14 +162,16 @@ def feedback(k, positive, stP, stN, incP, incN, ninc, X, st, cnt, F, T, LF, L, s
 
 @nb.njit(cache=True)
 def seed_rng(seed):
+    # Numba keeps its own generator state, so the seed is set inside compiled code.
     np.random.seed(seed)
 
 
 @nb.njit(cache=True)
-def fit_epoch(stP, stN, incP, incN, ninc, X, starts, cnts, y, idx, F, T, LF, L, s, m, K):
+def fit_epoch(stP, stN, incP, incN, ninc, X, starts, cnts, y, idx, F, T, LF, L, s, m, K, do_shuffle):
     hist = np.zeros(LF + 1, dtype=np.int64)
     order = idx.copy()
-    np.random.shuffle(order)
+    if do_shuffle:
+        np.random.shuffle(order)
     others = np.zeros(K - 1, dtype=np.int64)
     for gi in order:
         yy = y[gi]
@@ -182,6 +184,37 @@ def fit_epoch(stP, stN, incP, incN, ninc, X, starts, cnts, y, idx, F, T, LF, L, 
         np.random.shuffle(others)
         for k in others:
             feedback(k, False, stP, stN, incP, incN, ninc, X, starts[gi], cnts[gi], F, T, LF, L, s, m, hist)
+
+
+@nb.njit(cache=True)
+def scores(incP, incN, ninc, X, starts, cnts, idx, LF, m, K):
+    hist = np.zeros(LF + 1, dtype=np.int64)
+    out = np.zeros((len(idx), K), dtype=np.int64)
+    for q in range(len(idx)):
+        gi = idx[q]
+        for k in range(K):
+            out[q, k] = class_score(k, incP, incN, ninc, X, starts[gi], cnts[gi], LF, m, hist)
+    return out
+
+
+@nb.njit(cache=True)
+def clause_votes(incP, incN, ninc, X, starts, cnts, idx, LF, m, k, p):
+    """Graph votes of the clauses of class k and polarity p (0 positive, 1 negative): (len(idx), C/2)."""
+    hist = np.zeros(LF + 1, dtype=np.int64)
+    Ch = incP.shape[2]
+    out = np.zeros((len(idx), Ch), dtype=np.int64)
+    for q in range(len(idx)):
+        gi = idx[q]
+        for j in range(Ch):
+            kj = 1 if m == 0 else (1 << (j % m))
+            v, _ = graph_vote(incP[k, p, j], incN[k, p, j], ninc[k, p, j], X, starts[gi], cnts[gi], LF, kj, hist, False)
+            out[q, j] = v
+    return out
+
+
+@nb.njit(cache=True)
+def rand_uniform(n):
+    return np.random.random(n)
 
 
 @nb.njit(cache=True)
@@ -211,10 +244,24 @@ class GraphFPTM:
         self.ninc = np.zeros((K, 2, Ch), dtype=np.int64)
         seed_rng(seed)
 
-    def fit_epoch(self, D, y, idx):
+    def fit_epoch(self, D, y, idx, class_weight=None):
+        """One epoch in random order. class_weight (optional, per class): each example is presented
+        stochastic_round(weight of its class) times in a row (power-law rebalancing of the FPTM reference)."""
         X, starts, cnts = D
-        fit_epoch(self.stP, self.stN, self.incP, self.incN, self.ninc, X, starts, cnts, y, np.asarray(idx, np.int64),
-                  self.F, self.T, self.LF, self.L, self.s, self.m, self.K)
+        idx = np.asarray(idx, np.int64)
+        if class_weight is None:
+            fit_epoch(self.stP, self.stN, self.incP, self.incN, self.ninc, X, starts, cnts, y, idx,
+                      self.F, self.T, self.LF, self.L, self.s, self.m, self.K, True)
+            return
+        perm = idx[np.argsort(rand_uniform(len(idx)), kind='stable')]
+        w = np.asarray(class_weight, np.float64)[y[perm]]
+        reps = np.floor(w).astype(np.int64) + (rand_uniform(len(perm)) < (w - np.floor(w))).astype(np.int64)
+        fit_epoch(self.stP, self.stN, self.incP, self.incN, self.ninc, X, starts, cnts, y, np.repeat(perm, reps),
+                  self.F, self.T, self.LF, self.L, self.s, self.m, self.K, False)
+
+    def scores(self, D, idx):
+        X, starts, cnts = D
+        return scores(self.incP, self.incN, self.ninc, X, starts, cnts, np.asarray(idx, np.int64), self.LF, self.m, self.K)
 
     def predict(self, D, idx):
         X, starts, cnts = D

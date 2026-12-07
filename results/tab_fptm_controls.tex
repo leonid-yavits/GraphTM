@@ -1,0 +1,22 @@
+\begin{tabular}{lcccccccc}
+\toprule
+& \multicolumn{5}{c}{Test accuracy (\%)} & & \multicolumn{2}{c}{Selected $L_F$ (splits)} \\
+\cmidrule(lr){2-6}\cmidrule(lr){8-9}
+Task & G-FPTM & $L_F{=}1$ sel. & $p_{\mathrm{Holm}}$ & max & thr. & flat FPTM & 4 & 16 \\
+\midrule
+MUTAG & 78.9 & 78.9 & 1.000 & 72.2 & 79.4 & 75.6 & 1 & 0 \\
+PTC & 57.4 & 52.6 & 1.000 & 55.9 & 55.0 & 57.0 & 4 & 3 \\
+PROTEINS & 70.9 & 64.2 & 0.348 & 69.2 & 70.6 & 75.3 & 8 & 0 \\
+NCI1 & 65.9 & 65.6 & 1.000 & 61.7 & 66.9 & 70.0 & 6 & 2 \\
+IMDB-B & 69.0 & 70.3 & 1.000 & 68.8 & 70.0 & 71.7 & 6 & 1 \\
+IMDB-M & 48.2 & 48.4 & 1.000 & 47.0 & 48.1 & 50.4 & 5 & 1 \\
+\midrule
+Synthetic gap & 99.6 & 99.3 & 0.855 & 99.6 & 99.4 & 51.1 & 15 & 0 \\
+E.\,coli, shuf. & 79.8 & 71.4 & 0.006 & 79.9 & 76.3 & 68.7 & 15 & 0 \\
+Mouse TATA, shuf. & 89.9 & 82.7 & 0.002 & 90.0 & 89.3 & 87.6 & 10 & 5 \\
+Human non-TATA, shuf. & 80.9 & 71.7 & $<$0.001 & 80.9 & 79.6 & 74.7 & 10 & 5 \\
+E.\,coli, native & 93.9 & 91.3 & 0.348 & 93.9 & 92.5 & 89.4 & 15 & 0 \\
+B.\,subtilis, native & 92.1 & 88.3 & 0.005 & 92.2 & 89.6 & 87.3 & 14 & 1 \\
+Mouse TATA, native & 86.0 & 77.1 & $<$0.001 & 86.0 & 83.2 & 85.8 & 15 & 0 \\
+\bottomrule
+\end{tabular}

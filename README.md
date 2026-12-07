@@ -58,22 +58,25 @@ Their accuracy is valid, but their timing is not. They were rerun.
 | Path | Content |
 |---|---|
 | `bench/fptm_graph.py` | Graph FPTM (Numba). FPTM clauses of [BooBSD/FuzzyPatternTM](https://github.com/BooBSD/FuzzyPatternTM) (commit e25a51e) evaluated on every node; graph vote = $k_j$-th largest node vote; feedback on one node that reaches the graph vote. |
-| `bench/fptm_epochs.py` | Graph FPTM at a fixed configuration, first five splits, specificity $s \in \{1,2\}$, 300 epochs, accuracy logged after every epoch. |
-| `bench/gtm_epochs.py` | GraphTM at the configuration of the main comparison, same splits, 300 epochs. |
-| `bench/fptm_epochs_report.py` | Test accuracy at the epoch selected on validation within each budget; writes `results/tab_fptm_epochs.tex`. |
-| `results/fptm_epochs/`, `results/gtm_epochs/` | Per-split logs, one JSON record per split with the per-epoch accuracies. |
+| `bench/fptm_study.py` | Full study: 18-configuration grid per fold or split (`select`), selected configuration with three seeds (`final`), matched $L_F=1$ control (`ctrl`), flat FPTM (`flat_select`, `flat_final`), permuted-label models (`perm`). |
+| `bench/gtm_extra.py` | GraphTM runs of the comparison: two further seeds on the DNA tasks, clause budgets of 40 and 200. |
+| `bench/fptm_report.py`, `fptm_results.py` | Comparison, controls, selection, size, and window tables; `results/fptm_summary.json`. |
+| `bench/fptm_hw.py` | Graph FPTM on the AP: cost, sensitivity, functional simulation with search errors. |
+| `bench/interp_fptm.py` | Interpretability of both models on *E. coli* promoters, profiles. |
+| `bench/rebal_test.py` | Power-law class rebalancing on the two imbalanced DNA tasks (no gain; not used). |
+| `bench/fptm_epochs.py`, `gtm_epochs.py`, `fptm_epochs_report.py` | Training-length study, 300 epochs, both models, first five splits. |
+| `results/fptm_study/` | Per-run logs (JSON lines, per-epoch accuracies, test scores) and first-seed models (`models/*.npz`). |
 
 In the reference FPTM code the specificity is `s = round(F/S)`, with `F` the number of features.
 Our `s = 2` therefore corresponds to `S = F/2`, and `s = 1` to `S = F`.
-
-`fptm_graph.py` is a second implementation of Graph FPTM. The first implementation, which produced the
-Graph FPTM results of the main tables, was lost before it was committed. At a fixed configuration, the
-second implementation reproduces the reported DNA accuracies within 1.8%.
+Runs are deterministic for a given seed: the split-seed run of the selected configuration repeats its
+selection run exactly.
 
 ```bash
-GTM_THREADS=1 python3 bench/fptm_epochs.py Ecoli-native,MUTAG 2,1 300 5
-GTM_THREADS=1 python3 bench/gtm_epochs.py Ecoli-native,MUTAG 300 5
-python3 bench/fptm_epochs_report.py
+export GTM_THREADS=1
+for st in select final ctrl flat_select flat_final; do python3 bench/fptm_study.py $st MUTAG; done
+python3 bench/gtm_extra.py budget MUTAG
+python3 bench/fptm_report.py && python3 bench/fptm_hw.py && python3 bench/rcv_analysis.py
 ```
 
 ## Requirements

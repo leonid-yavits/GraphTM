@@ -58,7 +58,19 @@ def corrected_t(a, b, ratio=0.2 / 0.72):   # test share / training share (72% af
     return t, 2 * stats.t.sf(abs(t), n - 1)
 
 
+def load_fptm(task, flat):
+    sys.path.insert(0, './bench'); sys.path.insert(0, './cpugtm')
+    from fptm_results import final, labels
+    G = final(task, flat=flat, y=labels(task))
+    if len(G) < 15:
+        return None
+    return [dict(rep=g['rep'], fold=g['fold'], val=g['val'], acc=g['acc'], auc=g['auc_m'], mcc=g['mcc_m'],
+                 f1=g['f1_m'], n_te=g['n_te']) for g in G]
+
+
 res = {t: {m: load(t, m) for m in MODELS + ['GraphTM-nested']} for t in TASKS}
+for t in TASKS:
+    res[t]['FPTM'] = load_fptm(t, True); res[t]['G-FPTM'] = load_fptm(t, False)
 # GraphTM readout per task, fixed beforehand from the mean validation accuracy of the preliminary
 # 5-fold run (no test data): threshold readout on human non-TATA and mouse TATA (native negatives)
 PRE = {'Synth-spacing': 'GraphTM', 'Ecoli-shuf': 'GraphTM', 'MouseTATA-shuf': 'GraphTM',
@@ -70,7 +82,7 @@ pre_sel = {t: PRE[t] for t in TASKS}
 summary = {}
 for t in TASKS:
     summary[t] = {}
-    for m in MODELS + ['GraphTM-sel', 'GraphTM-pre']:
+    for m in MODELS + ['GraphTM-sel', 'GraphTM-pre', 'FPTM', 'G-FPTM']:
         L = (res[t][sel[t]] if m == 'GraphTM-sel' and sel[t] else
              res[t].get(pre_sel[t]) if m == 'GraphTM-pre' else res[t].get(m))
         if not L:
@@ -103,10 +115,10 @@ chosen = {t: collections.Counter(r['cfgtag'] for r in selected(t)) for t in TASK
 json.dump(dict(selected=sel, chosen=chosen, summary=summary, tests=tests), open(f'{R}/rcv_summary.json', 'w'), indent=1)
 
 # ------------------------------------------------------------- tables
-cols = [m for m in MODELS if m not in ('GraphTM', 'GraphTM-thr')] + ['GraphTM-sel']
+cols = [m for m in MODELS if m not in ('GraphTM', 'GraphTM-thr')] + ['GraphTM-sel', 'FPTM', 'G-FPTM']
 lab = {'GraphTM-sel': 'GraphTM', 'gkm-LR': 'gkm-LR', 'kmer-RF': 'kmer-RF', 'kmer-GBM': 'kmer-GBM', 'DeePromoter': 'DeePr.',
        'Comp-LR': 'Comp-LR', 'kmer-LR': 'kmer-LR', 'PosOH-LR': 'PosOH-LR', 'CNN': 'CNN', 'CNN24': 'CNN24',
-       'CNN-pos': 'CNN-pos'}
+       'CNN-pos': 'CNN-pos', 'FPTM': 'FPTM', 'G-FPTM': 'G-FPTM'}
 
 
 def table(metric, fmt, tasks, fname):
@@ -176,7 +188,7 @@ if len(cd_models) >= 3 and all(summary[t] for t in TASKS):
         ax.plot([avg[j], xt], [yy, yy], color='0.4', lw=0.8)
         ax.text(xt, yy, f' {lab[cd_models[j]]} ({avg[j]:.2f}) ' if left else f' {lab[cd_models[j]]} ({avg[j]:.2f}) ',
                 ha='right' if left else 'left', va='center', fontsize=10,
-                color='#d94801' if cd_models[j] == 'GraphTM-sel' else 'k')
+                color='#d94801' if cd_models[j] in ('GraphTM-sel', 'G-FPTM') else 'k')
     # cliques: groups of models whose rank difference is below CD
     s = sorted(avg); yb = len(cd_models) + 1.1
     for a in range(len(s)):

@@ -417,6 +417,21 @@ class MultiClassGraphTsetlinMachineCPU:
                        np.array(self.s, dtype=np.float64), int(self.max_included_literals),
                        self.boost, self.negative_clauses, max_nodes, self.readout_cap)
 
+    def fit_order(self, graphs, Y, order):
+        """One epoch over the graphs in the given order (repeats allowed)."""
+        K = int(np.max(Y) + 1) if not self.initialized else self.K
+        if not self.initialized:
+            self._init(graphs, K)
+        encY = np.empty((Y.shape[0], K), dtype=np.int64)
+        for i in range(K):
+            encY[:, i] = np.where(Y == i, self.T, -self.T)
+        X, nt, nnt, ngn, ni, nea, eia, edges = self._arrays(graphs)
+        _fit_epoch(np.asarray(order, np.int64), self.ta_state, self.msg_ta, X, nt, nnt, ngn, ni, nea,
+                   eia, edges, self.hv, self.clause_weights, encY, self.depth,
+                   self.message_size, self.filt, self.mfilt, self.SB, self.T, self.q,
+                   np.array(self.s, dtype=np.float64), int(self.max_included_literals),
+                   self.boost, self.negative_clauses, int(ngn.max()), self.readout_cap)
+
     def score(self, graphs, transform=False):
         X, nt, nnt, ngn, ni, nea, eia, edges = self._arrays(graphs)
         sc, fired = _score_all(self.ta_state, self.msg_ta, X, nt, nnt, ngn, ni, nea, eia, edges,

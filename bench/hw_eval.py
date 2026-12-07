@@ -173,7 +173,7 @@ if __name__ == '__main__':
                      f"\\hyp{{{o['ap_us'] * 1e3:.1f}}} & {o['ap_model_kbit']:.0f} & \\hyp{{{o['dig_nJ']:.2f}}} & \\hyp{{{o['digsp_nJ']:.2f}}} & "
                      f"{gin} & {cnn} & {deepc} & \\hyp{{{o['lin_nJ']:.3f}}} \\\\")
     lines += [r'\bottomrule', r'\end{tabular}']
-    open(f'{R}/tab_hw.tex', 'w').write('\n'.join(lines))
+    open(f'{R}/tab_hw_gtm.tex', 'w').write('\n'.join(lines))
     print('\n'.join(lines))
     for o in out:
         print(o['dataset'], {k: round(v, 1) for k, v in o['ap_breakdown'].items()})
