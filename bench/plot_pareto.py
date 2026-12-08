@@ -68,5 +68,5 @@ for i, (d, dl) in enumerate(TASKS):
     ax.set_xlabel('Projected energy (nJ/sequence)', fontsize=8); ax.set_ylabel('Test acc. (%)', fontsize=8)
     ax.tick_params(labelsize=7)
 axl.legend(list(handles.values()), list(handles.keys()), loc='center', ncol=9, frameon=False, fontsize=7.5)
-fig.savefig(f'{R}/fig_pareto.png', dpi=200, bbox_inches='tight')
+fig.savefig(f'{R}/fig_pareto_legacy.png', dpi=200, bbox_inches='tight')  # Fig. 3 comes from pareto_rcv.py
 print('saved')

@@ -11,6 +11,7 @@ import numpy as np
 sys.path.insert(0, './bench'); sys.path.insert(0, './cpugtm')
 from fptm_results import final, selection, ctrl, labels, pick, TU, DNA
 from stats_common import ctest, holm
+from scipy import stats as SS
 
 R = './results'
 ORDER = TU + DNA
@@ -22,6 +23,14 @@ LAB = {'MUTAG': 'MUTAG', 'PTC': 'PTC', 'PROTEINS': 'PROTEINS', 'NCI1': 'NCI1', '
 RATIO = {t: (0.1 / 0.81 if t in TU else 0.2 / 0.72) for t in ORDER}
 WIN = {'Synth-spacing': 11, 'Ecoli-shuf': 3, 'Ecoli-native': 3, 'MouseTATA-shuf': 3, 'MouseTATA-native': 3,
        'Bsub-native': 6, 'HumanNonTATA-shuf': 11}
+
+
+def cdiff(a, b, ratio):
+    """Mean difference a - b and its 95% interval from the corrected resampled t statistic."""
+    d = np.asarray(a, float) - np.asarray(b, float); n = len(d)
+    se = np.sqrt((1 / n + ratio) * d.var(ddof=1))
+    h = SS.t.ppf(0.975, n - 1) * se
+    return float(d.mean()), float(d.mean() - h), float(d.mean() + h)
 
 
 def sg(x, nd=1):
@@ -92,12 +101,64 @@ def gtm_budget(task):
         a = alt.get(k, {})
         if len(a) < 2:
             return {}
-        cands = [(b['val'], -500, b['acc1'], 500, b['kbit'])]
+        r0 = b['rec']
+        cands = [(b['val'], -500, b['acc1'], 500, b['kbit'], b['lit'], r0.get('max_abs_weight', 255), r0['n_literals'])]
         for t, r in a.items():
             bits = r['model_bits_dense'] if 'model_bits_dense' in r else gtm_bits(r, K)
-            cands.append((r['val'], -r['cfg']['C'], 100 * r['test'], r['cfg']['C'], bits / 1e3))
-        v, _, acc, C, kbit = max(cands)
-        out[k] = dict(acc=acc, C=C, kbit=kbit)
+            cands.append((r['val'], -r['cfg']['C'], 100 * r['test'], r['cfg']['C'], bits / 1e3, r['included_literals'],
+                          r.get('max_abs_weight', 255), r.get('n_literals', r0['n_literals'])))
+        v, _, acc, C, kbit, lit, mw, nl = max(cands)
+        wb = int(math.ceil(math.log2(mw + 1))) + 1
+        sparse = lit * math.ceil(math.log2(nl)) + K * C * wb
+        out[k] = dict(acc=acc, C=C, kbit=kbit, lit=lit, sparse_kbit=sparse / 1e3)
+    return out
+
+
+def gtm_ts(task):
+    """GraphTM with T/C in {1/4, 1/2, 1} x s in {2, 5, 10}, plus (T = 2C, s = 2) and (T = C, s = 1.5),
+    selected on validation (first seed); the main configuration (T = C/2, s = 10) wins ties."""
+    base = gtm_ref(task)
+    f = f'{R}/gtm_extra/ts/{task}.jsonl'
+    if not os.path.exists(f):
+        return {}
+    alt = collections.defaultdict(dict)
+    for l in open(f):
+        r = json.loads(l); alt[(r['rep'], r['fold'])][r['tag']] = r
+    out = {}
+    for k, b in base.items():
+        a = alt.get(k, {})
+        if len(a) < 10:
+            return {}
+        # ties on validation accuracy go to the main setting, then to the larger tag string (as in
+        # gtm_extra.ts_choice); the test accuracy never enters the choice
+        cands = [(b['val'], 1, 'T2s10', b['acc1'])]
+        for tag, r in a.items():
+            cands.append((r['val'], 0, tag, 100 * r['test']))
+        v, _, tag, acc = max(cands)
+        out[k] = dict(acc=acc, tag=tag)
+    return out
+
+
+def gtm_tuned(task):
+    """GraphTM with T and s selected on validation, three seeds per split: {(rep, fold): dict(acc, acc1, tag)}."""
+    ts = gtm_ts(task)
+    if not ts:
+        return {}
+    base = gtm_ref(task)
+    f = f'{R}/gtm_extra/tsseeds/{task}.jsonl'
+    extra = collections.defaultdict(dict)
+    for l in open(f) if os.path.exists(f) else []:
+        r = json.loads(l); extra[(r['rep'], r['fold'])][r['tag']] = r
+    out = {}
+    for k, t in ts.items():
+        if t['tag'] == 'T2s10':
+            out[k] = dict(acc=base[k]['acc'], acc1=base[k]['acc1'], tag='T2s10')
+            continue
+        e = extra.get(k, {})
+        if not all(f"{t['tag']}_s{o}" in e for o in (100, 200)):
+            return {}
+        a = [t['acc']] + [100 * e[f"{t['tag']}_s{o}"]['test'] for o in (100, 200)]
+        out[k] = dict(acc=float(np.mean(a)), acc1=t['acc'], tag=t['tag'])
     return out
 
 
@@ -133,9 +194,54 @@ def main():
         for mk in ('auc_m', 'mcc_m', 'f1_m'):
             if mk in G[0]:
                 row[mk[:-2]] = float(np.mean([g[mk] for g in G]))
+        d, lo, hi = cdiff(g_acc, r_acc, RATIO[t]); row['ci'] = [lo, hi]
         m1 = [100 * C[k + ('matched',)]['test'] for k in keys if k + ('matched',) in C]
         if len(m1) == len(keys):
             row['matched'] = float(np.mean(m1)); row['p_matched'] = ctest([g['acc1'] for g in G], m1, RATIO[t])
+        C3 = ctrl(t, seeds=True)
+        for nm in ('matched', 'selected_L1'):
+            if all(k + (nm,) in C3 for k in keys):
+                a3 = [100 * float(np.mean([r['test'] for r in C3[k + (nm,)]])) for k in keys]
+                row[f'{nm}3'] = float(np.mean(a3)); row[f'p_{nm}3'] = ctest(g_acc, a3, RATIO[t])
+                row[f'ci_{nm}3'] = list(cdiff(g_acc, a3, RATIO[t])[1:])
+                row[f'{nm}3_cfg'] = dict(collections.Counter(f"C{C3[k + (nm,)][0]['cfg']['C']}m{C3[k + (nm,)][0]['cfg']['m']}"
+                                                             for k in keys))
+        # L_F = 1 at the selected C and readout with the rule T = sqrt(C) (first seed, from the selection grid)
+        rt = []
+        for k, g in zip(keys, G):
+            c = g['cfg']
+            rr = [r for r in sel[k] if r['cfg']['LF'] == 1 and r['cfg']['C'] == c['C'] and r['cfg']['m'] == c['m']]
+            rt.append(100 * rr[0]['test'])
+        row['ruleT'] = float(np.mean(rt)); row['p_ruleT'] = ctest([g['acc1'] for g in G], rt, RATIO[t])
+        # Graph FPTM restricted to a grid of two configurations (the C and L_F that validation chose most
+        # often on the task family, readout selected), first seed
+        fam = DNA if t in DNA else TU
+        cc = collections.Counter()
+        for tt in fam:
+            for gg in final(tt):
+                cc[(gg['cfg']['C'], gg['cfg']['LF'])] += 1
+        Cr, LFr = cc.most_common(1)[0][0]
+        ra = []
+        for k in keys:
+            two = [r for r in sel[k] if r['cfg']['C'] == Cr and r['cfg']['LF'] == LFr]
+            ra.append(100 * pick(two)['test'])
+        row['restricted'] = float(np.mean(ra)); row['restricted_cfg'] = [Cr, LFr]
+        r1 = [ref[k]['acc1'] for k in keys]
+        row['gtm1'] = float(np.mean(r1))
+        ts1 = gtm_ts(t)
+        rr = [ts1[k]['acc'] for k in keys] if ts1 else r1
+        row['p_restricted'] = ctest(ra, rr, RATIO[t]); row['restricted_ref'] = float(np.mean(rr))
+        tu3 = gtm_tuned(t)
+        if tu3:
+            a3 = [tu3[k]['acc'] for k in keys]
+            row['gtmT'] = float(np.mean(a3)); row['p_gtmT'] = ctest(g_acc, a3, RATIO[t])
+            row['ci_gtmT'] = list(cdiff(g_acc, a3, RATIO[t])[1:])
+            row['p_gtm_vs_gtmT'] = ctest(a3, r_acc, RATIO[t])
+        ts = gtm_ts(t)
+        if ts:
+            ta = [ts[k]['acc'] for k in keys]
+            row['gtm_ts'] = float(np.mean(ta)); row['p_ts'] = ctest([g['acc1'] for g in G], ta, RATIO[t])
+            row['gtm_ts_cfg'] = dict(collections.Counter(ts[k]['tag'] for k in keys))
         L1 = [100 * pick([r for r in sel[k] if r['cfg']['LF'] == 1])['test'] for k in keys]
         row['sel_L1'] = float(np.mean(L1)); row['p_sel_L1'] = ctest([g['acc1'] for g in G], L1, RATIO[t])
         row['ro_max'] = float(np.mean([100 * pick([r for r in sel[k] if r['cfg']['m'] == 0])['test'] for k in keys]))
@@ -160,6 +266,11 @@ def main():
             row['bud_C'] = float(np.mean([bud[k]['C'] for k in keys]))
             row['bud_kbit'] = float(np.mean([bud[k]['kbit'] for k in keys]))
             row['mem_ratio'] = row['bud_kbit'] / row['kbit']
+            row['bud_sparse'] = float(np.mean([bud[k]['sparse_kbit'] for k in keys]))
+            row['bud_lit'] = float(np.mean([bud[k]['lit'] for k in keys]))
+            sp = [(g['lit1'] * math.ceil(math.log2(2 * F)) + K * g['cfg']['C'] * math.ceil(math.log2(g['cfg']['LF'] + 1)))
+                  / 1e3 for g in G]
+            row['sparse_kbit'] = float(np.mean(sp)); row['lit1'] = float(np.mean([g['lit1'] for g in G]))
             row['dens_ratio'] = (row['gfptm1'] / row['kbit']) / (row['bud_acc'] / row['bud_kbit'])
         if t in DNA:
             wm = wmatch(t, keys)
@@ -167,7 +278,8 @@ def main():
                 row.update(wm); row['p_wmatch'] = ctest(g_acc, wm['_same'], RATIO[t]); del row['_same']
         S[t] = row
     # Holm families over the 13 tasks
-    for fam in ('p_main', 'p_matched', 'p_sel_L1'):
+    for fam in ('p_main', 'p_matched', 'p_sel_L1', 'p_matched3', 'p_selected_L13', 'p_ruleT', 'p_restricted', 'p_ts',
+                'p_gtmT', 'p_gtm_vs_gtmT'):
         ts = [t for t in ORDER if t in S and fam in S[t]]
         for t, p in zip(ts, holm([S[t][fam] for t in ts])):
             S[t][fam + '_holm'] = p
@@ -194,22 +306,44 @@ def wmatch(t, keys):
 
 def tables(S):
     rows = [t for t in ORDER if t in S]
-    # ---- main comparison
-    L = [r'\begin{tabular}{lccccccc}', r'\toprule',
-         r'& \multicolumn{4}{c}{Graph FPTM against GraphTM} & \multicolumn{3}{c}{$L_F{=}1$ control, first seed} \\',
-         r'\cmidrule(lr){2-5}\cmidrule(lr){6-8}',
-         r'Task & GraphTM & G-FPTM & $\Delta$ & $p_{\mathrm{Holm}}$ & G-FPTM & $L_F{=}1$ & $p_{\mathrm{Holm}}$ \\', r'\midrule']
+    # ---- main comparison: three seeds for every model; control = selected L_F = 1 (three seeds)
+    def ci(lo, hi):
+        return f"[{sg(lo)}, {sg(hi)}]"
+    L = [r'\begin{tabular}{lcccccccc}', r'\toprule',
+         r'& \multicolumn{5}{c}{Graph FPTM against GraphTM} & \multicolumn{3}{c}{Against the $L_F{=}1$ control} \\',
+         r'\cmidrule(lr){2-6}\cmidrule(lr){7-9}',
+         r'Task & GraphTM & G-FPTM & $\Delta$ & 95\% CI & $p_{\mathrm{Holm}}$ & $L_F{=}1$ & $\Delta$ & $p_{\mathrm{Holm}}$ \\', r'\midrule']
     for t in rows:
-        s = S[t]; d = s['gfptm'] - s['gtm']
+        s = S[t]
+        tuned = 'gtmT' in s
+        g0 = s['gtmT'] if tuned else s['gtm']; cc = s['ci_gtmT'] if tuned else s['ci']
+        pm = s['p_gtmT_holm'] if tuned else s['p_main_holm']
+        d = s['gfptm'] - g0
         gf = f"{s['gfptm']:.1f}"
-        if s['p_main_holm'] < 0.05 and d > 0:
+        if pm < 0.05 and d > 0:
             gf = f'\\textbf{{{gf}}}'
-        L.append(f"{LAB[t]} & {s['gtm']:.1f} & {gf} & {sg(d)} & {pf(s['p_main_holm'])} & {s['gfptm1']:.1f} & "
-                 f"{s.get('matched', float('nan')):.1f} & {pf(s.get('p_matched_holm', 1.0))} \\\\")
+        c3 = s.get('selected_L13', float('nan'))
+        L.append(f"{LAB[t]} & {g0:.1f} & {gf} & {sg(d)} & {ci(*cc)} & {pf(pm)} & "
+                 f"{c3:.1f} & {sg(s['gfptm'] - c3)} & {pf(s.get('p_selected_L13_holm', 1.0))} \\\\")
         if t == 'IMDBMULTI':
             L.append(r'\midrule')
     L += [r'\bottomrule', r'\end{tabular}']
     open(f'{R}/tab_fptm.tex', 'w').write('\n'.join(L))
+    # ---- further controls (supplement)
+    L = [r'\begin{tabular}{lcccccccccc}', r'\toprule',
+         r'& \multicolumn{3}{c}{Three seeds} & \multicolumn{5}{c}{First seed} & \multicolumn{2}{c}{GraphTM, $T{=}C/2$, $s{=}10$} \\',
+         r'\cmidrule(lr){2-4}\cmidrule(lr){5-9}\cmidrule(lr){10-11}',
+         r'Task & G-FPTM & Matched & $p_{\mathrm{Holm}}$ & G-FPTM & $L_F{=}1$, $T{=}\sqrt{C}$ & $p_{\mathrm{Holm}}$ & Two-config. & $p_{\mathrm{Holm}}$ & Acc. & $p_{\mathrm{Holm}}$ \\', r'\midrule']
+    for t in rows:
+        s = S[t]
+        L.append(f"{LAB[t]} & {s['gfptm']:.1f} & {s.get('matched3', float('nan')):.1f} & {pf(s.get('p_matched3_holm', 1.0))} & "
+                 f"{s['gfptm1']:.1f} & {s['ruleT']:.1f} & {pf(s['p_ruleT_holm'])} & {s['restricted']:.1f} & "
+                 f"{pf(s['p_restricted_holm'])} & " +
+                 f"{s['gtm']:.1f} & {pf(s['p_main_holm'])}" + r' \\')
+        if t == 'IMDBMULTI':
+            L.append(r'\midrule')
+    L += [r'\bottomrule', r'\end{tabular}']
+    open(f'{R}/tab_fptm_ctrl3.tex', 'w').write('\n'.join(L))
     # ---- controls
     L = [r'\begin{tabular}{lcccccccc}', r'\toprule',
          r'& \multicolumn{5}{c}{Test accuracy (\%)} & & \multicolumn{2}{c}{Selected $L_F$ (splits)} \\',
@@ -236,16 +370,17 @@ def tables(S):
             L.append(r'\midrule')
     L += [r'\bottomrule', r'\end{tabular}']
     open(f'{R}/tab_fptm_sel.tex', 'w').write('\n'.join(L))
-    # ---- size
+    # ---- size (main text): dense masks (as stored on the AP) and a sparse index list
     if all('bud_acc' in S[t] for t in rows):
         L = [r'\begin{tabular}{lcccccccc}', r'\toprule',
-             r'& \multicolumn{3}{c}{GraphTM, $C$ selected} & \multicolumn{3}{c}{G-FPTM} & & \multicolumn{1}{c}{Density ratio} \\',
-             r'\cmidrule(lr){2-4}\cmidrule(lr){5-7}',
-             r'Task & Acc. (\%) & Clauses & kbit & Acc. (\%) & Clauses & kbit & Memory ratio & G-FPTM/GraphTM \\', r'\midrule']
+             r'& \multicolumn{3}{c}{GraphTM, $C$ selected} & \multicolumn{3}{c}{Graph FPTM} & & \multicolumn{2}{c}{Sparse (kbit)} \\',
+             r'\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){9-10}',
+             r'Task & Acc. (\%) & Clauses & kbit & Acc. (\%) & Clauses & kbit & Ratio & GraphTM & G-FPTM \\', r'\midrule']
+        L[0] = r'\begin{tabular}{lccccccccc}'
         for t in rows:
             s = S[t]
             L.append(f"{LAB[t]} & {s['bud_acc']:.1f} & {s['bud_C']:.0f} & {s['bud_kbit']:.1f} & {s['gfptm1']:.1f} & "
-                     f"{s['clauses']:.0f} & {s['kbit']:.1f} & {s['mem_ratio']:.2f} & {s['dens_ratio']:.2f} \\\\")
+                     f"{s['clauses']:.0f} & {s['kbit']:.1f} & {s['mem_ratio']:.2f} & {s['bud_sparse']:.1f} & {s['sparse_kbit']:.1f} \\\\")
             if t == 'IMDBMULTI':
                 L.append(r'\midrule')
         L += [r'\bottomrule', r'\end{tabular}']

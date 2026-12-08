@@ -1,5 +1,5 @@
 # Numbers quoted in the text about Graph FPTM against all other models (rebuilt Dec 2026).
-# TU: corrected resampled t-test of Graph FPTM (three-seed mean per fold) against every model of the
+# TU: corrected resampled t-test of Graph FPTM (first seed) against every model of the
 # accuracy table, Holm over all of these comparisons. DNA: the same against every model of the motif
 # table, Holm over all comparisons. Also: Friedman ranks without the synthetic task, one-seed test on
 # E. coli native, control and selection counts. Writes results/fptm_textstats.json.
@@ -15,11 +15,12 @@ out = {}
 # ---------------------------------------------------------------- TU
 import stats as ST       # builds the per-fold TU dictionary (baselines, tuned GNNs, GraphTM)
 TUM = ['BagOfTags-LR', 'BagOfTagsDeg-LR', 'BagOfTagsDeg-RF', 'BagOfTagsDeg-GBM', 'WL-SVM', 'GCN-tuned', 'SAGE-tuned',
-       'GIN-tuned', 'GNN-tuned', 'GraphTM-thr6-avg']
+       'GIN-tuned', 'GNN-tuned', 'GraphTM-thr6']
 tests = []
 for d in TUL:
-    G = {g['fold']: g['acc'] for g in final(d)}
-    FL = {g['fold']: g['acc'] for g in final(d, flat=True)}
+    # first seed of every TM, so that each model has one training run per fold
+    G = {g['fold']: g['acc1'] for g in final(d)}
+    FL = {g['fold']: g['acc1'] for g in final(d, flat=True)}
     for m in TUM + ['FPTM-flat']:
         B = FL if m == 'FPTM-flat' else {f: 100 * v for f, v in ST.TU.get((d, m), {}).items()}
         if len(B) < 10:

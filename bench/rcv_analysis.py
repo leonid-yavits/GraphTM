@@ -17,11 +17,20 @@ TASKS = ['Synth-spacing', 'Ecoli-shuf', 'MouseTATA-shuf', 'HumanNonTATA-shuf', '
 TL = {'Synth-spacing': 'Synthetic gap', 'Ecoli-shuf': 'E.\\,coli, shuf.', 'MouseTATA-shuf': 'Mouse TATA, shuf.',
       'HumanNonTATA-shuf': 'Human non-TATA, shuf.', 'Ecoli-native': 'E.\\,coli, native',
       'Bsub-native': 'B.\\,subtilis, native', 'MouseTATA-native': 'Mouse TATA, native'}
-MODELS = ['Comp-LR', 'kmer-LR', 'gkm-LR', 'PosOH-LR', 'kmer-RF', 'CNN', 'CNN24', 'CNN-pos', 'DeePromoter',
-          'GraphTM', 'GraphTM-thr']
+MODELS = ['Comp-LR', 'Cons-LR', 'kmer-LR', 'gkm-LR', 'gkm-SVM', 'PosOH-LR', 'kmer-RF', 'CNN', 'CNN24', 'CNN-pos',
+          'DeePromoter', 'GraphTM', 'GraphTM-thr']
 
 
 def load(task, model):
+    if model == 'GraphTM-tuned':
+        sys.path.insert(0, './bench')
+        from nested_sel import selected_tuned
+        L = selected_tuned(task)
+        if not L:
+            return None
+        return [dict(rep=r['rep'], fold=r['fold'], val=r['val'], acc=100 * np.mean(r['pred'] == r['y']),
+                     auc=100 * roc_auc_score(r['y'], r['score']), mcc=matthews_corrcoef(r['y'], r['pred']),
+                     f1=100 * f1_score(r['y'], r['pred']), n_te=len(r['y'])) for r in L]
     if model == 'GraphTM-nested':
         sys.path.insert(0, './bench')
         from nested_sel import selected
@@ -64,11 +73,12 @@ def load_fptm(task, flat):
     G = final(task, flat=flat, y=labels(task))
     if len(G) < 15:
         return None
-    return [dict(rep=g['rep'], fold=g['fold'], val=g['val'], acc=g['acc'], auc=g['auc_m'], mcc=g['mcc_m'],
-                 f1=g['f1_m'], n_te=g['n_te']) for g in G]
+    # first seed, so that every model of the table and of the rank test has one training run per split
+    return [dict(rep=g['rep'], fold=g['fold'], val=g['seeds'][0]['val'], acc=g['acc1'], auc=g['auc_1'],
+                 mcc=g['mcc_1'], f1=g['f1_1'], n_te=g['n_te']) for g in G]
 
 
-res = {t: {m: load(t, m) for m in MODELS + ['GraphTM-nested']} for t in TASKS}
+res = {t: {m: load(t, m) for m in MODELS + ['GraphTM-nested', 'GraphTM-tuned']} for t in TASKS}
 for t in TASKS:
     res[t]['FPTM'] = load_fptm(t, True); res[t]['G-FPTM'] = load_fptm(t, False)
 # GraphTM readout per task, fixed beforehand from the mean validation accuracy of the preliminary
@@ -77,7 +87,9 @@ PRE = {'Synth-spacing': 'GraphTM', 'Ecoli-shuf': 'GraphTM', 'MouseTATA-shuf': 'G
        'HumanNonTATA-shuf': 'GraphTM-thr', 'Ecoli-native': 'GraphTM', 'Bsub-native': 'GraphTM',
        'MouseTATA-native': 'GraphTM-thr'}
 # GraphTM: configuration (window, readout) selected inside each split on the inner validation set
-sel = {t: ('GraphTM-nested' if res[t].get('GraphTM-nested') else None) for t in TASKS}
+# Dec 2026 revision: GraphTM with T and s also selected inside each split, when the grid is complete
+sel = {t: ('GraphTM-tuned' if res[t].get('GraphTM-tuned') else 'GraphTM-nested' if res[t].get('GraphTM-nested')
+           else None) for t in TASKS}
 pre_sel = {t: PRE[t] for t in TASKS}
 summary = {}
 for t in TASKS:
@@ -118,10 +130,11 @@ json.dump(dict(selected=sel, chosen=chosen, summary=summary, tests=tests), open(
 cols = [m for m in MODELS if m not in ('GraphTM', 'GraphTM-thr')] + ['GraphTM-sel', 'FPTM', 'G-FPTM']
 lab = {'GraphTM-sel': 'GraphTM', 'gkm-LR': 'gkm-LR', 'kmer-RF': 'kmer-RF', 'kmer-GBM': 'kmer-GBM', 'DeePromoter': 'DeePr.',
        'Comp-LR': 'Comp-LR', 'kmer-LR': 'kmer-LR', 'PosOH-LR': 'PosOH-LR', 'CNN': 'CNN', 'CNN24': 'CNN24',
-       'CNN-pos': 'CNN-pos', 'FPTM': 'FPTM', 'G-FPTM': 'G-FPTM'}
+       'CNN-pos': 'CNN-pos', 'FPTM': 'FPTM', 'G-FPTM': 'G-FPTM', 'gkm-SVM': 'gkm-SVM', 'Cons-LR': 'Cons-LR'}
 
 
-def table(metric, fmt, tasks, fname):
+def table(metric, fmt, tasks, fname, drop=()):
+    cols = [c for c in globals()['cols'] if c not in drop]
     L = [r'\begin{tabular}{l' + 'c' * len(cols) + '}', r'\toprule',
          'Task & ' + ' & '.join(lab[c] for c in cols) + r' \\', r'\midrule']
     for t in tasks:
@@ -145,7 +158,7 @@ def table(metric, fmt, tasks, fname):
 
 if all(summary[t] for t in TASKS):
     print(table('acc', lambda m, s: f'{m:.1f}$\\pm${s:.1f}', TASKS, 'tab_seq_rcv.tex'))
-    print(table('acc', lambda m, s: f'{m:.1f}', TASKS, 'tab_seq_rcv_mean.tex'))   # main-text version (means only)
+    print(table('acc', lambda m, s: f'{m:.1f}', TASKS, 'tab_seq_rcv_mean.tex', drop=('CNN24',)))   # main text
     print(table('mcc', lambda m, s: f'{m:.3f}', ['Ecoli-native', 'Bsub-native', 'MouseTATA-native'], 'tab_mcc.tex'))
     print(table('auc', lambda m, s: f'{m:.1f}', TASKS, 'tab_auc.tex'))
 
@@ -159,8 +172,7 @@ if len(cd_models) >= 3 and all(summary[t] for t in TASKS):
     k, N = len(cd_models), len(TASKS)
     FF = (N - 1) * chi / (N * (k - 1) - chi)                    # Iman-Davenport statistic
     pff = stats.f.sf(FF, k - 1, (k - 1) * (N - 1))
-    q = {2: 1.960, 3: 2.343, 4: 2.569, 5: 2.728, 6: 2.850, 7: 2.949, 8: 3.031, 9: 3.102, 10: 3.164,
-         11: 3.219, 12: 3.268}[k]                               # Demsar (2006), Table 5, alpha = 0.05
+    q = stats.studentized_range.ppf(0.95, k, np.inf) / np.sqrt(2)   # Nemenyi critical value (Demsar, 2006)
     cd = q * np.sqrt(k * (k + 1) / (6 * N))
     json.dump(dict(models=cd_models, avg_rank=avg.tolist(), friedman_chi2=chi, friedman_p=pf, cd=cd,
                    iman_davenport_F=FF, iman_davenport_p=pff),

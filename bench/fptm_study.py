@@ -8,7 +8,7 @@
 #           maximum readout) is trained with three seeds (split seed, +100, +200) for the base budget
 #           (FINAL_EPOCHS overrides it); the epoch with the best inner-validation accuracy is kept. The
 #           split-seed run repeats the selection run and also stores the model.
-#   ctrl    First seed: matched control (selected C, T, readout, L_F = 1). The selected control (best of the
+#   ctrl    Matched control (all three seeds with CTRL_ALL_SEEDS=1) (selected C, T, readout, L_F = 1). The selected control (best of the
 #           L_F = 1 configurations) and the readout controls are read from the selection logs.
 #   flat    Flat FPTM: one node per graph (TU: thermometer code of each node-label count and of the degree
 #           histogram, thresholds 1, 2, 4, 8, 16; DNA: one-hot sequence). Grid C x L_F, m = 0, selection
@@ -214,27 +214,31 @@ def run(stage, name):
         return
     if stage == 'ctrl':
         path = f'{OUT}/ctrl/{name}.jsonl'
-        have = {(r['rep'], r['fold'], r['control']) for r in load(path)}
+        have = {(r['rep'], r['fold'], r['control'], r.get('seed_offset', 0)) for r in load(path)}
+        offs = SEEDS if os.environ.get('CTRL_ALL_SEEDS') else (0,)
         for rep, f, seed, tr, va, te in sp:
             c = sel[(rep, f)]
             s = pick(c)['cfg']
             Ts = int(round(np.sqrt(s['C'] * s['LF'])))
             jobs = {'matched': dict(C=s['C'], LF=1, m=s['m'], T=Ts)}
+            if os.environ.get('CTRL_SEL_L1'):
+                jobs['selected_L1'] = pick([r for r in c if r['cfg']['LF'] == 1])['cfg']
             if EF != E0:
                 jobs.update({'selected_L1': pick([r for r in c if r['cfg']['LF'] == 1])['cfg'],
                              'readout_max': pick([r for r in c if r['cfg']['m'] == 0])['cfg'],
                              'readout_thr': pick([r for r in c if r['cfg']['m'] == 6])['cfg']})
             for ctl, cfg in jobs.items():
-                if (rep, f, ctl) in have:
+              for off in (offs if ctl in ('matched', 'selected_L1') else (0,)):
+                if (rep, f, ctl, off) in have:
                     continue
                 t0 = time.time()
                 if ctl == 'matched':
                     tm_cfg = dict(C=cfg['C'], LF=1, m=cfg['m'])
-                    r = train_fixed_T(D, y, K, F, tm_cfg, cfg['T'], seed, tr, va, te, EF, alpha)
+                    r = train_fixed_T(D, y, K, F, tm_cfg, cfg['T'], seed + off, tr, va, te, EF, alpha)
                 else:
-                    r = train(D, y, K, F, cfg, seed, tr, va, te, EF, alpha)
-                append(path, dict(dataset=name, rep=rep, fold=f, seed=seed, control=ctl, cfg=cfg, alpha=alpha,
-                                  epochs=EF, train_time_s=time.time() - t0, **r))
+                    r = train(D, y, K, F, cfg, seed + off, tr, va, te, EF, alpha)
+                append(path, dict(dataset=name, rep=rep, fold=f, seed=seed + off, seed_offset=off, control=ctl,
+                                  cfg=cfg, alpha=alpha, epochs=EF, train_time_s=time.time() - t0, **r))
             print(stage, name, rep, f, flush=True)
 
 

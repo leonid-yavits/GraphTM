@@ -1,0 +1,15 @@
+{"dataset": "Ecoli-shuf", "model": "gkm-SVM", "rep": 0, "fold": 0, "val": 0.7388059701492538, "feat": "g8k4", "C": 1, "n_sv": 997, "test": 0.7261904761904762, "train_time_s": 0.35331130027770996}
+{"dataset": "Ecoli-shuf", "model": "gkm-SVM", "rep": 0, "fold": 1, "val": 0.7985074626865671, "feat": "g6k4", "C": 1, "n_sv": 962, "test": 0.6964285714285714, "train_time_s": 0.354938268661499}
+{"dataset": "Ecoli-shuf", "model": "gkm-SVM", "rep": 0, "fold": 2, "val": 0.7388059701492538, "feat": "g6k4", "C": 0.01, "n_sv": 1208, "test": 0.7172619047619048, "train_time_s": 0.33785009384155273}
+{"dataset": "Ecoli-shuf", "model": "gkm-SVM", "rep": 0, "fold": 3, "val": 0.6865671641791045, "feat": "g8k4", "C": 0.01, "n_sv": 1208, "test": 0.6904761904761905, "train_time_s": 0.3393857479095459}
+{"dataset": "Ecoli-shuf", "model": "gkm-SVM", "rep": 0, "fold": 4, "val": 0.7014925373134329, "feat": "g6k4", "C": 0.01, "n_sv": 1210, "test": 0.7365269461077845, "train_time_s": 0.3607206344604492}
+{"dataset": "Ecoli-shuf", "model": "gkm-SVM", "rep": 1, "fold": 0, "val": 0.7761194029850746, "feat": "g8k4", "C": 1, "n_sv": 999, "test": 0.7380952380952381, "train_time_s": 0.4311842918395996}
+{"dataset": "Ecoli-shuf", "model": "gkm-SVM", "rep": 1, "fold": 1, "val": 0.7089552238805971, "feat": "g8k4", "C": 0.01, "n_sv": 1208, "test": 0.6994047619047619, "train_time_s": 0.4054694175720215}
+{"dataset": "Ecoli-shuf", "model": "gkm-SVM", "rep": 1, "fold": 2, "val": 0.7388059701492538, "feat": "g6k4", "C": 1, "n_sv": 968, "test": 0.7380952380952381, "train_time_s": 0.3983030319213867}
+{"dataset": "Ecoli-shuf", "model": "gkm-SVM", "rep": 1, "fold": 3, "val": 0.7611940298507462, "feat": "g6k4", "C": 1, "n_sv": 957, "test": 0.7232142857142857, "train_time_s": 0.4159703254699707}
+{"dataset": "Ecoli-shuf", "model": "gkm-SVM", "rep": 1, "fold": 4, "val": 0.746268656716418, "feat": "g8k4", "C": 10, "n_sv": 877, "test": 0.6766467065868264, "train_time_s": 0.43149733543395996}
+{"dataset": "Ecoli-shuf", "model": "gkm-SVM", "rep": 2, "fold": 0, "val": 0.7089552238805971, "feat": "g8k4", "C": 1, "n_sv": 971, "test": 0.6964285714285714, "train_time_s": 0.40808773040771484}
+{"dataset": "Ecoli-shuf", "model": "gkm-SVM", "rep": 2, "fold": 1, "val": 0.7611940298507462, "feat": "g6k4", "C": 1, "n_sv": 961, "test": 0.7351190476190477, "train_time_s": 0.428891658782959}
+{"dataset": "Ecoli-shuf", "model": "gkm-SVM", "rep": 2, "fold": 2, "val": 0.746268656716418, "feat": "g8k4", "C": 10, "n_sv": 844, "test": 0.7053571428571429, "train_time_s": 0.4004685878753662}
+{"dataset": "Ecoli-shuf", "model": "gkm-SVM", "rep": 2, "fold": 3, "val": 0.7761194029850746, "feat": "g6k4", "C": 10, "n_sv": 763, "test": 0.6994047619047619, "train_time_s": 0.5031228065490723}
+{"dataset": "Ecoli-shuf", "model": "gkm-SVM", "rep": 2, "fold": 4, "val": 0.7164179104477612, "feat": "g8k4", "C": 1, "n_sv": 1011, "test": 0.7245508982035929, "train_time_s": 0.47649478912353516}

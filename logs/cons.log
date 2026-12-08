@@ -1,0 +1,108 @@
+Ecoli-shuf Cons-LR 0 0 0.754 0.732 0s
+Ecoli-shuf Cons-LR 0 1 0.724 0.72 0s
+Ecoli-shuf Cons-LR 0 2 0.709 0.702 0s
+Ecoli-shuf Cons-LR 0 3 0.716 0.676 0s
+Ecoli-shuf Cons-LR 0 4 0.761 0.665 0s
+Ecoli-shuf Cons-LR 1 0 0.634 0.649 0s
+Ecoli-shuf Cons-LR 1 1 0.724 0.661 0s
+Ecoli-shuf Cons-LR 1 2 0.754 0.72 0s
+Ecoli-shuf Cons-LR 1 3 0.724 0.705 0s
+Ecoli-shuf Cons-LR 1 4 0.642 0.728 0s
+Ecoli-shuf Cons-LR 2 0 0.679 0.705 0s
+Ecoli-shuf Cons-LR 2 1 0.694 0.747 0s
+Ecoli-shuf Cons-LR 2 2 0.657 0.729 0s
+Ecoli-shuf Cons-LR 2 3 0.739 0.652 0s
+Ecoli-shuf Cons-LR 2 4 0.739 0.689 0s
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+Ecoli-native Cons-LR 0 0 0.863 0.875 0s
+Ecoli-native Cons-LR 0 1 0.883 0.892 0s
+Ecoli-native Cons-LR 0 2 0.886 0.876 0s
+Ecoli-native Cons-LR 0 3 0.863 0.871 0s
+Ecoli-native Cons-LR 0 4 0.902 0.875 0s
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+Ecoli-native Cons-LR 1 0 0.902 0.879 0s
+Ecoli-native Cons-LR 1 1 0.883 0.87 0s
+Ecoli-native Cons-LR 1 2 0.87 0.892 0s
+Ecoli-native Cons-LR 1 3 0.863 0.888 0s
+Ecoli-native Cons-LR 1 4 0.886 0.874 0s
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+Ecoli-native Cons-LR 2 0 0.883 0.883 0s
+Ecoli-native Cons-LR 2 1 0.86 0.889 0s
+Ecoli-native Cons-LR 2 2 0.886 0.874 0s
+Ecoli-native Cons-LR 2 3 0.876 0.87 0s
+Ecoli-native Cons-LR 2 4 0.886 0.88 0s
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+Bsub-native Cons-LR 0 0 0.891 0.865 0s
+Bsub-native Cons-LR 0 1 0.9 0.898 0s
+Bsub-native Cons-LR 0 2 0.909 0.873 0s
+Bsub-native Cons-LR 0 3 0.891 0.905 0s
+Bsub-native Cons-LR 0 4 0.9 0.891 0s
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+Bsub-native Cons-LR 1 0 0.855 0.891 0s
+Bsub-native Cons-LR 1 1 0.882 0.909 0s
+Bsub-native Cons-LR 1 2 0.9 0.88 0s
+Bsub-native Cons-LR 1 3 0.9 0.869 0s
+Bsub-native Cons-LR 1 4 0.882 0.883 0s
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+Bsub-native Cons-LR 2 0 0.873 0.887 0s
+Bsub-native Cons-LR 2 1 0.909 0.887 0s
+Bsub-native Cons-LR 2 2 0.909 0.884 0s
+Bsub-native Cons-LR 2 3 0.882 0.887 0s
+Bsub-native Cons-LR 2 4 0.891 0.901 0s
+MouseTATA-shuf Cons-LR 0 0 0.833 0.873 0s
+MouseTATA-shuf Cons-LR 0 1 0.861 0.884 0s
+MouseTATA-shuf Cons-LR 0 2 0.889 0.889 0s
+MouseTATA-shuf Cons-LR 0 3 0.856 0.856 0s
+MouseTATA-shuf Cons-LR 0 4 0.866 0.854 0s
+MouseTATA-shuf Cons-LR 1 0 0.884 0.897 0s
+MouseTATA-shuf Cons-LR 1 1 0.87 0.862 0s
+MouseTATA-shuf Cons-LR 1 2 0.884 0.841 0s
+MouseTATA-shuf Cons-LR 1 3 0.852 0.873 0s
+MouseTATA-shuf Cons-LR 1 4 0.847 0.872 0s
+MouseTATA-shuf Cons-LR 2 0 0.856 0.869 0s
+MouseTATA-shuf Cons-LR 2 1 0.894 0.878 0s
+MouseTATA-shuf Cons-LR 2 2 0.884 0.836 0s
+MouseTATA-shuf Cons-LR 2 3 0.861 0.884 0s
+MouseTATA-shuf Cons-LR 2 4 0.852 0.889 0s
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+MouseTATA-native Cons-LR 0 0 0.801 0.825 0s
+MouseTATA-native Cons-LR 0 1 0.856 0.843 0s
+MouseTATA-native Cons-LR 0 2 0.884 0.841 0s
+MouseTATA-native Cons-LR 0 3 0.833 0.845 0s
+MouseTATA-native Cons-LR 0 4 0.852 0.848 0s
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+MouseTATA-native Cons-LR 1 0 0.866 0.856 0s
+MouseTATA-native Cons-LR 1 1 0.894 0.828 0s
+MouseTATA-native Cons-LR 1 2 0.843 0.834 0s
+MouseTATA-native Cons-LR 1 3 0.861 0.819 0s
+MouseTATA-native Cons-LR 1 4 0.847 0.86 0s
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+MouseTATA-native Cons-LR 2 0 0.866 0.845 0s
+MouseTATA-native Cons-LR 2 1 0.833 0.851 0s
+MouseTATA-native Cons-LR 2 2 0.843 0.836 0s
+MouseTATA-native Cons-LR 2 3 0.81 0.83 0s
+MouseTATA-native Cons-LR 2 4 0.843 0.841 0s
+HumanNonTATA-shuf Cons-LR 0 0 0.546 0.558 0s
+HumanNonTATA-shuf Cons-LR 0 1 0.55 0.528 0s
+HumanNonTATA-shuf Cons-LR 0 2 0.512 0.51 0s
+HumanNonTATA-shuf Cons-LR 0 3 0.508 0.538 0s
+HumanNonTATA-shuf Cons-LR 0 4 0.558 0.515 0s
+HumanNonTATA-shuf Cons-LR 1 0 0.542 0.53 0s
+HumanNonTATA-shuf Cons-LR 1 1 0.529 0.53 0s
+HumanNonTATA-shuf Cons-LR 1 2 0.562 0.538 0s
+HumanNonTATA-shuf Cons-LR 1 3 0.537 0.54 0s
+HumanNonTATA-shuf Cons-LR 1 4 0.521 0.542 0s
+HumanNonTATA-shuf Cons-LR 2 0 0.567 0.537 0s
+HumanNonTATA-shuf Cons-LR 2 1 0.521 0.537 0s
+HumanNonTATA-shuf Cons-LR 2 2 0.533 0.517 0s
+HumanNonTATA-shuf Cons-LR 2 3 0.546 0.488 0s
+HumanNonTATA-shuf Cons-LR 2 4 0.562 0.55 0s

@@ -17,7 +17,7 @@ WIN = {'Synth-spacing': (11, 0), 'Ecoli-shuf': (3, 1), 'Ecoli-native': (3, 1), '
        'HumanNonTATA-shuf@w6': (6, 1)}
 NB = 10
 CFG_DNA = dict(C=200, LF=4, m=0)     # most frequent choices of the full study: L_F = 4, maximum readout
-CFG_TU = dict(C=100, LF=4, m=6)      # threshold readout, chosen in 52 of 60 TU folds
+CFG_TU = dict(C=100, LF=4, m=6)      # threshold readout (chosen in 47 of 60 TU folds in the main study)
 
 
 def dna_data(name):

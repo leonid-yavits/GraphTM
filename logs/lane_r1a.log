@@ -1,0 +1,158 @@
+ctrl HumanNonTATA-shuf 0 0
+ctrl HumanNonTATA-shuf 0 1
+ctrl HumanNonTATA-shuf 0 2
+ctrl HumanNonTATA-shuf 0 3
+ctrl HumanNonTATA-shuf 0 4
+ctrl HumanNonTATA-shuf 1 0
+ctrl HumanNonTATA-shuf 1 1
+ctrl HumanNonTATA-shuf 1 2
+ctrl HumanNonTATA-shuf 1 3
+ctrl HumanNonTATA-shuf 1 4
+ctrl HumanNonTATA-shuf 2 0
+ctrl HumanNonTATA-shuf 2 1
+ctrl HumanNonTATA-shuf 2 2
+ctrl HumanNonTATA-shuf 2 3
+ctrl HumanNonTATA-shuf 2 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+ctrl Ecoli-native 0 0
+ctrl Ecoli-native 0 1
+ctrl Ecoli-native 0 2
+ctrl Ecoli-native 0 3
+ctrl Ecoli-native 0 4
+ctrl Ecoli-native 1 0
+ctrl Ecoli-native 1 1
+ctrl Ecoli-native 1 2
+ctrl Ecoli-native 1 3
+ctrl Ecoli-native 1 4
+ctrl Ecoli-native 2 0
+ctrl Ecoli-native 2 1
+ctrl Ecoli-native 2 2
+ctrl Ecoli-native 2 3
+ctrl Ecoli-native 2 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+ctrl Bsub-native 0 0
+ctrl Bsub-native 0 1
+ctrl Bsub-native 0 2
+ctrl Bsub-native 0 3
+ctrl Bsub-native 0 4
+ctrl Bsub-native 1 0
+ctrl Bsub-native 1 1
+ctrl Bsub-native 1 2
+ctrl Bsub-native 1 3
+ctrl Bsub-native 1 4
+ctrl Bsub-native 2 0
+ctrl Bsub-native 2 1
+ctrl Bsub-native 2 2
+ctrl Bsub-native 2 3
+ctrl Bsub-native 2 4
+ctrl MUTAG 0 0
+ctrl MUTAG 0 1
+ctrl MUTAG 0 2
+ctrl MUTAG 0 3
+ctrl MUTAG 0 4
+ctrl MUTAG 0 5
+ctrl MUTAG 0 6
+ctrl MUTAG 0 7
+ctrl MUTAG 0 8
+ctrl MUTAG 0 9
+ctrl PTC 0 0
+ctrl PTC 0 1
+ctrl PTC 0 2
+ctrl PTC 0 3
+ctrl PTC 0 4
+ctrl PTC 0 5
+ctrl PTC 0 6
+ctrl PTC 0 7
+ctrl PTC 0 8
+ctrl PTC 0 9
+ctrl PROTEINS 0 0
+ctrl PROTEINS 0 1
+ctrl PROTEINS 0 2
+ctrl PROTEINS 0 3
+ctrl PROTEINS 0 4
+ctrl PROTEINS 0 5
+ctrl PROTEINS 0 6
+ctrl PROTEINS 0 7
+ctrl PROTEINS 0 8
+ctrl PROTEINS 0 9
+ts HumanNonTATA-shuf 0 0
+ts HumanNonTATA-shuf 0 1
+ts HumanNonTATA-shuf 0 2
+ts HumanNonTATA-shuf 0 3
+ts HumanNonTATA-shuf 0 4
+ts HumanNonTATA-shuf 1 0
+ts HumanNonTATA-shuf 1 1
+ts HumanNonTATA-shuf 1 2
+ts HumanNonTATA-shuf 1 3
+ts HumanNonTATA-shuf 1 4
+ts HumanNonTATA-shuf 2 0
+ts HumanNonTATA-shuf 2 1
+ts HumanNonTATA-shuf 2 2
+ts HumanNonTATA-shuf 2 3
+ts HumanNonTATA-shuf 2 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+ts Bsub-native 0 0
+ts Bsub-native 0 1
+ts Bsub-native 0 2
+ts Bsub-native 0 3
+ts Bsub-native 0 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+ts Bsub-native 1 0
+ts Bsub-native 1 1
+ts Bsub-native 1 2
+ts Bsub-native 1 3
+ts Bsub-native 1 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+ts Bsub-native 2 0
+ts Bsub-native 2 1
+ts Bsub-native 2 2
+ts Bsub-native 2 3
+ts Bsub-native 2 4
+ts MUTAG 0
+ts MUTAG 1
+ts MUTAG 2
+ts MUTAG 3
+ts MUTAG 4
+ts MUTAG 5
+ts MUTAG 6
+ts MUTAG 7
+ts MUTAG 8
+ts MUTAG 9
+ts PTC 0
+ts PTC 1
+ts PTC 2
+ts PTC 3
+ts PTC 4
+ts PTC 5
+ts PTC 6
+ts PTC 7
+ts PTC 8
+ts PTC 9
+ts PROTEINS 0
+ts PROTEINS 1
+ts PROTEINS 2
+ts PROTEINS 3
+ts PROTEINS 4
+ts PROTEINS 5
+ts PROTEINS 6
+ts PROTEINS 7
+ts PROTEINS 8
+ts PROTEINS 9
+ts NCI1 0
+ts NCI1 1
+ts NCI1 2
+ts NCI1 3
+ts NCI1 4

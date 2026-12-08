@@ -1,0 +1,188 @@
+ts NCI1 0
+ts NCI1 1
+ts NCI1 2
+ts NCI1 3
+ts NCI1 4
+ts NCI1 5
+ts NCI1 6
+ts NCI1 7
+ts NCI1 8
+ts NCI1 9
+tsx HumanNonTATA-shuf 0 0
+tsx HumanNonTATA-shuf 0 1
+tsx HumanNonTATA-shuf 0 2
+tsx HumanNonTATA-shuf 0 3
+tsx HumanNonTATA-shuf 0 4
+tsx HumanNonTATA-shuf 1 0
+tsx HumanNonTATA-shuf 1 1
+tsx HumanNonTATA-shuf 1 2
+tsx HumanNonTATA-shuf 1 3
+tsx HumanNonTATA-shuf 1 4
+tsx HumanNonTATA-shuf 2 0
+tsx HumanNonTATA-shuf 2 1
+tsx HumanNonTATA-shuf 2 2
+tsx HumanNonTATA-shuf 2 3
+tsx HumanNonTATA-shuf 2 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+tsx MouseTATA-native 0 0
+tsx MouseTATA-native 0 1
+tsx MouseTATA-native 0 2
+tsx MouseTATA-native 0 3
+tsx MouseTATA-native 0 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+tsx MouseTATA-native 1 0
+tsx MouseTATA-native 1 1
+tsx MouseTATA-native 1 2
+tsx MouseTATA-native 1 3
+tsx MouseTATA-native 1 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+tsx MouseTATA-native 2 0
+tsx MouseTATA-native 2 1
+tsx MouseTATA-native 2 2
+tsx MouseTATA-native 2 3
+tsx MouseTATA-native 2 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+tsx Bsub-native 0 0
+tsx Bsub-native 0 1
+tsx Bsub-native 0 2
+tsx Bsub-native 0 3
+tsx Bsub-native 0 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+tsx Bsub-native 1 0
+tsx Bsub-native 1 1
+tsx Bsub-native 1 2
+tsx Bsub-native 1 3
+tsx Bsub-native 1 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+tsx Bsub-native 2 0
+tsx Bsub-native 2 1
+tsx Bsub-native 2 2
+tsx Bsub-native 2 3
+tsx Bsub-native 2 4
+tsx MUTAG 0
+tsx MUTAG 1
+tsx MUTAG 2
+tsx MUTAG 3
+tsx MUTAG 4
+tsx MUTAG 5
+tsx MUTAG 6
+tsx MUTAG 7
+tsx MUTAG 8
+tsx MUTAG 9
+tsx PTC 0
+tsx PTC 1
+tsx PTC 2
+tsx PTC 3
+tsx PTC 4
+tsx PTC 5
+tsx PTC 6
+tsx PTC 7
+tsx PTC 8
+tsx PTC 9
+tsx PROTEINS 0
+tsx PROTEINS 1
+tsx PROTEINS 2
+tsx PROTEINS 3
+tsx PROTEINS 4
+tsx PROTEINS 5
+tsx PROTEINS 6
+tsx PROTEINS 7
+tsx PROTEINS 8
+tsx PROTEINS 9
+tsx NCI1 0
+tsx NCI1 1
+tsx NCI1 2
+tsx NCI1 3
+tsx NCI1 4
+tsx NCI1 5
+tsx NCI1 6
+tsx NCI1 7
+tsx NCI1 8
+tsx NCI1 9
+tsseeds HumanNonTATA-shuf 0 0
+tsseeds HumanNonTATA-shuf 0 1
+tsseeds HumanNonTATA-shuf 0 2
+tsseeds HumanNonTATA-shuf 0 3
+tsseeds HumanNonTATA-shuf 0 4
+tsseeds HumanNonTATA-shuf 1 0
+tsseeds HumanNonTATA-shuf 1 1
+tsseeds HumanNonTATA-shuf 1 2
+tsseeds HumanNonTATA-shuf 1 3
+tsseeds HumanNonTATA-shuf 1 4
+tsseeds HumanNonTATA-shuf 2 0
+tsseeds HumanNonTATA-shuf 2 1
+tsseeds HumanNonTATA-shuf 2 2
+tsseeds HumanNonTATA-shuf 2 3
+tsseeds HumanNonTATA-shuf 2 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+tsseeds MouseTATA-native 0 0
+tsseeds MouseTATA-native 0 1
+tsseeds MouseTATA-native 0 2
+tsseeds MouseTATA-native 0 3
+tsseeds MouseTATA-native 0 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+tsseeds MouseTATA-native 1 0
+tsseeds MouseTATA-native 1 1
+tsseeds MouseTATA-native 1 2
+tsseeds MouseTATA-native 1 3
+tsseeds MouseTATA-native 1 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+tsseeds MouseTATA-native 2 0
+tsseeds MouseTATA-native 2 1
+tsseeds MouseTATA-native 2 2
+tsseeds MouseTATA-native 2 3
+tsseeds MouseTATA-native 2 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+tsseeds Bsub-native 0 0
+tsseeds Bsub-native 0 3
+tsseeds Bsub-native 0 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+tsseeds Bsub-native 1 0
+tsseeds Bsub-native 1 1
+tsseeds Bsub-native 1 2
+tsseeds Bsub-native 1 3
+tsseeds Bsub-native 1 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+tsseeds Bsub-native 2 2
+tsseeds Bsub-native 2 4
+tsseeds MUTAG 1
+tsseeds MUTAG 5
+tsseeds PTC 0
+tsseeds PTC 1
+tsseeds PTC 3
+tsseeds PTC 5
+tsseeds PTC 6
+tsseeds PTC 7
+tsseeds PTC 8
+tsseeds PROTEINS 0
+tsseeds PROTEINS 1
+tsseeds PROTEINS 2
+tsseeds PROTEINS 3
+tsseeds PROTEINS 4
+tsseeds PROTEINS 6
+tsseeds PROTEINS 7
+tsseeds PROTEINS 8
+tsseeds PROTEINS 9
+tsseeds NCI1 0
+tsseeds NCI1 1
+tsseeds NCI1 2
+tsseeds NCI1 3
+tsseeds NCI1 4
+tsseeds NCI1 5
+tsseeds NCI1 6
+tsseeds NCI1 7
+tsseeds NCI1 8
+tsseeds NCI1 9
+LANE_DONE

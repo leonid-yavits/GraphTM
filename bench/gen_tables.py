@@ -116,7 +116,7 @@ def ablation_table():
 
 
 open(f'{R}/tab_accuracy.tex', 'w').write(acc_table())
-open(f'{R}/tab_size.tex', 'w').write(size_table())
+open(f'{R}/tab_size_tu_gnn.tex', 'w').write(size_table())  # tab_size.tex is the Graph FPTM size table (fptm_report.py)
 open(f'{R}/tab_ablation.tex', 'w').write(ablation_table())
 print(acc_table()); print(size_table()); print(ablation_table())
 

@@ -1,0 +1,46 @@
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+tsseeds MouseTATA-native 0 0
+tsseeds MouseTATA-native 0 1
+tsseeds MouseTATA-native 0 2
+tsseeds MouseTATA-native 0 3
+tsseeds MouseTATA-native 0 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+tsseeds MouseTATA-native 1 0
+tsseeds MouseTATA-native 1 1
+tsseeds MouseTATA-native 1 2
+tsseeds MouseTATA-native 1 3
+tsseeds MouseTATA-native 1 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+tsseeds MouseTATA-native 2 0
+tsseeds MouseTATA-native 2 1
+tsseeds MouseTATA-native 2 2
+tsseeds MouseTATA-native 2 3
+tsseeds MouseTATA-native 2 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+tsseeds Bsub-native 0 0
+tsseeds Bsub-native 0 3
+tsseeds Bsub-native 0 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+tsseeds Bsub-native 1 0
+tsseeds Bsub-native 1 1
+tsseeds Bsub-native 1 2
+tsseeds Bsub-native 1 3
+tsseeds Bsub-native 1 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+tsseeds Bsub-native 2 2
+tsseeds Bsub-native 2 4
+tsseeds MUTAG 1
+tsseeds MUTAG 5
+tsseeds PTC 0
+tsseeds PTC 1
+tsseeds PTC 3
+tsseeds PTC 5
+tsseeds PTC 6
+tsseeds PTC 7
+tsseeds PTC 8

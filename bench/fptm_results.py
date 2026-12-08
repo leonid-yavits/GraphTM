@@ -58,13 +58,22 @@ def final(task, flat=False, y=None):
             ms = [metrics(y[np.asarray(s['te'])], s['score']) for s in seeds]
             for k in ms[0]:
                 row[k + '_m'] = float(np.mean([m[k] for m in ms]))
+                row[k + '_1'] = float(ms[0][k])
             row['n_te'] = len(seeds[0]['te'])
         out.append(row)
     return out
 
 
-def ctrl(task):
-    return {(r['rep'], r['fold'], r['control']): r for r in _load(f'{S}/ctrl/{task}.jsonl')}
+def ctrl(task, seeds=False):
+    """{(rep, fold, control): first-seed record}; with seeds=True, {(rep, fold, control): [records of seed
+    offsets 0, 100, 200]} for the controls that have all three."""
+    recs = _load(f'{S}/ctrl/{task}.jsonl')
+    if not seeds:
+        return {(r['rep'], r['fold'], r['control']): r for r in recs if r.get('seed_offset', 0) == 0}
+    by = collections.defaultdict(dict)
+    for r in recs:
+        by[(r['rep'], r['fold'], r['control'])][r.get('seed_offset', 0)] = r
+    return {k: [v[o] for o in (0, 100, 200)] for k, v in by.items() if all(o in v for o in (0, 100, 200))}
 
 
 def labels(task):

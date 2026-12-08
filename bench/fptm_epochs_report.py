@@ -71,8 +71,8 @@ def main():
     json.dump(out, open(f'{R}/summary.json', 'w'), indent=1)
     sg = lambda x: (f'+{x:.1f}' if x > 0.05 else (f'$-${-x:.1f}' if x < -0.05 else '0.0'))
     L = [r'\begin{tabular}{lccccccccc}', r'\toprule',
-         r'& \multicolumn{3}{c}{Graph FPTM, $s=2$} & \multicolumn{2}{c}{Graph FPTM, $s=1$} '
-         r'& \multicolumn{2}{c}{GraphTM} & \multicolumn{2}{c}{Gap, $s=2$} \\',
+         r'& \multicolumn{3}{c}{Graph FPTM, $e=2$} & \multicolumn{2}{c}{Graph FPTM, $e=1$} '
+         r'& \multicolumn{2}{c}{GraphTM} & \multicolumn{2}{c}{Gap, $e=2$} \\',
          r'\cmidrule(lr){2-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}',
          r'Task & Base & 100 & 300 & Base & 300 & Base & 300 & Base & 300 \\', r'\midrule']
     for t in ORDER:

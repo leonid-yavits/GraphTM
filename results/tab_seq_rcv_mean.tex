@@ -1,14 +1,14 @@
-\begin{tabular}{lcccccccccccc}
+\begin{tabular}{lccccccccccccc}
 \toprule
-Task & Comp-LR & kmer-LR & gkm-LR & PosOH-LR & kmer-RF & CNN & CNN24 & CNN-pos & DeePr. & GraphTM & FPTM & G-FPTM \\
+Task & Comp-LR & Cons-LR & kmer-LR & gkm-LR & gkm-SVM & PosOH-LR & kmer-RF & CNN & CNN-pos & DeePr. & GraphTM & FPTM & G-FPTM \\
 \midrule
-Synthetic gap & 50.3 & 49.7 & 50.3 & 50.9 & 49.7 & 54.0 & 99.1 & 50.6 & 98.6 & 99.5 & 51.1 & \textbf{99.6} \\
-E.\,coli, shuf. & 50.0 & 69.5 & 71.8 & 68.0 & 69.8 & 68.6 & -- & 77.3 & 77.8 & 72.5 & 68.7 & \textbf{79.3} \\
-Mouse TATA, shuf. & 50.0 & 80.3 & 81.2 & 85.7 & 78.0 & 80.9 & -- & 93.0 & \textbf{94.4} & 82.9 & 87.6 & 89.8 \\
-Human non-TATA, shuf. & 50.0 & 80.5 & \textbf{82.4} & 73.3 & 78.9 & 78.7 & -- & 76.9 & 81.3 & 72.0 & 74.7 & 80.4 \\
+Synthetic gap & 50.3 & -- & 49.7 & 50.3 & 50.7 & 50.9 & 49.7 & 54.0 & 50.6 & 98.6 & 99.5 & 51.3 & \textbf{99.6} \\
+E.\,coli, shuf. & 50.0 & 69.9 & 69.5 & 71.8 & 71.4 & 68.0 & 69.8 & 68.6 & 77.3 & 77.8 & 75.0 & 69.0 & \textbf{79.8} \\
+Mouse TATA, shuf. & 50.0 & 87.0 & 80.3 & 81.2 & 80.7 & 85.7 & 78.0 & 80.9 & 93.0 & \textbf{94.4} & 87.3 & 87.3 & 89.9 \\
+Human non-TATA, shuf. & 50.0 & 53.1 & 80.5 & 82.4 & \textbf{83.3} & 73.3 & 78.9 & 78.7 & 76.9 & 81.3 & 74.9 & 74.7 & 80.9 \\
 \midrule
-E.\,coli, native & 87.4 & 92.2 & 93.0 & 88.4 & 90.5 & 92.2 & -- & 92.9 & 93.9 & 91.8 & 89.4 & \textbf{94.0} \\
-B.\,subtilis, native & 83.3 & 88.5 & 89.9 & 87.1 & 85.4 & 89.1 & -- & 91.2 & \textbf{91.8} & 90.2 & 87.3 & \textbf{91.8} \\
-Mouse TATA, native & 62.3 & 69.3 & 70.7 & 84.2 & 71.6 & 72.8 & -- & 91.2 & \textbf{93.2} & 78.0 & 85.8 & 85.4 \\
+E.\,coli, native & 87.4 & 87.9 & 92.2 & 93.0 & 92.9 & 88.4 & 90.5 & 92.2 & 92.9 & \textbf{93.9} & 92.1 & 89.6 & \textbf{93.9} \\
+B.\,subtilis, native & 83.3 & 88.7 & 88.5 & 89.9 & 90.2 & 87.1 & 85.4 & 89.1 & 91.2 & 91.8 & 91.3 & 87.4 & \textbf{92.1} \\
+Mouse TATA, native & 62.3 & 84.0 & 69.3 & 70.7 & 71.8 & 84.2 & 71.6 & 72.8 & 91.2 & \textbf{93.2} & 83.9 & 85.7 & 86.0 \\
 \bottomrule
 \end{tabular}

@@ -1,0 +1,87 @@
+ctrl HumanNonTATA-shuf 0 0
+ctrl HumanNonTATA-shuf 0 1
+ctrl HumanNonTATA-shuf 0 2
+ctrl HumanNonTATA-shuf 0 3
+ctrl HumanNonTATA-shuf 0 4
+ctrl HumanNonTATA-shuf 1 0
+ctrl HumanNonTATA-shuf 1 1
+ctrl HumanNonTATA-shuf 1 2
+ctrl HumanNonTATA-shuf 1 3
+ctrl HumanNonTATA-shuf 1 4
+ctrl HumanNonTATA-shuf 2 0
+ctrl HumanNonTATA-shuf 2 1
+ctrl HumanNonTATA-shuf 2 2
+ctrl HumanNonTATA-shuf 2 3
+ctrl HumanNonTATA-shuf 2 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+ctrl Ecoli-native 0 0
+ctrl Ecoli-native 0 1
+ctrl Ecoli-native 0 2
+ctrl Ecoli-native 0 3
+ctrl Ecoli-native 0 4
+ctrl Ecoli-native 1 0
+ctrl Ecoli-native 1 1
+ctrl Ecoli-native 1 2
+ctrl Ecoli-native 1 3
+ctrl Ecoli-native 1 4
+ctrl Ecoli-native 2 0
+ctrl Ecoli-native 2 1
+ctrl Ecoli-native 2 2
+ctrl Ecoli-native 2 3
+ctrl Ecoli-native 2 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+ctrl Bsub-native 0 0
+ctrl Bsub-native 0 1
+ctrl Bsub-native 0 2
+ctrl Bsub-native 0 3
+ctrl Bsub-native 0 4
+ctrl Bsub-native 1 0
+ctrl Bsub-native 1 1
+ctrl Bsub-native 1 2
+ctrl Bsub-native 1 3
+ctrl Bsub-native 1 4
+ctrl Bsub-native 2 0
+ctrl Bsub-native 2 1
+ctrl Bsub-native 2 2
+ctrl Bsub-native 2 3
+ctrl Bsub-native 2 4
+ctrl MUTAG 0 0
+ctrl MUTAG 0 1
+ctrl MUTAG 0 2
+ctrl MUTAG 0 3
+ctrl MUTAG 0 4
+ctrl MUTAG 0 5
+ctrl MUTAG 0 6
+ctrl MUTAG 0 7
+ctrl MUTAG 0 8
+ctrl MUTAG 0 9
+ctrl PTC 0 0
+ctrl PTC 0 1
+ctrl PTC 0 2
+ctrl PTC 0 3
+ctrl PTC 0 4
+ctrl PTC 0 5
+ctrl PTC 0 6
+ctrl PTC 0 7
+ctrl PTC 0 8
+ctrl PTC 0 9
+ctrl PROTEINS 0 0
+ctrl PROTEINS 0 1
+ctrl PROTEINS 0 2
+ctrl PROTEINS 0 3
+ctrl PROTEINS 0 4
+ctrl PROTEINS 0 5
+ctrl PROTEINS 0 6
+ctrl PROTEINS 0 7
+ctrl PROTEINS 0 8
+ctrl PROTEINS 0 9

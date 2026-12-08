@@ -24,9 +24,24 @@ def model(prefix, t, rep, f):
     return {k: z[k] for k in z.files}
 
 
+def contra(z):
+    """Contradictory literal pairs p (x and NOT x both included) per clause, shape (K, 2, C)."""
+    return popcount64(z['incP'] & z['incN']).sum(axis=-1)
+
+
 def searches(z):
-    n = z['ninc']; LF = int(z['LF'])
-    return int(np.minimum(n[n > 0], LF).sum()), int((n == 0).sum())
+    """Searches per model: a clause with c0 = min(n, L_F) and p contradictory pairs masks those p columns
+    (each fails on every node) and runs max(c0 - p, 0) searches; an empty clause runs none."""
+    n = z['ninc']; LF = int(z['LF']); p = contra(z)
+    S = np.maximum(np.minimum(n, LF) - p, 0)
+    S[n == 0] = 0
+    return int(S.sum()), int((n == 0).sum())
+
+
+def clause_stats(z):
+    n = z['ninc']; LF = int(z['LF']); p = contra(z); ne = n > 0
+    return dict(nonempty=int(ne.sum()), contra=int(((p > 0) & ne).sum()),
+                dead=int(((p >= np.minimum(n, LF)) & ne).sum()), S_naive=int(np.minimum(n[ne], LF).sum()))
 
 
 def ap_cost(t, z, N, flat=False):
@@ -46,13 +61,18 @@ def evaluate(t):
     for g in G:
         z = model('final', t, g['rep'], g['fold'])
         c, S, ne, bits = ap_cost(t, z, Ni)
-        rows.append(dict(pJ=c['total_pJ'], us=c['us_per_graph'], S=S, empty=ne, bits=bits, br=c['energy_pJ'],
-                         nonempty=int((z['ninc'] > 0).sum()), acc=g['acc']))
+        cs = clause_stats(z)
+        Fz = int(z['F']); thr = int(z['m']) > 0
+        dig = H.fptm_digital(Ni, Fz, K, cs['nonempty'], S, bits, thr,
+                             in_bits=tu_in_bits(Ni, Ed, V) if t in TU else None)['total_pJ']
+        rows.append(dict(pJ=c['total_pJ'], dig=dig, us=c['us_per_graph'], S=S, empty=ne, bits=bits, br=c['energy_pJ'],
+                         nonempty=cs['nonempty'], contra=cs['contra'], dead=cs['dead'], S_naive=cs['S_naive'],
+                         Ch=int(z['ninc'].size), acc=g['acc'], acc1=g['acc1']))
     fl = []
     for g in FL:
         z = model('flat_final', t, g['rep'], g['fold'])
         c, S, ne, bits = ap_cost(t, z, Ni, flat=True)
-        fl.append(dict(pJ=c['total_pJ'], acc=g['acc']))
+        fl.append(dict(pJ=c['total_pJ'], acc=g['acc'], acc1=g['acc1']))
     # GraphTM with the clause budget selected on validation, on the AP
     bud = gtm_budget(t); ref = gtm_ref(t)
     gc = []
@@ -68,22 +88,40 @@ def evaluate(t):
     return dict(task=t, N=Ni, nJ=float(np.mean([r['pJ'] for r in rows])) / 1e3,
                 ns=float(np.mean([r['us'] for r in rows])) * 1e3, S=float(np.mean([r['S'] for r in rows])),
                 S_per_clause=float(np.mean([r['S'] / max(r['nonempty'], 1) for r in rows])),
-                empty=float(np.mean([r['empty'] for r in rows])), kbit=float(np.mean([r['bits'] for r in rows])) / 1e3,
+                empty=float(np.mean([r['empty'] for r in rows])),
+                empty_frac=float(np.mean([r['empty'] / r['Ch'] for r in rows])),
+                contra_frac=float(np.mean([r['contra'] / max(r['nonempty'], 1) for r in rows])),
+                dead_frac=float(np.mean([r['dead'] / max(r['nonempty'], 1) for r in rows])),
+                S_naive=float(np.mean([r['S_naive'] for r in rows])),
+                acc1=float(np.mean([r['acc1'] for r in rows])), kbit=float(np.mean([r['bits'] for r in rows])) / 1e3,
                 flat_nJ=float(np.mean([r['pJ'] for r in fl])) / 1e3 if fl else None,
                 gtmC_nJ=float(np.mean(gc)) / 1e3 if gc else None,
                 share={k: v / tot for k, v in br.items()}, acc=float(np.mean([r['acc'] for r in rows])),
-                flat_acc=float(np.mean([r['acc'] for r in fl])) if fl else None)
+                flat_acc=float(np.mean([r['acc'] for r in fl])) if fl else None,
+                flat_acc1=float(np.mean([r['acc1'] for r in fl])) if fl else None,
+                acc1_sd=float(np.std([r['acc1'] for r in rows])),
+                flat_acc1_sd=float(np.std([r['acc1'] for r in fl])) if fl else None,
+                dig_nJ=float(np.mean([r['dig'] for r in rows])) / 1e3,
+                meas_share=float(np.mean([r['br']['clause search'] / r['pJ'] for r in rows])))
 
 
 # ------------------------------------------------------------------ functional simulation
-def hamming_parts(z, X, k, p, j):
-    """Failed literals h and included count n of clause (k, p, j) on every node of X."""
+def key_mask(z, k, p, j):
+    """CAM search key and care mask of clause (k, p, j): an included positive literal searches for 1, an
+    included negated literal for 0; excluded and contradictory columns are masked. Returns (key, care, pairs)."""
     incP = z['incP'][k, p, j]; incN = z['incN'][k, p, j]
-    fail = np.zeros(X.shape[0], dtype=np.int64)
+    both = incP & incN
+    care = (incP | incN) & ~both
+    key = incP & care
+    return key, care, int(popcount64(both).sum())
+
+
+def masked_distance(X, key, care):
+    """Masked Hamming distance between the search key and every stored row (one row per node)."""
+    d = np.zeros(X.shape[0], dtype=np.int64)
     for w in range(X.shape[1]):
-        bits = (incP[w] & ~X[:, w]) | (incN[w] & X[:, w])
-        fail += popcount64(bits)
-    return fail
+        d += popcount64((X[:, w] ^ key[w]) & care[w])
+    return d
 
 
 def popcount64(a):
@@ -94,60 +132,88 @@ def popcount64(a):
     return ((a * np.uint64(0x0101010101010101)) >> np.uint64(56)).astype(np.int64)
 
 
-def simulate(z, D, idx, eps=0.0, kind='tag', rng=None):
-    """Class scores formed from search outcomes only: clause j runs c0 = min(n, L_F) searches at tolerance
-    t = 0 .. c0 - 1; a node is tagged when its failed-literal count h <= t; the graph vote is the number of
-    searches whose readout fires (maximum: any tag; threshold: at least k_j tags)."""
+def prepare(z, D, idx):
+    """Per clause: the masked Hamming distance of every test row to its key (computed once), the number of
+    searches c0 - p, k_j, sign, and class. Empty clauses are kept with distance None."""
     X, starts, cnts = D
     K = z['incP'].shape[0]; Ch = z['incP'].shape[2]; LF = int(z['LF']); m = int(z['m'])
     rows = np.concatenate([np.arange(starts[g], starts[g] + cnts[g]) for g in idx])
     gid = np.repeat(np.arange(len(idx)), cnts[idx])
     Xs = X[rows]; ng = cnts[idx]
-    score = np.zeros((len(idx), K), dtype=np.int64)
+    cl = []
     for k in range(K):
         for p in range(2):
-            sgn = 1 if p == 0 else -1
             for j in range(Ch):
                 kj = 1 if m == 0 else (1 << (j % m))
                 n = int(z['ninc'][k, p, j])
                 if n == 0:
-                    score[:, k] += sgn * LF * (ng >= kj)
+                    cl.append((k, 1 if p == 0 else -1, kj, None, LF)); continue
+                key, care, pairs = key_mask(z, k, p, j)
+                c0 = min(n, LF) - pairs
+                if c0 <= 0:
                     continue
-                h = hamming_parts(z, Xs, k, p, j)
-                c0 = min(n, LF); vote = np.zeros(len(idx), dtype=np.int64)
-                for tt in range(c0):
-                    if kind == 'dist' and eps > 0:
-                        d = rng.random(len(h)) < eps
-                        hh = h + np.where(d, rng.choice([-1, 1], len(h)), 0)
-                        tag = hh <= tt
-                    else:
-                        tag = h <= tt
-                        if kind == 'tag' and eps > 0:
-                            tag = tag ^ (rng.random(len(h)) < eps)
-                    cnt = np.bincount(gid, weights=tag, minlength=len(idx))
-                    vote += (cnt >= kj)
-                score[:, k] += sgn * vote
+                cl.append((k, 1 if p == 0 else -1, kj, masked_distance(Xs, key, care).astype(np.int16), c0))
+    return dict(cl=cl, gid=gid, ng=ng, n=len(idx), K=K, LF=LF)
+
+
+def simulate(P, eps=0.0, kind='tag', rng=None):
+    """Class scores formed from search outcomes only. Clause j is a key and care mask over the stored node
+    rows; with c0 = min(n, L_F) and p masked contradictory pairs it runs c0 - p searches at tolerance
+    t = 0 .. c0 - p - 1; a row is tagged when its masked Hamming distance to the key is at most t; the graph
+    vote is the number of searches whose readout fires (maximum: any tag of the graph; threshold: at least
+    k_j tags). The class score is the sum of positive minus negative clause votes. Errors: 'tag' flips each
+    row-level tag decision with probability eps; 'dist' shifts the sensed distance by +-1 with probability
+    eps, drawn independently per search."""
+    gid, ng, n = P['gid'], P['ng'], P['n']
+    score = np.zeros((n, P['K']), dtype=np.int64)
+    for k, sgn, kj, h, c0 in P['cl']:
+        if h is None:
+            score[:, k] += sgn * c0 * (ng >= kj); continue
+        vote = np.zeros(n, dtype=np.int64)
+        for tt in range(c0):
+            if kind == 'dist' and eps > 0:
+                d = rng.random(len(h)) < eps
+                tag = (h + np.where(d, rng.choice([-1, 1], len(h)), 0)) <= tt
+            else:
+                tag = h <= tt
+                if kind == 'tag' and eps > 0:
+                    tag = tag ^ (rng.random(len(h)) < eps)
+            cnt = np.bincount(gid, weights=tag, minlength=n)
+            vote += (cnt >= kj)
+        score[:, k] += sgn * vote
     return score
 
 
+EPS = (0.0001, 0.001, 0.01, 0.05)
+
+
 def apsim(t):
+    """Functional simulation on every split (first-seed model of each split): exactness against the software
+    class scores, and the accuracy change under random tag errors and distance (tolerance boundary) errors,
+    one random draw per split; mean and standard deviation over the splits."""
     from fptm_study import data_for, all_splits
     from fptm_graph import GraphFPTM
     D, y, F, K, folds = data_for(t, False)
-    rep, f, seed, tr, va, te = all_splits(t, y, folds)[0]
-    z = model('final', t, rep, f)
-    tm = GraphFPTM(K, F, int(z['C']), int(z['T']), int(z['LF']), 2, m=int(z['m']))
-    tm.incP[:] = z['incP']; tm.incN[:] = z['incN']; tm.ninc[:] = z['ninc']
-    sw = tm.scores(D, te)
-    sim = simulate(z, D, te)
-    exact = bool(np.array_equal(sw, sim))
-    base = 100 * np.mean(np.argmax(sim, 1) == y[te])
-    out = dict(task=t, nodes=float(np.mean(D[2][te])), exact=exact, acc=base, LF=int(z['LF']), m=int(z['m']))
-    for kind in ('tag', 'dist'):
-        for eps in (0.001, 0.01, 0.05):
-            accs = [100 * np.mean(np.argmax(simulate(z, D, te, eps, kind, np.random.default_rng(s)), 1) == y[te])
-                    for s in range(3)]
-            out[f'{kind}_{eps}'] = float(np.mean(accs)) - base
+    per = collections.defaultdict(list); n_exact = 0; nodes = []
+    sp = all_splits(t, y, folds)
+    for i, (rep, f, seed, tr, va, te) in enumerate(sp):
+        z = model('final', t, rep, f)
+        tm = GraphFPTM(K, F, int(z['C']), int(z['T']), int(z['LF']), 2, m=int(z['m']))
+        tm.incP[:] = z['incP']; tm.incN[:] = z['incN']; tm.ninc[:] = z['ninc']
+        sw = tm.scores(D, te)
+        P = prepare(z, D, te)
+        sim = simulate(P)
+        n_exact += bool(np.array_equal(sw, sim))
+        base = 100 * np.mean(np.argmax(sim, 1) == y[te]); nodes.append(float(np.mean(D[2][te])))
+        for kind in ('tag', 'dist'):
+            for eps in (EPS if kind == 'tag' else EPS[1:]):
+                rng = np.random.default_rng(1000 * i + int(eps * 1e4) + (7 if kind == 'dist' else 0))
+                a = 100 * np.mean(np.argmax(simulate(P, eps, kind, rng), 1) == y[te])
+                per[f'{kind}_{eps}'].append(float(a - base))
+        print('apsim', t, rep, f, flush=True)
+    out = dict(task=t, nodes=float(np.mean(nodes)), exact=n_exact, splits=len(sp))
+    for k, v in per.items():
+        out[k] = float(np.mean(v)); out[k + '_sd'] = float(np.std(v))
     return out
 
 
@@ -187,20 +253,23 @@ def main(do_sim=True):
         for t in ORDER:
             if t in res:
                 sim[t] = apsim(t); print('apsim', sim[t], flush=True)
-        L = [r'\begin{tabular}{lcccccccc}', r'\toprule',
-             r'& & & \multicolumn{3}{c}{Random tag errors} & \multicolumn{3}{c}{Distance errors} \\',
-             r'\cmidrule(lr){4-6}\cmidrule(lr){7-9}',
-             r'Task & Nodes & Exact & 0.1\% & 1\% & 5\% & 0.1\% & 1\% & 5\% \\', r'\midrule']
+        L = [r'\begin{tabular}{lccccccccc}', r'\toprule',
+             r'& & & \multicolumn{4}{c}{Random tag errors} & \multicolumn{3}{c}{Distance errors} \\',
+             r'\cmidrule(lr){4-7}\cmidrule(lr){8-10}',
+             r'Task & Nodes & Exact & 0.01\% & 0.1\% & 1\% & 5\% & 0.1\% & 1\% & 5\% \\', r'\midrule']
         for t in ORDER:
             if t not in sim:
                 continue
             s = sim[t]
-            L.append(f"{LAB[t]} & {s['nodes']:.0f} & {'yes' if s['exact'] else 'no'} & " +
-                     ' & '.join(sg(s[f'{k}_{e}']) for k in ('tag', 'dist') for e in (0.001, 0.01, 0.05)) + r' \\')
+            L.append(f"{LAB[t]} & {s['nodes']:.0f} & {s['exact']}/{s['splits']} & " +
+                     ' & '.join(sg(s[f'tag_{e}']) for e in EPS) + ' & ' +
+                     ' & '.join(sg(s[f'dist_{e}']) for e in EPS[1:]) + r' \\')
             if t == 'IMDBMULTI':
                 L.append(r'\midrule')
         L += [r'\bottomrule', r'\end{tabular}']
         open(f'{R}/tab_apsim.tex', 'w').write('\n'.join(L))
+    if not do_sim and os.path.exists(f'{R}/fptm_hw.json'):
+        sim = json.load(open(f'{R}/fptm_hw.json')).get('apsim', {})
     json.dump(dict(cost=res, sens=sens, apsim=sim), open(f'{R}/fptm_hw.json', 'w'), indent=1)
     return res
 
@@ -228,9 +297,9 @@ def sensitivity(res, hw):
                 z = model('final', t, g['rep'], g['fold'])
                 c, S, ne, bits = ap_cost(t, z, Ni)
                 pj = c['total_pJ']
-                if tol2:   # searches at t > 0: S - (non-empty clauses) of them, charged twice
-                    nonempty = int((z['ninc'] > 0).sum())
-                    pj += (S - nonempty) * Ni * int(z['F']) * H.E['e_cmp']
+                if tol2:   # searches at t > 0, sum over clauses of max(c0 - p - 1, 0), charged twice
+                    n = z['ninc']; c = np.maximum(np.minimum(n, int(z['LF'])) - contra(z), 0); c[n == 0] = 0
+                    pj += int(np.maximum(c - 1, 0).sum()) * Ni * int(z['F']) * H.E['e_cmp']
                 ap.append(pj)
             apj = float(np.mean(ap))
             if t in TU:

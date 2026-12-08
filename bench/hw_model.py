@@ -195,6 +195,34 @@ def graphtm_digital(N, F, C, K, wbits, thr, in_bits=None, lit=None):
     return dict(energy_pJ=dict(e), total_pJ=sum(e.values()))
 
 
+def fptm_digital(N, F, K, n_clauses, S, model_bits, thr, in_bits=None):
+    """Same trained Graph FPTM on a conventional digital datapath (substrate control, an estimate).
+    Each node's F feature bits are read from a 32 KB SRAM once; for every non-empty clause and node, the
+    failed-literal count is a masked compare and a popcount over the dense mask, charged as 2 ceil(F/8)
+    8-bit operations; the node vote max(c0 - h, 0) is one more. Readout: maximum, N comparisons per clause;
+    threshold, a histogram of the node votes (N increments) and a scan of S/n_clauses bins. Class sums,
+    input fetch, and model fetch as for the AP. Horowitz add8 is the proxy for every 8-bit operation."""
+    B = max(1, R_ROWS // N)
+    e = collections.OrderedDict()
+    e['input fetch'] = input_fetch(2 * N if in_bits is None else in_bits)
+    e['feature SRAM'] = N * F / 64 * E['sram32k']
+    e['clause evaluation'] = n_clauses * N * (2 * math.ceil(F / 8) + 1) * E['add8']
+    e['readout'] = (n_clauses * N + S) * E['add8'] if thr else n_clauses * N * E['add8']
+    e['class sums'] = n_clauses * E['add8']
+    e['model fetch (amortized)'] = model_bits / 64 * sram64(model_bits) / B
+    return dict(energy_pJ=dict(e), total_pJ=sum(e.values()))
+
+
+def cons_scan_cost(N, motifs, n_feats, pair_spacers=0):
+    """Consensus scan with logistic regression: (N - m + 1) m 8-bit compare-adds per motif, a running
+    maximum, pair sums over the spacers, and n_feats MACs."""
+    e = input_fetch(2 * N)
+    for m in motifs:
+        e += (N - m + 1) * (m + 1) * E['add8']
+    e += pair_spacers * N * 2 * E['add8'] + n_feats * (E['mul8'] + E['add8'])
+    return dict(total_pJ=e, model_bits=(n_feats + 1) * 8)
+
+
 def gkm_counts_cost(N, l, k, fp32=False):
     """Logistic regression on gapped k-mer counts: (N-l+1)*C(l,k) counter increments, at most that
     many non-zero features times one MAC, and the amortized weight fetch."""

@@ -3,8 +3,8 @@
 # vote on the training promoters minus its mean graph vote on the training negatives, and the 20
 # highest-scoring non-empty clauses of the first seed are kept; the score replaces the weight in the profile.
 # GraphTM: the top-20 clauses by promoter weight stored by motif_nested.py. Controls: permuted-label models,
-# clause shuffle, run rotation, decoy hexamers (interp_eval.py). Writes tab_interp.tex, interp_fptm.json,
-# fig_profile.pdf (Graph FPTM) and fig_profile_gtm.pdf (GraphTM).
+# clause shuffle, run rotation, decoy hexamers (interp_eval.py). Legacy analysis: main() writes *_legacy
+# files only. The paper's interpretability results come from interp_r1.py.
 import json, sys, os, itertools
 import numpy as np
 import matplotlib
@@ -126,9 +126,9 @@ def main():
             o['posoh'] = IE.posoh_stats(IE.posoh_weights(t), p)
             res[f'{t}/{model}'] = o; profs[model][t] = p
             print(t, model, json.dumps({k: v for k, v in o.items() if not isinstance(v, dict)}), flush=True)
-    json.dump(res, open(f'{R}/interp_fptm.json', 'w'), indent=1)
-    profile_fig(profs['fptm'], 'fig_profile', 'Clause score')
-    profile_fig(profs['gtm'], 'fig_profile_gtm', 'Clause weight')
+    json.dump(res, open(f'{R}/interp_fptm_legacy.json', 'w'), indent=1)  # legacy analysis; the paper uses interp_r1.py
+    profile_fig(profs['fptm'], 'fig_profile_legacy', 'Clause score')
+    profile_fig(profs['gtm'], 'fig_profile_gtm_legacy', 'Clause weight')
 
     def pc(x):
         return '--' if x is None else f'{100 * x:.1f}'
@@ -148,7 +148,7 @@ def main():
                      f"{pc(o['frac_m10_strict'])} & {pc(sd['best'])} & {rs:.2f} & {o['folds_any_m10_strict']}/{o['folds']} & "
                      f"{o['profile_r_mean']:.2f} ({'--' if pr is None else f'{pr:.2f}'}) \\\\")
     T += [r'\bottomrule', r'\end{tabular}']
-    open(f'{R}/tab_interp.tex', 'w').write('\n'.join(T))
+    open(f'{R}/tab_interp_legacy.tex', 'w').write('\n'.join(T))
     print('\n'.join(T))
 
 
