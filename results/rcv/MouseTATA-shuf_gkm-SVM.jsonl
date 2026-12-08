@@ -1,0 +1,15 @@
+{"dataset": "MouseTATA-shuf", "model": "gkm-SVM", "rep": 0, "fold": 0, "val": 0.8703703703703703, "feat": "g8k4", "C": 0.1, "n_sv": 1915, "test": 0.7804428044280443, "train_time_s": 0.8805599212646484}
+{"dataset": "MouseTATA-shuf", "model": "gkm-SVM", "rep": 0, "fold": 1, "val": 0.8333333333333334, "feat": "g8k4", "C": 1, "n_sv": 1360, "test": 0.8265682656826568, "train_time_s": 0.8468213081359863}
+{"dataset": "MouseTATA-shuf", "model": "gkm-SVM", "rep": 0, "fold": 2, "val": 0.8240740740740741, "feat": "g8k4", "C": 1, "n_sv": 1336, "test": 0.8191881918819188, "train_time_s": 0.746809720993042}
+{"dataset": "MouseTATA-shuf", "model": "gkm-SVM", "rep": 0, "fold": 3, "val": 0.7777777777777778, "feat": "g6k4", "C": 10, "n_sv": 956, "test": 0.7970479704797048, "train_time_s": 0.7767455577850342}
+{"dataset": "MouseTATA-shuf", "model": "gkm-SVM", "rep": 0, "fold": 4, "val": 0.8564814814814815, "feat": "g8k4", "C": 1, "n_sv": 1378, "test": 0.7851851851851852, "train_time_s": 0.8568994998931885}
+{"dataset": "MouseTATA-shuf", "model": "gkm-SVM", "rep": 1, "fold": 0, "val": 0.8148148148148148, "feat": "g8k4", "C": 1, "n_sv": 1346, "test": 0.8154981549815498, "train_time_s": 0.9702928066253662}
+{"dataset": "MouseTATA-shuf", "model": "gkm-SVM", "rep": 1, "fold": 1, "val": 0.8194444444444444, "feat": "g6k4", "C": 10, "n_sv": 959, "test": 0.7970479704797048, "train_time_s": 0.7625381946563721}
+{"dataset": "MouseTATA-shuf", "model": "gkm-SVM", "rep": 1, "fold": 2, "val": 0.8379629629629629, "feat": "g8k4", "C": 1, "n_sv": 1361, "test": 0.8191881918819188, "train_time_s": 0.8615143299102783}
+{"dataset": "MouseTATA-shuf", "model": "gkm-SVM", "rep": 1, "fold": 3, "val": 0.8148148148148148, "feat": "g8k4", "C": 1, "n_sv": 1380, "test": 0.8505535055350554, "train_time_s": 0.8271586894989014}
+{"dataset": "MouseTATA-shuf", "model": "gkm-SVM", "rep": 1, "fold": 4, "val": 0.8472222222222222, "feat": "g6k4", "C": 1, "n_sv": 1353, "test": 0.8166666666666667, "train_time_s": 0.841224193572998}
+{"dataset": "MouseTATA-shuf", "model": "gkm-SVM", "rep": 2, "fold": 0, "val": 0.8333333333333334, "feat": "g6k4", "C": 10, "n_sv": 961, "test": 0.7878228782287823, "train_time_s": 0.7192161083221436}
+{"dataset": "MouseTATA-shuf", "model": "gkm-SVM", "rep": 2, "fold": 1, "val": 0.8194444444444444, "feat": "g8k4", "C": 1, "n_sv": 1344, "test": 0.7970479704797048, "train_time_s": 0.7013897895812988}
+{"dataset": "MouseTATA-shuf", "model": "gkm-SVM", "rep": 2, "fold": 2, "val": 0.8425925925925926, "feat": "g8k4", "C": 1, "n_sv": 1360, "test": 0.7822878228782287, "train_time_s": 0.7461793422698975}
+{"dataset": "MouseTATA-shuf", "model": "gkm-SVM", "rep": 2, "fold": 3, "val": 0.8194444444444444, "feat": "g8k4", "C": 1, "n_sv": 1392, "test": 0.8357933579335793, "train_time_s": 0.7752251625061035}
+{"dataset": "MouseTATA-shuf", "model": "gkm-SVM", "rep": 2, "fold": 4, "val": 0.8287037037037037, "feat": "g8k4", "C": 10, "n_sv": 1062, "test": 0.8, "train_time_s": 0.8254497051239014}

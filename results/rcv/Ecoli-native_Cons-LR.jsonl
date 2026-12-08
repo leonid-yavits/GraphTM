@@ -1,0 +1,15 @@
+{"dataset": "Ecoli-native", "model": "Cons-LR", "rep": 0, "fold": 0, "val": 0.8631921824104235, "C": 0.01, "test": 0.875, "train_time_s": 0.11957812309265137}
+{"dataset": "Ecoli-native", "model": "Cons-LR", "rep": 0, "fold": 1, "val": 0.8827361563517915, "C": 0.01, "test": 0.8919270833333334, "train_time_s": 0.11739563941955566}
+{"dataset": "Ecoli-native", "model": "Cons-LR", "rep": 0, "fold": 2, "val": 0.8859934853420195, "C": 0.1, "test": 0.8763020833333334, "train_time_s": 0.11688613891601562}
+{"dataset": "Ecoli-native", "model": "Cons-LR", "rep": 0, "fold": 3, "val": 0.8631921824104235, "C": 0.01, "test": 0.87109375, "train_time_s": 0.11750292778015137}
+{"dataset": "Ecoli-native", "model": "Cons-LR", "rep": 0, "fold": 4, "val": 0.9022801302931596, "C": 0.1, "test": 0.8748370273794003, "train_time_s": 0.22294282913208008}
+{"dataset": "Ecoli-native", "model": "Cons-LR", "rep": 1, "fold": 0, "val": 0.9022801302931596, "C": 0.01, "test": 0.87890625, "train_time_s": 0.11202120780944824}
+{"dataset": "Ecoli-native", "model": "Cons-LR", "rep": 1, "fold": 1, "val": 0.8827361563517915, "C": 0.1, "test": 0.8697916666666666, "train_time_s": 0.12223196029663086}
+{"dataset": "Ecoli-native", "model": "Cons-LR", "rep": 1, "fold": 2, "val": 0.8697068403908795, "C": 0.1, "test": 0.8919270833333334, "train_time_s": 0.11744856834411621}
+{"dataset": "Ecoli-native", "model": "Cons-LR", "rep": 1, "fold": 3, "val": 0.8631921824104235, "C": 0.1, "test": 0.8880208333333334, "train_time_s": 0.1105966567993164}
+{"dataset": "Ecoli-native", "model": "Cons-LR", "rep": 1, "fold": 4, "val": 0.8859934853420195, "C": 0.01, "test": 0.8735332464146024, "train_time_s": 0.11454463005065918}
+{"dataset": "Ecoli-native", "model": "Cons-LR", "rep": 2, "fold": 0, "val": 0.8827361563517915, "C": 0.01, "test": 0.8828125, "train_time_s": 0.1166985034942627}
+{"dataset": "Ecoli-native", "model": "Cons-LR", "rep": 2, "fold": 1, "val": 0.8599348534201955, "C": 0.1, "test": 0.8893229166666666, "train_time_s": 0.11692667007446289}
+{"dataset": "Ecoli-native", "model": "Cons-LR", "rep": 2, "fold": 2, "val": 0.8859934853420195, "C": 0.01, "test": 0.8736979166666666, "train_time_s": 0.11275911331176758}
+{"dataset": "Ecoli-native", "model": "Cons-LR", "rep": 2, "fold": 3, "val": 0.8762214983713354, "C": 0.01, "test": 0.8697916666666666, "train_time_s": 0.11313629150390625}
+{"dataset": "Ecoli-native", "model": "Cons-LR", "rep": 2, "fold": 4, "val": 0.8859934853420195, "C": 0.1, "test": 0.8800521512385919, "train_time_s": 0.13473844528198242}

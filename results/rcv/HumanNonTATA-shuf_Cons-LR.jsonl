@@ -1,0 +1,15 @@
+{"dataset": "HumanNonTATA-shuf", "model": "Cons-LR", "rep": 0, "fold": 0, "val": 0.5458333333333333, "C": 0.001, "test": 0.5583333333333333, "train_time_s": 0.2540163993835449}
+{"dataset": "HumanNonTATA-shuf", "model": "Cons-LR", "rep": 0, "fold": 1, "val": 0.55, "C": 0.01, "test": 0.5283333333333333, "train_time_s": 0.25019311904907227}
+{"dataset": "HumanNonTATA-shuf", "model": "Cons-LR", "rep": 0, "fold": 2, "val": 0.5125, "C": 0.01, "test": 0.51, "train_time_s": 0.24701881408691406}
+{"dataset": "HumanNonTATA-shuf", "model": "Cons-LR", "rep": 0, "fold": 3, "val": 0.5083333333333333, "C": 0.001, "test": 0.5383333333333333, "train_time_s": 0.24738740921020508}
+{"dataset": "HumanNonTATA-shuf", "model": "Cons-LR", "rep": 0, "fold": 4, "val": 0.5583333333333333, "C": 0.01, "test": 0.515, "train_time_s": 0.24848532676696777}
+{"dataset": "HumanNonTATA-shuf", "model": "Cons-LR", "rep": 1, "fold": 0, "val": 0.5416666666666666, "C": 0.1, "test": 0.53, "train_time_s": 0.23369288444519043}
+{"dataset": "HumanNonTATA-shuf", "model": "Cons-LR", "rep": 1, "fold": 1, "val": 0.5291666666666667, "C": 0.001, "test": 0.53, "train_time_s": 0.24509406089782715}
+{"dataset": "HumanNonTATA-shuf", "model": "Cons-LR", "rep": 1, "fold": 2, "val": 0.5625, "C": 0.001, "test": 0.5383333333333333, "train_time_s": 0.23916387557983398}
+{"dataset": "HumanNonTATA-shuf", "model": "Cons-LR", "rep": 1, "fold": 3, "val": 0.5375, "C": 0.001, "test": 0.54, "train_time_s": 0.2427501678466797}
+{"dataset": "HumanNonTATA-shuf", "model": "Cons-LR", "rep": 1, "fold": 4, "val": 0.5208333333333334, "C": 0.1, "test": 0.5416666666666666, "train_time_s": 0.2809743881225586}
+{"dataset": "HumanNonTATA-shuf", "model": "Cons-LR", "rep": 2, "fold": 0, "val": 0.5666666666666667, "C": 0.01, "test": 0.5366666666666666, "train_time_s": 0.2331981658935547}
+{"dataset": "HumanNonTATA-shuf", "model": "Cons-LR", "rep": 2, "fold": 1, "val": 0.5208333333333334, "C": 0.001, "test": 0.5366666666666666, "train_time_s": 0.22043061256408691}
+{"dataset": "HumanNonTATA-shuf", "model": "Cons-LR", "rep": 2, "fold": 2, "val": 0.5333333333333333, "C": 0.001, "test": 0.5166666666666667, "train_time_s": 0.2212507724761963}
+{"dataset": "HumanNonTATA-shuf", "model": "Cons-LR", "rep": 2, "fold": 3, "val": 0.5458333333333333, "C": 1, "test": 0.48833333333333334, "train_time_s": 0.23431634902954102}
+{"dataset": "HumanNonTATA-shuf", "model": "Cons-LR", "rep": 2, "fold": 4, "val": 0.5625, "C": 0.001, "test": 0.55, "train_time_s": 0.2298746109008789}

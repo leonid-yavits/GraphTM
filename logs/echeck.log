@@ -1,0 +1,36 @@
+echeck Ecoli-shuf 0 0
+echeck Ecoli-shuf 0 1
+echeck Ecoli-shuf 0 2
+echeck Ecoli-shuf 0 3
+echeck Ecoli-shuf 0 4
+echeck Ecoli-shuf 1 0
+echeck Ecoli-shuf 1 1
+echeck Ecoli-shuf 1 2
+echeck Ecoli-shuf 1 3
+echeck Ecoli-shuf 1 4
+echeck Ecoli-shuf 2 0
+echeck Ecoli-shuf 2 1
+echeck Ecoli-shuf 2 2
+echeck Ecoli-shuf 2 3
+echeck Ecoli-shuf 2 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+echeck MouseTATA-native 0 0
+echeck MouseTATA-native 0 1
+echeck MouseTATA-native 0 2
+echeck MouseTATA-native 0 3
+echeck MouseTATA-native 0 4
+echeck MouseTATA-native 1 0
+echeck MouseTATA-native 1 1
+echeck MouseTATA-native 1 2
+echeck MouseTATA-native 1 3
+echeck MouseTATA-native 1 4
+echeck MouseTATA-native 2 0
+echeck MouseTATA-native 2 1
+echeck MouseTATA-native 2 2
+echeck MouseTATA-native 2 3
+echeck MouseTATA-native 2 4

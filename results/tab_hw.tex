@@ -1,24 +1,22 @@
-\begin{tabular}{lrrrrrrrrrr}
+\begin{tabular}{lrrrrrrrrrrr}
 \toprule
-& & \multicolumn{3}{c}{GraphTM on AP} & \multicolumn{6}{c}{Digital datapath, nJ/graph} \\
-\cmidrule(lr){3-5}\cmidrule(lr){6-11}
-& & & & & \multicolumn{2}{c}{GraphTM} & & & & \\
-\cmidrule(lr){6-7}
-Task & $N$ & nJ & ns & kbit & dense & sparse & GIN8 & CNN8 & DeePr8 & Linear \\
+& & \multicolumn{4}{c}{Graph FPTM on AP} & \multicolumn{3}{c}{AP, nJ} & \multicolumn{3}{c}{Digital, int8 or linear} \\
+\cmidrule(lr){3-6}\cmidrule(lr){7-9}\cmidrule(lr){10-12}
+Task & $N$ & nJ & searches & ns & kbit & GraphTM & $C$ sel. & FPTM & GIN8/CNN8 & DeePr8 & Linear \\
 \midrule
-MUTAG & 18 & \hyp{0.43} & \hyp{304.4} & 19 & \hyp{0.98} & \hyp{0.71} & \hyp{150} & -- & -- & \hyp{0.019} \\
-PTC & 26 & \hyp{0.71} & \hyp{384.2} & 31 & \hyp{1.91} & \hyp{1.13} & \hyp{222} & -- & -- & \hyp{0.046} \\
-PROTEINS & 39 & \hyp{0.99} & \hyp{513.6} & 14 & \hyp{1.59} & \hyp{1.59} & \hyp{324} & -- & -- & \hyp{0.026} \\
-NCI1 & 30 & \hyp{0.99} & \hyp{424.1} & 50 & \hyp{3.76} & \hyp{1.51} & \hyp{264} & -- & -- & \hyp{0.064} \\
-IMDB-B & 20 & \hyp{1.11} & \hyp{324.4} & 74 & \hyp{3.88} & \hyp{1.48} & \hyp{186} & -- & -- & \hyp{0.049} \\
-IMDB-M & 13 & \hyp{0.68} & \hyp{317.0} & 71 & \hyp{2.28} & \hyp{0.92} & \hyp{120} & -- & -- & \hyp{0.034} \\
+MUTAG & 18 & 0.16 & 93 & 162 & 2.8 & 0.43 & 0.20 & 0.09 & 150.4 & -- & 0.02 \\
+PTC & 26 & 0.81 & 1036 & 443 & 7.9 & 0.71 & 0.38 & 0.15 & 221.8 & -- & 0.05 \\
+PROTEINS & 39 & 0.63 & 247 & 381 & 3.2 & 0.99 & 0.65 & 0.37 & 323.9 & -- & 0.03 \\
+NCI1 & 30 & 1.72 & 1351 & 568 & 28.8 & 0.99 & 0.88 & 0.23 & 264.0 & -- & 0.06 \\
+IMDB-B & 20 & 1.30 & 931 & 350 & 23.9 & 1.11 & 0.89 & 0.51 & 185.8 & -- & 0.05 \\
+IMDB-M & 13 & 0.74 & 873 & 258 & 48.2 & 0.68 & 0.56 & 0.61 & 119.7 & -- & 0.03 \\
 \midrule
-Synthetic & 100 & \hyp{3.77} & \hyp{1125.0} & 112 & \hyp{23.84} & \hyp{7.34} & -- & \hyp{4.8} & \hyp{330} & \hyp{0.121} \\
-E.\,coli shuf. & 81 & \hyp{1.43} & \hyp{933.0} & 55 & \hyp{8.93} & \hyp{4.07} & -- & \hyp{14.6} & \hyp{241} & \hyp{0.078} \\
-Mouse shuf. & 251 & \hyp{3.56} & \hyp{2633.0} & 47 & \hyp{22.92} & \hyp{11.63} & -- & \hyp{93.9} & \hyp{904} & \hyp{0.301} \\
-Human shuf. & 251 & \hyp{9.29} & \hyp{2637.0} & 70 & \hyp{40.29} & \hyp{14.18} & -- & \hyp{6.7} & \hyp{1442} & \hyp{0.302} \\
-E.\,coli nat. & 81 & \hyp{1.76} & \hyp{933.0} & 66 & \hyp{11.01} & \hyp{4.45} & -- & \hyp{14.6} & \hyp{241} & \hyp{0.174} \\
-B.\,sub.\ nat. & 81 & \hyp{1.77} & \hyp{933.0} & 64 & \hyp{10.77} & \hyp{4.37} & -- & \hyp{14.6} & \hyp{241} & \hyp{0.097} \\
-Mouse nat. & 251 & \hyp{4.65} & \hyp{2634.3} & 47 & \hyp{24.02} & \hyp{11.47} & -- & \hyp{93.9} & \hyp{904} & \hyp{0.301} \\
+Synthetic gap & 100 & 2.07 & 156 & 882 & 8.3 & 3.77 & 1.96 & 0.45 & 4.8 & 330 & 0.12 \\
+E.\,coli, shuf. & 81 & 1.99 & 1226 & 1194 & 26.3 & 1.43 & 1.31 & 0.34 & 14.6 & 241 & 0.08 \\
+Mouse TATA, shuf. & 251 & 8.33 & 1887 & 4131 & 26.5 & 3.56 & 3.18 & 1.23 & 93.9 & 904 & 0.30 \\
+Human non-TATA, shuf. & 251 & 23.35 & 2475 & 4793 & 74.7 & 9.29 & 9.01 & 1.24 & 6.7 & 1442 & 0.30 \\
+E.\,coli, native & 81 & 1.67 & 1116 & 1145 & 24.2 & 1.76 & 1.75 & 0.38 & 14.6 & 241 & 0.17 \\
+B.\,subtilis, native & 81 & 2.74 & 1262 & 1210 & 33.9 & 1.77 & 1.72 & 0.31 & 14.6 & 241 & 0.10 \\
+Mouse TATA, native & 251 & 5.08 & 1108 & 3254 & 25.3 & 4.65 & 4.65 & 1.14 & 93.9 & 904 & 0.30 \\
 \bottomrule
 \end{tabular}

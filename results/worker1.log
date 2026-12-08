@@ -1,0 +1,54 @@
+11:17 start select IMDBMULTI left 45
+11:26 done select IMDBMULTI
+11:26 start select MouseTATA-native left 43
+12:20 done select MouseTATA-native
+12:20 start select MouseTATA-shuf left 40
+13:15 done select MouseTATA-shuf
+13:15 start gtm_extra seeds left 38
+14:56 done gtm_extra seeds
+14:56 start select Bsub-native left 35
+15:06 done select Bsub-native
+15:06 start final PROTEINS left 34
+15:08 done final PROTEINS
+15:08 start ctrl PROTEINS left 33
+15:08 done ctrl PROTEINS
+15:08 start final IMDBBINARY left 32
+15:09 done final IMDBBINARY
+15:09 start ctrl IMDBBINARY left 31
+15:10 done ctrl IMDBBINARY
+15:10 start final IMDBMULTI left 30
+15:13 done final IMDBMULTI
+15:13 start ctrl IMDBMULTI left 29
+15:14 done ctrl IMDBMULTI
+15:14 start final Synth-spacing left 28
+15:15 done final Synth-spacing
+15:15 start ctrl Synth-spacing left 27
+15:15 done ctrl Synth-spacing
+15:15 start final MouseTATA-native left 26
+15:27 done final MouseTATA-native
+15:27 start final Ecoli-native left 24
+15:33 done final Ecoli-native
+15:33 start ctrl Bsub-native left 20
+15:33 done ctrl Bsub-native
+15:33 start final Ecoli-shuf left 19
+15:37 done final Ecoli-shuf
+15:37 start ctrl NCI1 left 15
+15:40 done ctrl NCI1
+15:40 start final MouseTATA-shuf left 14
+15:54 done final MouseTATA-shuf
+15:54 start ctrl HumanNonTATA-shuf left 11
+16:01 done ctrl HumanNonTATA-shuf
+16:01 start flat PROTEINS left 10
+16:04 done flat PROTEINS
+16:04 start flat IMDBBINARY left 9
+16:09 done flat IMDBBINARY
+16:09 start flat IMDBMULTI left 8
+16:19 done flat IMDBMULTI
+16:19 start flat Synth-spacing left 6
+16:30 done flat Synth-spacing
+16:30 start flat Ecoli-shuf left 5
+16:35 done flat Ecoli-shuf
+16:35 start flat HumanNonTATA-shuf left 3
+16:52 done flat HumanNonTATA-shuf
+16:52 start flat Bsub-native left 1
+16:56 done flat Bsub-native

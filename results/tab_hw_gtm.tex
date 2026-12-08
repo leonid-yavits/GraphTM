@@ -1,0 +1,24 @@
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+& & \multicolumn{3}{c}{GraphTM on AP} & \multicolumn{6}{c}{Digital datapath, nJ/graph} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-11}
+& & & & & \multicolumn{2}{c}{GraphTM} & & & & \\
+\cmidrule(lr){6-7}
+Task & $N$ & nJ & ns & kbit & dense & sparse & GIN8 & CNN8 & DeePr8 & Linear \\
+\midrule
+MUTAG & 18 & \hyp{0.43} & \hyp{304.4} & 19 & \hyp{0.98} & \hyp{0.71} & \hyp{150} & -- & -- & \hyp{0.019} \\
+PTC & 26 & \hyp{0.71} & \hyp{384.2} & 31 & \hyp{1.91} & \hyp{1.13} & \hyp{222} & -- & -- & \hyp{0.046} \\
+PROTEINS & 39 & \hyp{0.99} & \hyp{513.6} & 14 & \hyp{1.59} & \hyp{1.59} & \hyp{324} & -- & -- & \hyp{0.026} \\
+NCI1 & 30 & \hyp{0.99} & \hyp{424.1} & 50 & \hyp{3.76} & \hyp{1.51} & \hyp{264} & -- & -- & \hyp{0.064} \\
+IMDB-B & 20 & \hyp{1.11} & \hyp{324.4} & 74 & \hyp{3.88} & \hyp{1.48} & \hyp{186} & -- & -- & \hyp{0.049} \\
+IMDB-M & 13 & \hyp{0.68} & \hyp{317.0} & 71 & \hyp{2.28} & \hyp{0.92} & \hyp{120} & -- & -- & \hyp{0.034} \\
+\midrule
+Synthetic & 100 & \hyp{3.77} & \hyp{1125.0} & 112 & \hyp{23.84} & \hyp{7.34} & -- & \hyp{4.8} & \hyp{330} & \hyp{0.121} \\
+E.\,coli shuf. & 81 & \hyp{1.43} & \hyp{933.0} & 55 & \hyp{8.93} & \hyp{4.07} & -- & \hyp{14.6} & \hyp{241} & \hyp{0.078} \\
+Mouse shuf. & 251 & \hyp{3.56} & \hyp{2633.0} & 47 & \hyp{22.92} & \hyp{11.63} & -- & \hyp{93.9} & \hyp{904} & \hyp{0.301} \\
+Human shuf. & 251 & \hyp{9.29} & \hyp{2637.0} & 70 & \hyp{40.29} & \hyp{14.18} & -- & \hyp{6.7} & \hyp{1442} & \hyp{0.302} \\
+E.\,coli nat. & 81 & \hyp{1.76} & \hyp{933.0} & 66 & \hyp{11.01} & \hyp{4.45} & -- & \hyp{14.6} & \hyp{241} & \hyp{0.174} \\
+B.\,sub.\ nat. & 81 & \hyp{1.77} & \hyp{933.0} & 64 & \hyp{10.77} & \hyp{4.37} & -- & \hyp{14.6} & \hyp{241} & \hyp{0.097} \\
+Mouse nat. & 251 & \hyp{4.65} & \hyp{2634.3} & 47 & \hyp{24.02} & \hyp{11.47} & -- & \hyp{93.9} & \hyp{904} & \hyp{0.301} \\
+\bottomrule
+\end{tabular}

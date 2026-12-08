@@ -1,0 +1,15 @@
+{"dataset": "Ecoli-shuf", "model": "Cons-LR", "rep": 0, "fold": 0, "val": 0.753731343283582, "C": 0.1, "test": 0.7321428571428571, "train_time_s": 0.07559633255004883}
+{"dataset": "Ecoli-shuf", "model": "Cons-LR", "rep": 0, "fold": 1, "val": 0.7238805970149254, "C": 0.1, "test": 0.7202380952380952, "train_time_s": 0.057445526123046875}
+{"dataset": "Ecoli-shuf", "model": "Cons-LR", "rep": 0, "fold": 2, "val": 0.7089552238805971, "C": 0.1, "test": 0.7023809523809523, "train_time_s": 0.05844402313232422}
+{"dataset": "Ecoli-shuf", "model": "Cons-LR", "rep": 0, "fold": 3, "val": 0.7164179104477612, "C": 0.1, "test": 0.6755952380952381, "train_time_s": 0.058980464935302734}
+{"dataset": "Ecoli-shuf", "model": "Cons-LR", "rep": 0, "fold": 4, "val": 0.7611940298507462, "C": 1, "test": 0.6646706586826348, "train_time_s": 0.0580599308013916}
+{"dataset": "Ecoli-shuf", "model": "Cons-LR", "rep": 1, "fold": 0, "val": 0.6343283582089553, "C": 0.001, "test": 0.6488095238095238, "train_time_s": 0.05959200859069824}
+{"dataset": "Ecoli-shuf", "model": "Cons-LR", "rep": 1, "fold": 1, "val": 0.7238805970149254, "C": 0.01, "test": 0.6607142857142857, "train_time_s": 0.06433701515197754}
+{"dataset": "Ecoli-shuf", "model": "Cons-LR", "rep": 1, "fold": 2, "val": 0.753731343283582, "C": 0.001, "test": 0.7202380952380952, "train_time_s": 0.06259703636169434}
+{"dataset": "Ecoli-shuf", "model": "Cons-LR", "rep": 1, "fold": 3, "val": 0.7238805970149254, "C": 0.001, "test": 0.7053571428571429, "train_time_s": 0.06444954872131348}
+{"dataset": "Ecoli-shuf", "model": "Cons-LR", "rep": 1, "fold": 4, "val": 0.6417910447761194, "C": 0.1, "test": 0.7275449101796407, "train_time_s": 0.05797696113586426}
+{"dataset": "Ecoli-shuf", "model": "Cons-LR", "rep": 2, "fold": 0, "val": 0.6791044776119403, "C": 1, "test": 0.7053571428571429, "train_time_s": 0.0633699893951416}
+{"dataset": "Ecoli-shuf", "model": "Cons-LR", "rep": 2, "fold": 1, "val": 0.6940298507462687, "C": 0.1, "test": 0.7470238095238095, "train_time_s": 0.06389880180358887}
+{"dataset": "Ecoli-shuf", "model": "Cons-LR", "rep": 2, "fold": 2, "val": 0.6567164179104478, "C": 0.1, "test": 0.7291666666666666, "train_time_s": 0.06381440162658691}
+{"dataset": "Ecoli-shuf", "model": "Cons-LR", "rep": 2, "fold": 3, "val": 0.7388059701492538, "C": 0.01, "test": 0.6517857142857143, "train_time_s": 0.059282779693603516}
+{"dataset": "Ecoli-shuf", "model": "Cons-LR", "rep": 2, "fold": 4, "val": 0.7388059701492538, "C": 0.01, "test": 0.688622754491018, "train_time_s": 0.058261871337890625}

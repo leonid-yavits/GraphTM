@@ -1,8 +1,8 @@
-# GraphTM: benchmark and in-memory deployment analysis
+# GraphTM and Graph FPTM: benchmark and in-memory deployment analysis
 
 Code, per-split logs, and analysis scripts for the manuscript
-"Graph Tsetlin Machines for interpretable motif and graph classification: a statistically controlled
-benchmark and an in-memory deployment analysis" (Leonid Yavits, Bar-Ilan University). The manuscript is under review.
+"A fuzzy-pattern Graph Tsetlin Machine for interpretable DNA motif classification and its mapping onto
+content-addressable memory" (Harel Shrot, Artem Hnilov, Leonid Yavits). The manuscript is under review.
 
 The repository contains:
 
@@ -14,7 +14,8 @@ The repository contains:
 - the benchmark on six TU graph datasets and seven DNA motif tasks, with all baselines;
 - the statistical analysis (corrected resampled t-test, Holm correction, Friedman and Nemenyi tests);
 - the interpretability evaluation on *E. coli* promoters;
-- the analytical cost model of GraphTM inference on a CAM-based associative processor.
+- the analytical cost model of GraphTM inference on a CAM-based associative processor;
+- Graph FPTM, a graph extension of the Fuzzy-Pattern Tsetlin Machine, and its training-length study.
 
 ## Layout
 
@@ -52,6 +53,33 @@ The repository contains:
 `baselines_contended_mutag.jsonl` holds MUTAG GIN and GCN runs that were discarded because of CPU contention.
 Their accuracy is valid, but their timing is not. They were rerun.
 
+## Graph FPTM
+
+| Path | Content |
+|---|---|
+| `bench/fptm_graph.py` | Graph FPTM (Numba). FPTM clauses of [BooBSD/FuzzyPatternTM](https://github.com/BooBSD/FuzzyPatternTM) (commit e25a51e) evaluated on every node; graph vote = $k_j$-th largest node vote; feedback on one node that reaches the graph vote. |
+| `bench/fptm_study.py` | Full study: 18-configuration grid per fold or split (`select`), selected configuration with three seeds (`final`), matched $L_F=1$ control (`ctrl`), flat FPTM (`flat_select`, `flat_final`), permuted-label models (`perm`). |
+| `bench/gtm_extra.py` | GraphTM runs of the comparison: two further seeds on the DNA tasks, clause budgets of 40 and 200. |
+| `bench/fptm_report.py`, `fptm_results.py` | Comparison, controls, selection, size, and window tables; `results/fptm_summary.json`. |
+| `bench/fptm_hw.py` | Graph FPTM on the AP: cost, sensitivity, functional simulation with search errors. |
+| `bench/interp_r1.py` | Interpretability of both models on *E. coli* promoters (Section 5.3, Table S5, Fig. 2); writes `interp_fptm.json`, `tab_interp.tex`, and the profile figures. |
+| `bench/interp_fptm.py` | Helper functions; its own `main()` is a legacy analysis that writes `*_legacy` files only. |
+| `bench/rebal_test.py` | Power-law class rebalancing on the two imbalanced DNA tasks (no gain; not used). |
+| `bench/fptm_epochs.py`, `gtm_epochs.py`, `fptm_epochs_report.py` | Training-length study, 300 epochs, both models, first five splits. |
+| `results/fptm_study/` | Per-run logs (JSON lines, per-epoch accuracies, test scores) and first-seed models (`models/*.npz`). |
+
+In the reference FPTM code the specificity is `s = round(F/S)`, with `F` the number of features.
+Our `s = 2` (the exclusion count e of the paper) therefore corresponds to `S = F/2`, and `s = 1` to `S = F`.
+Runs are deterministic for a given seed: the split-seed run of the selected configuration repeats its
+selection run exactly.
+
+```bash
+export GTM_THREADS=1
+for st in select final ctrl flat_select flat_final; do python3 bench/fptm_study.py $st MUTAG; done
+python3 bench/gtm_extra.py budget MUTAG
+python3 bench/fptm_report.py && python3 bench/fptm_hw.py && python3 bench/rcv_analysis.py
+```
+
 ## Requirements
 
 Python 3.13 and the packages in `requirements.txt`, which lists the versions used for the reported
@@ -75,13 +103,18 @@ The tables, statistics, and cost estimates are regenerated from the logs in `res
 retraining:
 
 ```bash
-python3 bench/gen_tables.py        # TU tables
+python3 bench/gen_tables.py        # TU tables (GNN size table: tab_size_tu_gnn.tex)
+python3 bench/fptm_report.py       # Table 1, controls, selection, size (tab_size.tex), window tables
+python3 bench/fptm_textstats.py    # numbers quoted in the text
+python3 bench/fptm_hw.py nosim     # Table 3 and AP simulation table (stored simulation results)
+python3 bench/interp_r1.py         # Section 5.3, Table S5, Fig. 2
+python3 bench/fptm_epochs_report.py  # training-length table
 python3 bench/stats.py             # TU significance tests
 python3 bench/rcv_analysis.py      # motif tables, tests, critical-difference figure
 python3 bench/interp_tests.py      # split-level interpretability tests
 python3 bench/hw_eval.py           # projected inference cost
 python3 bench/hw_sensitivity.py    # cost-model sensitivity cases
-python3 bench/pareto_rcv.py        # accuracy-energy Pareto analysis
+python3 bench/pareto_rcv.py        # accuracy-energy Pareto analysis and Fig. 3 (PLOT_ONLY=1 redraws from pareto_rcv.json)
 ```
 
 `hw_eval.py` and `pareto_rcv.py` also read sequence lengths from the promoter data, so run

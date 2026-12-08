@@ -1,0 +1,215 @@
+apsim MUTAG 0 0
+apsim MUTAG 0 1
+apsim MUTAG 0 2
+apsim MUTAG 0 3
+apsim MUTAG 0 4
+apsim MUTAG 0 5
+apsim MUTAG 0 6
+apsim MUTAG 0 7
+apsim MUTAG 0 8
+apsim MUTAG 0 9
+apsim {'task': 'MUTAG', 'nodes': 18.0, 'exact': 10, 'splits': 10, 'tag_0.0001': 0.0, 'tag_0.0001_sd': 0.0, 'tag_0.001': 2.842170943040401e-15, 'tag_0.001_sd': 2.484519974999767, 'tag_0.01': -4.44444444444444, 'tag_0.01_sd': 14.865653511399612, 'tag_0.05': -8.333333333333329, 'tag_0.05_sd': 18.130187635645246, 'dist_0.001': 0.0, 'dist_0.001_sd': 0.0, 'dist_0.01': -2.777777777777776, 'dist_0.01_sd': 5.121969142940493, 'dist_0.05': -5.555555555555551, 'dist_0.05_sd': 15.515822270854377}
+apsim PTC 0 0
+apsim PTC 0 1
+apsim PTC 0 2
+apsim PTC 0 3
+apsim PTC 0 4
+apsim PTC 0 5
+apsim PTC 0 6
+apsim PTC 0 7
+apsim PTC 0 8
+apsim PTC 0 9
+apsim {'task': 'PTC', 'nodes': 25.435294117647057, 'exact': 10, 'splits': 10, 'tag_0.0001': -1.1764705882352948, 'tag_0.0001_sd': 2.999423243289873, 'tag_0.001': -0.882352941176471, 'tag_0.001_sd': 4.169837317281716, 'tag_0.01': -1.1764705882352948, 'tag_0.01_sd': 7.228356310261475, 'tag_0.05': -2.352941176470588, 'tag_0.05_sd': 7.647058823529413, 'dist_0.001': -0.882352941176471, 'dist_0.001_sd': 1.8832718345390729, 'dist_0.01': -1.1764705882352928, 'dist_0.01_sd': 2.352941176470587, 'dist_0.05': -5.882352941176471, 'dist_0.05_sd': 10.604562574894091}
+apsim PROTEINS 0 0
+apsim PROTEINS 0 1
+apsim PROTEINS 0 2
+apsim PROTEINS 0 3
+apsim PROTEINS 0 4
+apsim PROTEINS 0 5
+apsim PROTEINS 0 6
+apsim PROTEINS 0 7
+apsim PROTEINS 0 8
+apsim PROTEINS 0 9
+apsim {'task': 'PROTEINS', 'nodes': 38.879279279279274, 'exact': 10, 'splits': 10, 'tag_0.0001': 0.0, 'tag_0.0001_sd': 0.0, 'tag_0.001': 0.09009009009008792, 'tag_0.001_sd': 0.2702702702702638, 'tag_0.01': -0.18018018018018153, 'tag_0.01_sd': 0.8826990064083547, 'tag_0.05': -1.3513513513513522, 'tag_0.05_sd': 1.8130280898646967, 'dist_0.001': 0.0, 'dist_0.001_sd': 0.0, 'dist_0.01': 0.0900900900900922, 'dist_0.01_sd': 0.4851499826247308, 'dist_0.05': 0.5405405405405403, 'dist_0.05_sd': 0.9187422547014023}
+apsim NCI1 0 0
+apsim NCI1 0 1
+apsim NCI1 0 2
+apsim NCI1 0 3
+apsim NCI1 0 4
+apsim NCI1 0 5
+apsim NCI1 0 6
+apsim NCI1 0 7
+apsim NCI1 0 8
+apsim NCI1 0 9
+apsim {'task': 'NCI1', 'nodes': 29.865450121654504, 'exact': 10, 'splits': 10, 'tag_0.0001': 0.04866180048661661, 'tag_0.0001_sd': 0.23839316231466495, 'tag_0.001': -0.510948905109494, 'tag_0.001_sd': 1.0175437307214839, 'tag_0.01': -1.192214111922145, 'tag_0.01_sd': 1.9539091496753123, 'tag_0.05': -6.058394160583943, 'tag_0.05_sd': 3.6471199768742966, 'dist_0.001': 0.07299270072992599, 'dist_0.001_sd': 0.5336183016900591, 'dist_0.01': 0.17031630170316064, 'dist_0.01_sd': 1.1772233969248607, 'dist_0.05': -0.3649635036496363, 'dist_0.05_sd': 1.2370534130302866}
+apsim IMDBBINARY 0 0
+apsim IMDBBINARY 0 1
+apsim IMDBBINARY 0 2
+apsim IMDBBINARY 0 3
+apsim IMDBBINARY 0 4
+apsim IMDBBINARY 0 5
+apsim IMDBBINARY 0 6
+apsim IMDBBINARY 0 7
+apsim IMDBBINARY 0 8
+apsim IMDBBINARY 0 9
+apsim {'task': 'IMDBBINARY', 'nodes': 19.773, 'exact': 10, 'splits': 10, 'tag_0.0001': 0.1, 'tag_0.0001_sd': 0.30000000000000004, 'tag_0.001': 0.5, 'tag_0.001_sd': 1.4317821063276353, 'tag_0.01': -0.3, 'tag_0.01_sd': 2.968164415931166, 'tag_0.05': -4.500000000000001, 'tag_0.05_sd': 6.917369442208505, 'dist_0.001': 0.0, 'dist_0.001_sd': 0.6324555320336759, 'dist_0.01': 0.6, 'dist_0.01_sd': 1.6852299546352718, 'dist_0.05': -0.2, 'dist_0.05_sd': 3.0594117081556713}
+apsim IMDBMULTI 0 0
+apsim IMDBMULTI 0 1
+apsim IMDBMULTI 0 2
+apsim IMDBMULTI 0 3
+apsim IMDBMULTI 0 4
+apsim IMDBMULTI 0 5
+apsim IMDBMULTI 0 6
+apsim IMDBMULTI 0 7
+apsim IMDBMULTI 0 8
+apsim IMDBMULTI 0 9
+apsim {'task': 'IMDBMULTI', 'nodes': 13.001333333333335, 'exact': 10, 'splits': 10, 'tag_0.0001': 0.06666666666666643, 'tag_0.0001_sd': 0.5537749241945407, 'tag_0.001': -0.06666666666666785, 'tag_0.001_sd': 1.3148721948877358, 'tag_0.01': -0.533333333333335, 'tag_0.01_sd': 3.4998412662417837, 'tag_0.05': -4.733333333333335, 'tag_0.05_sd': 4.125260934507996, 'dist_0.001': -1.4210854715202005e-15, 'dist_0.001_sd': 0.9428090415820651, 'dist_0.01': -0.5333333333333357, 'dist_0.01_sd': 2.305548862105411, 'dist_0.05': -0.4666666666666693, 'dist_0.05_sd': 3.3072311346166567}
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+apsim Synth-spacing 0 0
+apsim Synth-spacing 0 1
+apsim Synth-spacing 0 2
+apsim Synth-spacing 0 3
+apsim Synth-spacing 0 4
+apsim Synth-spacing 1 0
+apsim Synth-spacing 1 1
+apsim Synth-spacing 1 2
+apsim Synth-spacing 1 3
+apsim Synth-spacing 1 4
+apsim Synth-spacing 2 0
+apsim Synth-spacing 2 1
+apsim Synth-spacing 2 2
+apsim Synth-spacing 2 3
+apsim Synth-spacing 2 4
+apsim {'task': 'Synth-spacing', 'nodes': 100.0, 'exact': 15, 'splits': 15, 'tag_0.0001': -0.13333333333333144, 'tag_0.0001_sd': 0.31150768375280274, 'tag_0.001': -1.944444444444442, 'tag_0.001_sd': 1.678476675625036, 'tag_0.01': -25.288888888888884, 'tag_0.01_sd': 5.509744454202687, 'tag_0.05': -48.16666666666666, 'tag_0.05_sd': 2.3530909538385956, 'dist_0.001': 0.0, 'dist_0.001_sd': 0.0, 'dist_0.01': 9.473903143468002e-16, 'dist_0.01_sd': 0.10540925533894598, 'dist_0.05': 0.011111111111111427, 'dist_0.05_sd': 0.17708197167232176}
+apsim Ecoli-shuf 0 0
+apsim Ecoli-shuf 0 1
+apsim Ecoli-shuf 0 2
+apsim Ecoli-shuf 0 3
+apsim Ecoli-shuf 0 4
+apsim Ecoli-shuf 1 0
+apsim Ecoli-shuf 1 1
+apsim Ecoli-shuf 1 2
+apsim Ecoli-shuf 1 3
+apsim Ecoli-shuf 1 4
+apsim Ecoli-shuf 2 0
+apsim Ecoli-shuf 2 1
+apsim Ecoli-shuf 2 2
+apsim Ecoli-shuf 2 3
+apsim Ecoli-shuf 2 4
+apsim {'task': 'Ecoli-shuf', 'nodes': 81.0, 'exact': 15, 'splits': 15, 'tag_0.0001': 0.0787710293698287, 'tag_0.0001_sd': 1.022867402380779, 'tag_0.001': -1.5311044577511674, 'tag_0.001_sd': 1.695538766039655, 'tag_0.01': -11.565678167474578, 'tag_0.01_sd': 3.696231913960143, 'tag_0.05': -28.128386084972917, 'tag_0.05_sd': 3.2478526286233294, 'dist_0.001': 0.07924626936602881, 'dist_0.001_sd': 0.27677568966191074, 'dist_0.01': -0.2186103982511175, 'dist_0.01_sd': 0.6291861672249907, 'dist_0.05': 0.21777872825777062, 'dist_0.05_sd': 0.7739960893852489}
+apsim MouseTATA-shuf 0 0
+apsim MouseTATA-shuf 0 1
+apsim MouseTATA-shuf 0 2
+apsim MouseTATA-shuf 0 3
+apsim MouseTATA-shuf 0 4
+apsim MouseTATA-shuf 1 0
+apsim MouseTATA-shuf 1 1
+apsim MouseTATA-shuf 1 2
+apsim MouseTATA-shuf 1 3
+apsim MouseTATA-shuf 1 4
+apsim MouseTATA-shuf 2 0
+apsim MouseTATA-shuf 2 1
+apsim MouseTATA-shuf 2 2
+apsim MouseTATA-shuf 2 3
+apsim MouseTATA-shuf 2 4
+apsim {'task': 'MouseTATA-shuf', 'nodes': 251.0, 'exact': 15, 'splits': 15, 'tag_0.0001': -0.3326044371554843, 'tag_0.0001_sd': 0.6611533926948935, 'tag_0.001': -4.973486401530686, 'tag_0.001_sd': 4.940833118672876, 'tag_0.01': -32.206733178442896, 'tag_0.01_sd': 10.185743554742281, 'tag_0.05': -37.8775909981322, 'tag_0.05_sd': 5.922193541257406, 'dist_0.001': 0.012345679012347925, 'dist_0.001_sd': 0.14243940524064705, 'dist_0.01': -0.06136394697280328, 'dist_0.01_sd': 0.275589567129314, 'dist_0.05': -0.1722472780283359, 'dist_0.05_sd': 0.5111769628633828}
+apsim HumanNonTATA-shuf 0 0
+apsim HumanNonTATA-shuf 0 1
+apsim HumanNonTATA-shuf 0 2
+apsim HumanNonTATA-shuf 0 3
+apsim HumanNonTATA-shuf 0 4
+apsim HumanNonTATA-shuf 1 0
+apsim HumanNonTATA-shuf 1 1
+apsim HumanNonTATA-shuf 1 2
+apsim HumanNonTATA-shuf 1 3
+apsim HumanNonTATA-shuf 1 4
+apsim HumanNonTATA-shuf 2 0
+apsim HumanNonTATA-shuf 2 1
+apsim HumanNonTATA-shuf 2 2
+apsim HumanNonTATA-shuf 2 3
+apsim HumanNonTATA-shuf 2 4
+apsim {'task': 'HumanNonTATA-shuf', 'nodes': 251.0, 'exact': 15, 'splits': 15, 'tag_0.0001': -0.2, 'tag_0.0001_sd': 1.0735886514827686, 'tag_0.001': -5.51111111111111, 'tag_0.001_sd': 2.4255329056813895, 'tag_0.01': -22.988888888888887, 'tag_0.01_sd': 6.5062552996859395, 'tag_0.05': -29.84444444444444, 'tag_0.05_sd': 3.427809292129581, 'dist_0.001': -0.044444444444442864, 'dist_0.001_sd': 0.20608041101101518, 'dist_0.01': 0.07777777777777999, 'dist_0.01_sd': 0.49391357268650943, 'dist_0.05': -0.27777777777778, 'dist_0.05_sd': 0.8512880581945743}
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+apsim Ecoli-native 0 0
+apsim Ecoli-native 0 1
+apsim Ecoli-native 0 2
+apsim Ecoli-native 0 3
+apsim Ecoli-native 0 4
+apsim Ecoli-native 1 0
+apsim Ecoli-native 1 1
+apsim Ecoli-native 1 2
+apsim Ecoli-native 1 3
+apsim Ecoli-native 1 4
+apsim Ecoli-native 2 0
+apsim Ecoli-native 2 1
+apsim Ecoli-native 2 2
+apsim Ecoli-native 2 3
+apsim Ecoli-native 2 4
+apsim {'task': 'Ecoli-native', 'nodes': 81.0, 'exact': 15, 'splits': 15, 'tag_0.0001': 0.07815895262929189, 'tag_0.0001_sd': 0.2804941611903245, 'tag_0.001': -0.43402777777778284, 'tag_0.001_sd': 0.5180000579889813, 'tag_0.01': -5.530498515138345, 'tag_0.01_sd': 2.7090775610560973, 'tag_0.05': -31.387677911777494, 'tag_0.05_sd': 20.053376075050526, 'dist_0.001': 0.02605298420976112, 'dist_0.001_sd': 0.1518554750713237, 'dist_0.01': -0.034710904679126506, 'dist_0.01_sd': 0.22032305513527603, 'dist_0.05': 0.06078652397508127, 'dist_0.05_sd': 0.3739739859321172}
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+apsim Bsub-native 0 0
+apsim Bsub-native 0 1
+apsim Bsub-native 0 2
+apsim Bsub-native 0 3
+apsim Bsub-native 0 4
+apsim Bsub-native 1 0
+apsim Bsub-native 1 1
+apsim Bsub-native 1 2
+apsim Bsub-native 1 3
+apsim Bsub-native 1 4
+apsim Bsub-native 2 0
+apsim Bsub-native 2 1
+apsim Bsub-native 2 2
+apsim Bsub-native 2 3
+apsim Bsub-native 2 4
+apsim {'task': 'Bsub-native', 'nodes': 81.0, 'exact': 15, 'splits': 15, 'tag_0.0001': -0.0971466489714686, 'tag_0.0001_sd': 0.38698310475271425, 'tag_0.001': -0.680203494802034, 'tag_0.001_sd': 1.1113245598520645, 'tag_0.01': -8.206060606060605, 'tag_0.01_sd': 2.831658055206466, 'tag_0.05': -25.032161026321607, 'tag_0.05_sd': 12.473160383263993, 'dist_0.001': -0.04839637248396495, 'dist_0.001_sd': 0.22497736934271426, 'dist_0.01': -0.0243309002433089, 'dist_0.01_sd': 0.409244783306436, 'dist_0.05': -0.31497456314974764, 'dist_0.05_sd': 0.7734605193486191}
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+apsim MouseTATA-native 0 0
+apsim MouseTATA-native 0 1
+apsim MouseTATA-native 0 2
+apsim MouseTATA-native 0 3
+apsim MouseTATA-native 0 4
+apsim MouseTATA-native 1 0
+apsim MouseTATA-native 1 1
+apsim MouseTATA-native 1 2
+apsim MouseTATA-native 1 3
+apsim MouseTATA-native 1 4
+apsim MouseTATA-native 2 0
+apsim MouseTATA-native 2 1
+apsim MouseTATA-native 2 2
+apsim MouseTATA-native 2 3
+apsim MouseTATA-native 2 4
+apsim {'task': 'MouseTATA-native', 'nodes': 251.0, 'exact': 15, 'splits': 15, 'tag_0.0001': -0.3079805289734954, 'tag_0.0001_sd': 0.6523702207086809, 'tag_0.001': -2.7820331807754295, 'tag_0.001_sd': 1.114910027209996, 'tag_0.01': -28.887850616029265, 'tag_0.01_sd': 4.157496083252359, 'tag_0.05': -35.992569907214786, 'tag_0.05_sd': 2.0738550737349186, 'dist_0.001': -0.08623727642081937, 'dist_0.001_sd': 0.2929045672789771, 'dist_0.01': -0.11088299422735398, 'dist_0.01_sd': 0.33571781364127157, 'dist_0.05': -0.12338774034690138, 'dist_0.05_sd': 0.6699744559834986}
+MUTAG {'task': 'MUTAG', 'N': 18, 'nJ': 0.164, 'ns': 162.375, 'S': 93.3, 'S_per_clause': 0.886, 'empty': 19.4, 'empty_frac': 0.139, 'contra_frac': 0.231, 'dead_frac': 0.169, 'S_naive': 146.1, 'acc1': 78.889, 'kbit': 2.8, 'flat_nJ': 0.093, 'gtmC_nJ': 0.205, 'acc': 77.593, 'flat_acc': 75.556, 'flat_acc1': 76.111, 'acc1_sd': 10.482, 'flat_acc1_sd': 9.954, 'dig_nJ': 0.474, 'meas_share': 0.02}
+PTC {'task': 'PTC', 'N': 26, 'nJ': 0.809, 'ns': 443.103, 'S': 1035.7, 'S_per_clause': 5.205, 'empty': 0.2, 'empty_frac': 0.003, 'contra_frac': 0.584, 'dead_frac': 0.047, 'S_naive': 1312.2, 'acc1': 57.353, 'kbit': 7.936, 'flat_nJ': 0.15, 'gtmC_nJ': 0.377, 'acc': 54.216, 'flat_acc': 56.961, 'flat_acc1': 57.059, 'acc1_sd': 9.777, 'flat_acc1_sd': 4.957, 'dig_nJ': 1.334, 'meas_share': 0.119}
+PROTEINS {'task': 'PROTEINS', 'N': 39, 'nJ': 0.626, 'ns': 380.99, 'S': 247.4, 'S_per_clause': 1.302, 'empty': 6.5, 'empty_frac': 0.024, 'contra_frac': 0.756, 'dead_frac': 0.047, 'S_naive': 628.6, 'acc1': 70.901, 'kbit': 3.244, 'flat_nJ': 0.374, 'gtmC_nJ': 0.654, 'acc': 70.991, 'flat_acc': 75.315, 'flat_acc1': 74.865, 'acc1_sd': 6.017, 'flat_acc1_sd': 6.937, 'dig_nJ': 1.287, 'meas_share': 0.019}
+NCI1 {'task': 'NCI1', 'N': 30, 'nJ': 1.716, 'ns': 568.082, 'S': 1351.1, 'S_per_clause': 4.942, 'empty': 0.0, 'empty_frac': 0.0, 'contra_frac': 0.47, 'dead_frac': 0.009, 'S_naive': 1583.6, 'acc1': 65.864, 'kbit': 28.82, 'flat_nJ': 0.229, 'gtmC_nJ': 0.878, 'acc': 66.221, 'flat_acc': 69.959, 'flat_acc1': 70.097, 'acc1_sd': 2.858, 'flat_acc1_sd': 3.02, 'dig_nJ': 4.901, 'meas_share': 0.189}
+IMDBBINARY {'task': 'IMDBBINARY', 'N': 20, 'nJ': 1.301, 'ns': 349.573, 'S': 931.2, 'S_per_clause': 3.677, 'empty': 0.3, 'empty_frac': 0.001, 'contra_frac': 0.277, 'dead_frac': 0.013, 'S_naive': 1017.0, 'acc1': 69.0, 'kbit': 23.924, 'flat_nJ': 0.515, 'gtmC_nJ': 0.895, 'acc': 69.933, 'flat_acc': 71.667, 'flat_acc1': 71.4, 'acc1_sd': 2.28, 'flat_acc1_sd': 4.964, 'dig_nJ': 2.956, 'meas_share': 0.119}
+IMDBMULTI {'task': 'IMDBMULTI', 'N': 13, 'nJ': 0.738, 'ns': 257.562, 'S': 873.2, 'S_per_clause': 3.106, 'empty': 16.9, 'empty_frac': 0.035, 'contra_frac': 0.246, 'dead_frac': 0.012, 'S_naive': 973.4, 'acc1': 48.2, 'kbit': 48.234, 'flat_nJ': 0.606, 'gtmC_nJ': 0.562, 'acc': 48.156, 'flat_acc': 50.444, 'flat_acc1': 50.267, 'acc1_sd': 4.733, 'flat_acc1_sd': 3.415, 'dig_nJ': 3.203, 'meas_share': 0.166}
+Synth-spacing {'task': 'Synth-spacing', 'N': 100, 'nJ': 2.071, 'ns': 881.947, 'S': 156.2, 'S_per_clause': 3.905, 'empty': 0.0, 'empty_frac': 0.0, 'contra_frac': 0.09, 'dead_frac': 0.0, 'S_naive': 160.0, 'acc1': 99.578, 'kbit': 8.28, 'flat_nJ': 0.448, 'gtmC_nJ': 1.957, 'acc': 99.556, 'flat_acc': 51.144, 'flat_acc1': 51.289, 'acc1_sd': 0.264, 'flat_acc1_sd': 1.767, 'dig_nJ': 6.644, 'meas_share': 0.154}
+Ecoli-shuf {'task': 'Ecoli-shuf', 'N': 81, 'nJ': 1.992, 'ns': 1193.579, 'S': 1226.0, 'S_per_clause': 3.675, 'empty': 0.0, 'empty_frac': 0.0, 'contra_frac': 0.291, 'dead_frac': 0.001, 'S_naive': 1333.333, 'acc1': 79.758, 'kbit': 26.333, 'flat_nJ': 0.344, 'gtmC_nJ': 1.315, 'acc': 79.255, 'flat_acc': 68.711, 'flat_acc1': 69.031, 'acc1_sd': 1.828, 'flat_acc1_sd': 2.228, 'dig_nJ': 10.828, 'meas_share': 0.397}
+MouseTATA-shuf {'task': 'MouseTATA-shuf', 'N': 251, 'nJ': 8.326, 'ns': 4131.1, 'S': 1886.867, 'S_per_clause': 5.765, 'empty': 0.0, 'empty_frac': 0.0, 'contra_frac': 0.564, 'dead_frac': 0.001, 'S_naive': 2613.333, 'acc1': 89.944, 'kbit': 26.547, 'flat_nJ': 1.235, 'gtmC_nJ': 3.178, 'acc': 89.8, 'flat_acc': 87.556, 'flat_acc1': 87.273, 'acc1_sd': 1.501, 'flat_acc1_sd': 1.354, 'dig_nJ': 33.531, 'meas_share': 0.429}
+HumanNonTATA-shuf {'task': 'HumanNonTATA-shuf', 'N': 251, 'nJ': 23.352, 'ns': 4792.633, 'S': 2474.667, 'S_per_clause': 7.705, 'empty': 0.0, 'empty_frac': 0.0, 'contra_frac': 0.158, 'dead_frac': 0.0, 'S_naive': 2560.0, 'acc1': 80.922, 'kbit': 74.707, 'flat_nJ': 1.241, 'gtmC_nJ': 9.005, 'acc': 80.393, 'flat_acc': 74.689, 'flat_acc1': 74.678, 'acc1_sd': 1.539, 'flat_acc1_sd': 1.547, 'dig_nJ': 85.461, 'meas_share': 0.534}
+Ecoli-native {'task': 'Ecoli-native', 'N': 81, 'nJ': 1.667, 'ns': 1144.704, 'S': 1116.333, 'S_per_clause': 3.643, 'empty': 0.0, 'empty_frac': 0.0, 'contra_frac': 0.321, 'dead_frac': 0.0, 'S_naive': 1226.667, 'acc1': 93.87, 'kbit': 24.227, 'flat_nJ': 0.38, 'gtmC_nJ': 1.751, 'acc': 93.963, 'flat_acc': 89.421, 'flat_acc1': 89.607, 'acc1_sd': 0.711, 'flat_acc1_sd': 0.684, 'dig_nJ': 10.04, 'meas_share': 0.402}
+Bsub-native {'task': 'Bsub-native', 'N': 81, 'nJ': 2.74, 'ns': 1209.621, 'S': 1262.0, 'S_per_clause': 4.445, 'empty': 0.0, 'empty_frac': 0.0, 'contra_frac': 0.183, 'dead_frac': 0.0, 'S_naive': 1386.667, 'acc1': 92.109, 'kbit': 33.92, 'flat_nJ': 0.31, 'gtmC_nJ': 1.717, 'acc': 91.778, 'flat_acc': 87.287, 'flat_acc1': 87.4, 'acc1_sd': 2.125, 'flat_acc1_sd': 1.899, 'dig_nJ': 13.4, 'meas_share': 0.432}
+MouseTATA-native {'task': 'MouseTATA-native', 'N': 251, 'nJ': 5.083, 'ns': 3254.033, 'S': 1107.733, 'S_per_clause': 3.459, 'empty': 0.0, 'empty_frac': 0.0, 'contra_frac': 0.448, 'dead_frac': 0.002, 'S_naive': 1280.0, 'acc1': 85.98, 'kbit': 25.28, 'flat_nJ': 1.141, 'gtmC_nJ': 4.654, 'acc': 85.43, 'flat_acc': 85.774, 'flat_acc1': 85.733, 'acc1_sd': 2.104, 'flat_acc1_sd': 1.913, 'dig_nJ': 32.309, 'meas_share': 0.406}

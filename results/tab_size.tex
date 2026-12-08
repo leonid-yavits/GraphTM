@@ -1,12 +1,22 @@
-\begin{tabular}{lcccccc}
+\begin{tabular}{lccccccccc}
 \toprule
-Model & MUTAG & PTC & PROTEINS & NCI1 & IMDB-B & IMDB-M \\
+& \multicolumn{3}{c}{GraphTM, $C$ selected} & \multicolumn{3}{c}{Graph FPTM} & & \multicolumn{2}{c}{Sparse (kbit)} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){9-10}
+Task & Acc. (\%) & Clauses & kbit & Acc. (\%) & Clauses & kbit & Ratio & GraphTM & G-FPTM \\
 \midrule
-Bag-of-labels LR (fp32) & 0.3 & 0.6 & 0.1 & 1.2 & 2.1 & 5.8 \\
-GCN (fp32) & 551 & 576 & 543 & 612 & 670 & 660 \\
-GraphSAGE (fp32) & 827 & 877 & 811 & 950 & 1065 & 1043 \\
-GIN (fp32) & 998 & 1023 & 990 & 1062 & 1121 & 1118 \\
-GraphTM, dense masks & 18 & 25 & 9.4 & 549 & 573 & 70 \\
-GraphTM-thr, dense masks & 18 & 29 & 14 & 49 & 72 & 70 \\
+MUTAG & 79.4 & 150 & 5.0 & 78.9 & 120 & 2.8 & 1.79 & 4.1 & 5.0 \\
+PTC & 57.1 & 164 & 9.7 & 57.4 & 160 & 7.9 & 1.22 & 5.0 & 17.3 \\
+PROTEINS & 72.5 & 242 & 6.7 & 70.9 & 196 & 3.2 & 2.06 & 6.3 & 7.0 \\
+NCI1 & 64.9 & 410 & 40.2 & 65.9 & 340 & 28.8 & 1.39 & 12.2 & 43.4 \\
+IMDB-B & 70.5 & 318 & 46.2 & 69.0 & 180 & 23.9 & 1.93 & 10.0 & 25.4 \\
+IMDB-M & 46.6 & 350 & 49.4 & 48.2 & 402 & 48.2 & 1.02 & 15.5 & 44.6 \\
+\midrule
+Synthetic gap & 99.7 & 81 & 17.9 & 99.6 & 40 & 8.3 & 2.17 & 6.2 & 6.7 \\
+E.\,coli, shuf. & 72.2 & 429 & 46.6 & 79.8 & 333 & 26.3 & 1.77 & 35.2 & 44.9 \\
+Mouse TATA, shuf. & 82.6 & 400 & 37.5 & 89.9 & 333 & 26.5 & 1.41 & 31.4 & 57.3 \\
+Human non-TATA, shuf. & 71.9 & 480 & 67.2 & 80.9 & 360 & 74.7 & 0.90 & 33.3 & 73.2 \\
+E.\,coli, native & 91.8 & 500 & 65.3 & 93.9 & 307 & 24.2 & 2.70 & 44.0 & 41.7 \\
+B.\,subtilis, native & 89.9 & 460 & 59.9 & 92.1 & 267 & 33.9 & 1.76 & 39.7 & 41.1 \\
+Mouse TATA, native & 78.0 & 500 & 47.0 & 86.0 & 320 & 25.3 & 1.86 & 37.4 & 44.6 \\
 \bottomrule
 \end{tabular}

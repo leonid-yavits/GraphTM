@@ -1,0 +1,204 @@
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+ts Ecoli-native 0 0
+ts Ecoli-native 0 1
+ts Ecoli-native 0 2
+ts Ecoli-native 0 3
+ts Ecoli-native 0 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+ts Ecoli-native 1 0
+ts Ecoli-native 1 1
+ts Ecoli-native 1 2
+ts Ecoli-native 1 3
+ts Ecoli-native 1 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+ts Ecoli-native 2 0
+ts Ecoli-native 2 1
+ts Ecoli-native 2 2
+ts Ecoli-native 2 3
+ts Ecoli-native 2 4
+ts IMDBBINARY 0
+ts IMDBBINARY 1
+ts IMDBBINARY 2
+ts IMDBBINARY 3
+ts IMDBBINARY 4
+ts IMDBBINARY 5
+ts IMDBBINARY 6
+ts IMDBBINARY 7
+ts IMDBBINARY 8
+ts IMDBBINARY 9
+ts IMDBMULTI 0
+ts IMDBMULTI 1
+ts IMDBMULTI 2
+ts IMDBMULTI 3
+ts IMDBMULTI 4
+ts IMDBMULTI 5
+ts IMDBMULTI 6
+ts IMDBMULTI 7
+ts IMDBMULTI 8
+ts IMDBMULTI 9
+tsx MouseTATA-shuf 0 0
+tsx MouseTATA-shuf 0 1
+tsx MouseTATA-shuf 0 2
+tsx MouseTATA-shuf 0 3
+tsx MouseTATA-shuf 0 4
+tsx MouseTATA-shuf 1 0
+tsx MouseTATA-shuf 1 1
+tsx MouseTATA-shuf 1 2
+tsx MouseTATA-shuf 1 3
+tsx MouseTATA-shuf 1 4
+tsx MouseTATA-shuf 2 0
+tsx MouseTATA-shuf 2 1
+tsx MouseTATA-shuf 2 2
+tsx MouseTATA-shuf 2 3
+tsx MouseTATA-shuf 2 4
+tsx Ecoli-shuf 0 0
+tsx Ecoli-shuf 0 1
+tsx Ecoli-shuf 0 2
+tsx Ecoli-shuf 0 3
+tsx Ecoli-shuf 0 4
+tsx Ecoli-shuf 1 0
+tsx Ecoli-shuf 1 1
+tsx Ecoli-shuf 1 2
+tsx Ecoli-shuf 1 3
+tsx Ecoli-shuf 1 4
+tsx Ecoli-shuf 2 0
+tsx Ecoli-shuf 2 1
+tsx Ecoli-shuf 2 2
+tsx Ecoli-shuf 2 3
+tsx Ecoli-shuf 2 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+tsx Ecoli-native 0 0
+tsx Ecoli-native 0 1
+tsx Ecoli-native 0 2
+tsx Ecoli-native 0 3
+tsx Ecoli-native 0 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+tsx Ecoli-native 1 0
+tsx Ecoli-native 1 1
+tsx Ecoli-native 1 2
+tsx Ecoli-native 1 3
+tsx Ecoli-native 1 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+tsx Ecoli-native 2 0
+tsx Ecoli-native 2 1
+tsx Ecoli-native 2 2
+tsx Ecoli-native 2 3
+tsx Ecoli-native 2 4
+tsx IMDBBINARY 0
+tsx IMDBBINARY 1
+tsx IMDBBINARY 2
+tsx IMDBBINARY 3
+tsx IMDBBINARY 4
+tsx IMDBBINARY 5
+tsx IMDBBINARY 6
+tsx IMDBBINARY 7
+tsx IMDBBINARY 8
+tsx IMDBBINARY 9
+tsx IMDBMULTI 0
+tsx IMDBMULTI 1
+tsx IMDBMULTI 2
+tsx IMDBMULTI 3
+tsx IMDBMULTI 4
+tsx IMDBMULTI 5
+tsx IMDBMULTI 6
+tsx IMDBMULTI 7
+tsx IMDBMULTI 8
+tsx IMDBMULTI 9
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+tsx Synth-spacing 0 0
+tsx Synth-spacing 0 1
+tsx Synth-spacing 0 2
+tsx Synth-spacing 0 3
+tsx Synth-spacing 0 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+tsx Synth-spacing 1 0
+tsx Synth-spacing 1 1
+tsx Synth-spacing 1 2
+tsx Synth-spacing 1 3
+tsx Synth-spacing 1 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+tsx Synth-spacing 2 0
+tsx Synth-spacing 2 1
+tsx Synth-spacing 2 2
+tsx Synth-spacing 2 3
+tsx Synth-spacing 2 4
+tsseeds MouseTATA-shuf 0 0
+tsseeds MouseTATA-shuf 0 1
+tsseeds MouseTATA-shuf 0 2
+tsseeds MouseTATA-shuf 0 3
+tsseeds MouseTATA-shuf 0 4
+tsseeds MouseTATA-shuf 1 0
+tsseeds MouseTATA-shuf 1 1
+tsseeds MouseTATA-shuf 1 2
+tsseeds MouseTATA-shuf 1 3
+tsseeds MouseTATA-shuf 1 4
+tsseeds MouseTATA-shuf 2 0
+tsseeds MouseTATA-shuf 2 1
+tsseeds MouseTATA-shuf 2 2
+tsseeds MouseTATA-shuf 2 3
+tsseeds MouseTATA-shuf 2 4
+tsseeds Ecoli-shuf 0 0
+tsseeds Ecoli-shuf 0 1
+tsseeds Ecoli-shuf 0 2
+tsseeds Ecoli-shuf 0 3
+tsseeds Ecoli-shuf 0 4
+tsseeds Ecoli-shuf 1 0
+tsseeds Ecoli-shuf 1 1
+tsseeds Ecoli-shuf 1 2
+tsseeds Ecoli-shuf 1 3
+tsseeds Ecoli-shuf 1 4
+tsseeds Ecoli-shuf 2 0
+tsseeds Ecoli-shuf 2 1
+tsseeds Ecoli-shuf 2 2
+tsseeds Ecoli-shuf 2 3
+tsseeds Ecoli-shuf 2 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+tsseeds Ecoli-native 0 0
+tsseeds Ecoli-native 0 1
+tsseeds Ecoli-native 0 2
+tsseeds Ecoli-native 0 3
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+tsseeds Ecoli-native 1 0
+tsseeds Ecoli-native 1 1
+tsseeds Ecoli-native 1 2
+tsseeds Ecoli-native 1 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+tsseeds Ecoli-native 2 0
+tsseeds Ecoli-native 2 1
+tsseeds Ecoli-native 2 2
+tsseeds Ecoli-native 2 3
+tsseeds Ecoli-native 2 4
+tsseeds IMDBBINARY 0
+tsseeds IMDBBINARY 1
+tsseeds IMDBBINARY 4
+tsseeds IMDBBINARY 5
+tsseeds IMDBBINARY 6
+tsseeds IMDBBINARY 7
+tsseeds IMDBBINARY 8
+tsseeds IMDBMULTI 0
+tsseeds IMDBMULTI 1
+tsseeds IMDBMULTI 3
+tsseeds IMDBMULTI 4
+tsseeds IMDBMULTI 5
+tsseeds IMDBMULTI 6
+tsseeds IMDBMULTI 8
+tsseeds IMDBMULTI 9
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+LANE_DONE

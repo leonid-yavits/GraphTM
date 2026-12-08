@@ -1,0 +1,15 @@
+{"dataset": "HumanNonTATA-shuf", "model": "gkm-SVM", "rep": 0, "fold": 0, "val": 0.8916666666666667, "feat": "g8k4", "C": 1, "n_sv": 1414, "test": 0.83, "train_time_s": 0.9207966327667236}
+{"dataset": "HumanNonTATA-shuf", "model": "gkm-SVM", "rep": 0, "fold": 1, "val": 0.8625, "feat": "g8k4", "C": 1, "n_sv": 1416, "test": 0.83, "train_time_s": 0.8980722427368164}
+{"dataset": "HumanNonTATA-shuf", "model": "gkm-SVM", "rep": 0, "fold": 2, "val": 0.8416666666666667, "feat": "g6k4", "C": 1, "n_sv": 1435, "test": 0.81, "train_time_s": 0.9042387008666992}
+{"dataset": "HumanNonTATA-shuf", "model": "gkm-SVM", "rep": 0, "fold": 3, "val": 0.8333333333333334, "feat": "g8k4", "C": 1, "n_sv": 1414, "test": 0.84, "train_time_s": 0.8822333812713623}
+{"dataset": "HumanNonTATA-shuf", "model": "gkm-SVM", "rep": 0, "fold": 4, "val": 0.8166666666666667, "feat": "g8k4", "C": 10, "n_sv": 1026, "test": 0.815, "train_time_s": 0.834364652633667}
+{"dataset": "HumanNonTATA-shuf", "model": "gkm-SVM", "rep": 1, "fold": 0, "val": 0.8583333333333333, "feat": "g8k4", "C": 1, "n_sv": 1418, "test": 0.8316666666666667, "train_time_s": 0.8576271533966064}
+{"dataset": "HumanNonTATA-shuf", "model": "gkm-SVM", "rep": 1, "fold": 1, "val": 0.8375, "feat": "g6k4", "C": 10, "n_sv": 1045, "test": 0.8233333333333334, "train_time_s": 0.88558030128479}
+{"dataset": "HumanNonTATA-shuf", "model": "gkm-SVM", "rep": 1, "fold": 2, "val": 0.825, "feat": "g8k4", "C": 10, "n_sv": 1041, "test": 0.8183333333333334, "train_time_s": 0.9517045021057129}
+{"dataset": "HumanNonTATA-shuf", "model": "gkm-SVM", "rep": 1, "fold": 3, "val": 0.8625, "feat": "g8k4", "C": 1, "n_sv": 1413, "test": 0.84, "train_time_s": 0.925745964050293}
+{"dataset": "HumanNonTATA-shuf", "model": "gkm-SVM", "rep": 1, "fold": 4, "val": 0.8375, "feat": "g8k4", "C": 1, "n_sv": 1430, "test": 0.8533333333333334, "train_time_s": 0.83408522605896}
+{"dataset": "HumanNonTATA-shuf", "model": "gkm-SVM", "rep": 2, "fold": 0, "val": 0.8291666666666667, "feat": "g8k4", "C": 10, "n_sv": 1029, "test": 0.8216666666666667, "train_time_s": 0.8261523246765137}
+{"dataset": "HumanNonTATA-shuf", "model": "gkm-SVM", "rep": 2, "fold": 1, "val": 0.825, "feat": "g8k4", "C": 10, "n_sv": 1077, "test": 0.84, "train_time_s": 0.8509745597839355}
+{"dataset": "HumanNonTATA-shuf", "model": "gkm-SVM", "rep": 2, "fold": 2, "val": 0.8458333333333333, "feat": "g8k4", "C": 1, "n_sv": 1434, "test": 0.8466666666666667, "train_time_s": 0.9028313159942627}
+{"dataset": "HumanNonTATA-shuf", "model": "gkm-SVM", "rep": 2, "fold": 3, "val": 0.875, "feat": "g8k4", "C": 1, "n_sv": 1417, "test": 0.8566666666666667, "train_time_s": 0.8625023365020752}
+{"dataset": "HumanNonTATA-shuf", "model": "gkm-SVM", "rep": 2, "fold": 4, "val": 0.8833333333333333, "feat": "g8k4", "C": 1, "n_sv": 1421, "test": 0.8316666666666667, "train_time_s": 0.9328856468200684}

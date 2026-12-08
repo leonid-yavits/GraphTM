@@ -1,0 +1,186 @@
+{
+ "margin": 47,
+ "clauses": [
+  {
+   "j": 4,
+   "vote": 2,
+   "n": 25,
+   "failed": 2,
+   "pos": -9,
+   "bin_fail": false,
+   "contra": false
+  },
+  {
+   "j": 52,
+   "vote": 2,
+   "n": 24,
+   "failed": 2,
+   "pos": -9,
+   "bin_fail": false,
+   "contra": false
+  },
+  {
+   "j": 33,
+   "vote": 2,
+   "n": 23,
+   "failed": 2,
+   "pos": -11,
+   "bin_fail": false,
+   "contra": false
+  },
+  {
+   "j": 82,
+   "vote": 2,
+   "n": 26,
+   "failed": 2,
+   "pos": -9,
+   "bin_fail": true,
+   "contra": true
+  },
+  {
+   "j": 14,
+   "vote": 3,
+   "n": 24,
+   "failed": 1,
+   "pos": -10,
+   "bin_fail": false,
+   "contra": false
+  },
+  {
+   "j": 65,
+   "vote": 1,
+   "n": 20,
+   "failed": 3,
+   "pos": 11,
+   "bin_fail": true,
+   "contra": true
+  },
+  {
+   "j": 54,
+   "vote": 2,
+   "n": 18,
+   "failed": 2,
+   "pos": -9,
+   "bin_fail": false,
+   "contra": true
+  },
+  {
+   "j": 84,
+   "vote": 1,
+   "n": 20,
+   "failed": 3,
+   "pos": -23,
+   "bin_fail": true,
+   "contra": true
+  },
+  {
+   "j": 34,
+   "vote": 1,
+   "n": 19,
+   "failed": 3,
+   "pos": -47,
+   "bin_fail": true,
+   "contra": true
+  },
+  {
+   "j": 24,
+   "vote": 3,
+   "n": 21,
+   "failed": 1,
+   "pos": -8,
+   "bin_fail": false,
+   "contra": false
+  },
+  {
+   "j": 13,
+   "vote": 2,
+   "n": 21,
+   "failed": 2,
+   "pos": -23,
+   "bin_fail": true,
+   "contra": false
+  },
+  {
+   "j": 60,
+   "vote": 1,
+   "n": 17,
+   "failed": 3,
+   "pos": -9,
+   "bin_fail": false,
+   "contra": true
+  },
+  {
+   "j": 27,
+   "vote": 2,
+   "n": 17,
+   "failed": 2,
+   "pos": -11,
+   "bin_fail": true,
+   "contra": true
+  },
+  {
+   "j": 88,
+   "vote": 2,
+   "n": 21,
+   "failed": 2,
+   "pos": -17,
+   "bin_fail": true,
+   "contra": false
+  },
+  {
+   "j": 50,
+   "vote": 2,
+   "n": 21,
+   "failed": 2,
+   "pos": 2,
+   "bin_fail": true,
+   "contra": false
+  },
+  {
+   "j": 30,
+   "vote": 1,
+   "n": 18,
+   "failed": 3,
+   "pos": -34,
+   "bin_fail": true,
+   "contra": false
+  },
+  {
+   "j": 59,
+   "vote": 2,
+   "n": 23,
+   "failed": 2,
+   "pos": -2,
+   "bin_fail": true,
+   "contra": false
+  },
+  {
+   "j": 35,
+   "vote": 2,
+   "n": 17,
+   "failed": 2,
+   "pos": -56,
+   "bin_fail": true,
+   "contra": true
+  },
+  {
+   "j": 26,
+   "vote": 2,
+   "n": 20,
+   "failed": 2,
+   "pos": -47,
+   "bin_fail": false,
+   "contra": true
+  },
+  {
+   "j": 76,
+   "vote": 1,
+   "n": 18,
+   "failed": 3,
+   "pos": -9,
+   "bin_fail": false,
+   "contra": true
+  }
+ ],
+ "seq": "ATAGAAAGGAGTAAAAAACCACATCAATTAGCTGTATAAAAGAATTTCTACAGTGATTGTAAGGTTTTTTTTATTCCTCCC"
+}

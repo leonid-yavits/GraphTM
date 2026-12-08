@@ -1,0 +1,15 @@
+{"dataset": "Bsub-native", "model": "Cons-LR", "rep": 0, "fold": 0, "val": 0.8909090909090909, "C": 10, "test": 0.8654545454545455, "train_time_s": 0.07200121879577637}
+{"dataset": "Bsub-native", "model": "Cons-LR", "rep": 0, "fold": 1, "val": 0.9, "C": 1, "test": 0.8981818181818182, "train_time_s": 0.06462311744689941}
+{"dataset": "Bsub-native", "model": "Cons-LR", "rep": 0, "fold": 2, "val": 0.9090909090909091, "C": 0.1, "test": 0.8727272727272727, "train_time_s": 0.06992101669311523}
+{"dataset": "Bsub-native", "model": "Cons-LR", "rep": 0, "fold": 3, "val": 0.8909090909090909, "C": 0.1, "test": 0.9051094890510949, "train_time_s": 0.05828356742858887}
+{"dataset": "Bsub-native", "model": "Cons-LR", "rep": 0, "fold": 4, "val": 0.9, "C": 0.1, "test": 0.8905109489051095, "train_time_s": 0.06610345840454102}
+{"dataset": "Bsub-native", "model": "Cons-LR", "rep": 1, "fold": 0, "val": 0.8545454545454545, "C": 1, "test": 0.8909090909090909, "train_time_s": 0.058327436447143555}
+{"dataset": "Bsub-native", "model": "Cons-LR", "rep": 1, "fold": 1, "val": 0.8818181818181818, "C": 0.1, "test": 0.9090909090909091, "train_time_s": 0.06403565406799316}
+{"dataset": "Bsub-native", "model": "Cons-LR", "rep": 1, "fold": 2, "val": 0.9, "C": 0.1, "test": 0.88, "train_time_s": 0.0648190975189209}
+{"dataset": "Bsub-native", "model": "Cons-LR", "rep": 1, "fold": 3, "val": 0.9, "C": 0.01, "test": 0.8686131386861314, "train_time_s": 0.0841209888458252}
+{"dataset": "Bsub-native", "model": "Cons-LR", "rep": 1, "fold": 4, "val": 0.8818181818181818, "C": 0.1, "test": 0.8832116788321168, "train_time_s": 0.09288644790649414}
+{"dataset": "Bsub-native", "model": "Cons-LR", "rep": 2, "fold": 0, "val": 0.8727272727272727, "C": 0.1, "test": 0.8872727272727273, "train_time_s": 0.0957190990447998}
+{"dataset": "Bsub-native", "model": "Cons-LR", "rep": 2, "fold": 1, "val": 0.9090909090909091, "C": 1, "test": 0.8872727272727273, "train_time_s": 0.07338285446166992}
+{"dataset": "Bsub-native", "model": "Cons-LR", "rep": 2, "fold": 2, "val": 0.9090909090909091, "C": 0.01, "test": 0.8836363636363637, "train_time_s": 0.0649862289428711}
+{"dataset": "Bsub-native", "model": "Cons-LR", "rep": 2, "fold": 3, "val": 0.8818181818181818, "C": 0.1, "test": 0.8868613138686131, "train_time_s": 0.07113218307495117}
+{"dataset": "Bsub-native", "model": "Cons-LR", "rep": 2, "fold": 4, "val": 0.8909090909090909, "C": 0.1, "test": 0.9014598540145985, "train_time_s": 0.06400728225708008}

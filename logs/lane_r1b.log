@@ -1,0 +1,158 @@
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+ctrl MouseTATA-native 0 0
+ctrl MouseTATA-native 0 1
+ctrl MouseTATA-native 0 2
+ctrl MouseTATA-native 0 3
+ctrl MouseTATA-native 0 4
+ctrl MouseTATA-native 1 0
+ctrl MouseTATA-native 1 1
+ctrl MouseTATA-native 1 2
+ctrl MouseTATA-native 1 3
+ctrl MouseTATA-native 1 4
+ctrl MouseTATA-native 2 0
+ctrl MouseTATA-native 2 1
+ctrl MouseTATA-native 2 2
+ctrl MouseTATA-native 2 3
+ctrl MouseTATA-native 2 4
+ctrl MouseTATA-shuf 0 0
+ctrl MouseTATA-shuf 0 1
+ctrl MouseTATA-shuf 0 2
+ctrl MouseTATA-shuf 0 3
+ctrl MouseTATA-shuf 0 4
+ctrl MouseTATA-shuf 1 0
+ctrl MouseTATA-shuf 1 1
+ctrl MouseTATA-shuf 1 2
+ctrl MouseTATA-shuf 1 3
+ctrl MouseTATA-shuf 1 4
+ctrl MouseTATA-shuf 2 0
+ctrl MouseTATA-shuf 2 1
+ctrl MouseTATA-shuf 2 2
+ctrl MouseTATA-shuf 2 3
+ctrl MouseTATA-shuf 2 4
+ctrl Ecoli-shuf 0 0
+ctrl Ecoli-shuf 0 1
+ctrl Ecoli-shuf 0 2
+ctrl Ecoli-shuf 0 3
+ctrl Ecoli-shuf 0 4
+ctrl Ecoli-shuf 1 0
+ctrl Ecoli-shuf 1 1
+ctrl Ecoli-shuf 1 2
+ctrl Ecoli-shuf 1 3
+ctrl Ecoli-shuf 1 4
+ctrl Ecoli-shuf 2 0
+ctrl Ecoli-shuf 2 1
+ctrl Ecoli-shuf 2 2
+ctrl Ecoli-shuf 2 3
+ctrl Ecoli-shuf 2 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+ctrl Synth-spacing 0 0
+ctrl Synth-spacing 0 1
+ctrl Synth-spacing 0 2
+ctrl Synth-spacing 0 3
+ctrl Synth-spacing 0 4
+ctrl Synth-spacing 1 0
+ctrl Synth-spacing 1 1
+ctrl Synth-spacing 1 2
+ctrl Synth-spacing 1 3
+ctrl Synth-spacing 1 4
+ctrl Synth-spacing 2 0
+ctrl Synth-spacing 2 1
+ctrl Synth-spacing 2 2
+ctrl Synth-spacing 2 3
+ctrl Synth-spacing 2 4
+ctrl NCI1 0 0
+ctrl NCI1 0 1
+ctrl NCI1 0 2
+ctrl NCI1 0 3
+ctrl NCI1 0 4
+ctrl NCI1 0 5
+ctrl NCI1 0 6
+ctrl NCI1 0 7
+ctrl NCI1 0 8
+ctrl NCI1 0 9
+ctrl IMDBBINARY 0 0
+ctrl IMDBBINARY 0 1
+ctrl IMDBBINARY 0 2
+ctrl IMDBBINARY 0 3
+ctrl IMDBBINARY 0 4
+ctrl IMDBBINARY 0 5
+ctrl IMDBBINARY 0 6
+ctrl IMDBBINARY 0 7
+ctrl IMDBBINARY 0 8
+ctrl IMDBBINARY 0 9
+ctrl IMDBMULTI 0 0
+ctrl IMDBMULTI 0 1
+ctrl IMDBMULTI 0 2
+ctrl IMDBMULTI 0 3
+ctrl IMDBMULTI 0 4
+ctrl IMDBMULTI 0 5
+ctrl IMDBMULTI 0 6
+ctrl IMDBMULTI 0 7
+ctrl IMDBMULTI 0 8
+ctrl IMDBMULTI 0 9
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+ts MouseTATA-native 0 0
+ts MouseTATA-native 0 1
+ts MouseTATA-native 0 2
+ts MouseTATA-native 0 3
+ts MouseTATA-native 0 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+ts MouseTATA-native 1 0
+ts MouseTATA-native 1 1
+ts MouseTATA-native 1 2
+ts MouseTATA-native 1 3
+ts MouseTATA-native 1 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+ts MouseTATA-native 2 0
+ts MouseTATA-native 2 1
+ts MouseTATA-native 2 2
+ts MouseTATA-native 2 3
+ts MouseTATA-native 2 4
+ts MouseTATA-shuf 0 0
+ts MouseTATA-shuf 0 1
+ts MouseTATA-shuf 0 2
+ts MouseTATA-shuf 0 3
+ts MouseTATA-shuf 0 4
+ts MouseTATA-shuf 1 0
+ts MouseTATA-shuf 1 1
+ts MouseTATA-shuf 1 2
+ts MouseTATA-shuf 1 3
+ts MouseTATA-shuf 1 4
+ts MouseTATA-shuf 2 0
+ts MouseTATA-shuf 2 1
+ts MouseTATA-shuf 2 2
+ts MouseTATA-shuf 2 3
+ts MouseTATA-shuf 2 4
+ts Ecoli-shuf 0 0
+ts Ecoli-shuf 0 1
+ts Ecoli-shuf 0 2
+ts Ecoli-shuf 0 3
+ts Ecoli-shuf 0 4
+ts Ecoli-shuf 1 0
+ts Ecoli-shuf 1 1
+ts Ecoli-shuf 1 2
+ts Ecoli-shuf 1 3
+ts Ecoli-shuf 1 4
+ts Ecoli-shuf 2 0
+ts Ecoli-shuf 2 1
+ts Ecoli-shuf 2 2
+ts Ecoli-shuf 2 3
+ts Ecoli-shuf 2 4
+/usr/local/lib/python3.13/site-packages/sklearn/model_selection/_split.py:884: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+ts Ecoli-native 0 0
+ts Ecoli-native 0 1
+ts Ecoli-native 0 2

@@ -37,3 +37,35 @@ def selected(task):
         r['preds'] = f'{D}/preds/{task}_{best}_{key[0]}_{key[1]}.npz'
         out.append(r)
     return out
+
+
+def selected_tuned(task):
+    """GraphTM with the margin T and specificity s also selected on validation (11 settings, Dec 2026
+    revision): per split, the nested-selected record or the ts/tsx record with the best validation accuracy
+    (ties to the main setting). Each record carries 'y', 'score', 'pred' arrays for the test fold.
+    Returns [] if the grid is incomplete."""
+    import numpy as np
+    base = {(r['rep'], r['fold']): r for r in selected(task)}
+    f = f'./results/gtm_extra/ts/{task}.jsonl'
+    if not base or not os.path.exists(f):
+        return []
+    alt = {}
+    for r in map(json.loads, open(f)):
+        alt.setdefault((r['rep'], r['fold']), {})[r['tag']] = r
+    out = []
+    for k in sorted(base):
+        a = alt.get(k, {})
+        if len(a) < 10:
+            return []
+        b = base[k]
+        best = max([(b['val'], 1, 'T2s10')] + [(r['val'], 0, t) for t, r in a.items()])
+        if best[2] == 'T2s10':
+            p = np.load(b['preds'])
+            r = dict(b, tag='T2s10', y=p['y'], score=p['score'], pred=p['pred'])
+        else:
+            r = dict(a[best[2]]); sc = np.asarray(r['score'], float)
+            p = np.load(b['preds'])
+            assert np.array_equal(np.asarray(r['te']), p['idx'])
+            r.update(y=p['y'], score=sc, pred=(sc > 0).astype(int), model='GraphTM')
+        out.append(r)
+    return out

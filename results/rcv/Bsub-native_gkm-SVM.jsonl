@@ -1,0 +1,15 @@
+{"dataset": "Bsub-native", "model": "gkm-SVM", "rep": 0, "fold": 0, "val": 0.9, "feat": "g6k4", "C": 10, "n_sv": 345, "test": 0.8763636363636363, "train_time_s": 0.16161823272705078}
+{"dataset": "Bsub-native", "model": "gkm-SVM", "rep": 0, "fold": 1, "val": 0.9181818181818182, "feat": "g8k4", "C": 10, "n_sv": 397, "test": 0.9054545454545454, "train_time_s": 0.1622638702392578}
+{"dataset": "Bsub-native", "model": "gkm-SVM", "rep": 0, "fold": 2, "val": 0.9, "feat": "g8k4", "C": 10, "n_sv": 409, "test": 0.9127272727272727, "train_time_s": 0.15073680877685547}
+{"dataset": "Bsub-native", "model": "gkm-SVM", "rep": 0, "fold": 3, "val": 0.9181818181818182, "feat": "g8k4", "C": 10, "n_sv": 425, "test": 0.916058394160584, "train_time_s": 0.15108776092529297}
+{"dataset": "Bsub-native", "model": "gkm-SVM", "rep": 0, "fold": 4, "val": 0.8818181818181818, "feat": "g6k4", "C": 10, "n_sv": 343, "test": 0.8868613138686131, "train_time_s": 0.15150833129882812}
+{"dataset": "Bsub-native", "model": "gkm-SVM", "rep": 1, "fold": 0, "val": 0.8909090909090909, "feat": "g8k4", "C": 10, "n_sv": 413, "test": 0.9090909090909091, "train_time_s": 0.16879963874816895}
+{"dataset": "Bsub-native", "model": "gkm-SVM", "rep": 1, "fold": 1, "val": 0.9090909090909091, "feat": "g6k4", "C": 10, "n_sv": 355, "test": 0.92, "train_time_s": 0.12609553337097168}
+{"dataset": "Bsub-native", "model": "gkm-SVM", "rep": 1, "fold": 2, "val": 0.8636363636363636, "feat": "g6k4", "C": 1, "n_sv": 421, "test": 0.9054545454545454, "train_time_s": 0.12611699104309082}
+{"dataset": "Bsub-native", "model": "gkm-SVM", "rep": 1, "fold": 3, "val": 0.8909090909090909, "feat": "g8k4", "C": 10, "n_sv": 389, "test": 0.8941605839416058, "train_time_s": 0.1262342929840088}
+{"dataset": "Bsub-native", "model": "gkm-SVM", "rep": 1, "fold": 4, "val": 0.8909090909090909, "feat": "g8k4", "C": 10, "n_sv": 380, "test": 0.8941605839416058, "train_time_s": 0.12216711044311523}
+{"dataset": "Bsub-native", "model": "gkm-SVM", "rep": 2, "fold": 0, "val": 0.9090909090909091, "feat": "g8k4", "C": 10, "n_sv": 387, "test": 0.8690909090909091, "train_time_s": 0.12785100936889648}
+{"dataset": "Bsub-native", "model": "gkm-SVM", "rep": 2, "fold": 1, "val": 0.9454545454545454, "feat": "g8k4", "C": 10, "n_sv": 408, "test": 0.9163636363636364, "train_time_s": 0.1349468231201172}
+{"dataset": "Bsub-native", "model": "gkm-SVM", "rep": 2, "fold": 2, "val": 0.9272727272727272, "feat": "g8k4", "C": 10, "n_sv": 401, "test": 0.9054545454545454, "train_time_s": 0.14228320121765137}
+{"dataset": "Bsub-native", "model": "gkm-SVM", "rep": 2, "fold": 3, "val": 0.9272727272727272, "feat": "g6k4", "C": 10, "n_sv": 341, "test": 0.9051094890510949, "train_time_s": 0.12846660614013672}
+{"dataset": "Bsub-native", "model": "gkm-SVM", "rep": 2, "fold": 4, "val": 0.9181818181818182, "feat": "g8k4", "C": 1, "n_sv": 465, "test": 0.9087591240875912, "train_time_s": 0.13581442832946777}

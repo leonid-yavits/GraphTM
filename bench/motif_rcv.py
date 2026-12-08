@@ -83,6 +83,48 @@ def gkm_counts(seqs, l, k):
     return X
 
 
+# Knowledge-based consensus scan (Cons-LR, revision Dec 2026): mismatch-tolerant IUPAC scan of the known
+# promoter elements, followed by logistic regression. Bacterial (sigma70 / sigmaA): -35 TTGACA and -10 TATAAT
+# (Harley and Reynolds, 1987), spacer 15 to 19 nt; index 0 is position -60. Eukaryotic: TATA box TATAWAWR
+# (Bucher, 1990) and initiator YYANWYY (Javahery et al., 1994); index 0 is position -200.
+IUPAC = {'A': 'A', 'C': 'C', 'G': 'G', 'T': 'T', 'W': 'AT', 'R': 'AG', 'Y': 'CT', 'N': 'ACGT'}
+CONS = {'bact': dict(off=-60, motifs=[('TTGACA', -35), ('TATAAT', -12)], pair=True),
+        'euk': dict(off=-200, motifs=[('TATAWAWR', -31), ('YYANWYY', -2)], pair=False)}
+
+
+def motif_scores(seqs, motif):
+    """(n, L - len + 1) number of motif positions whose IUPAC set contains the sequence letter."""
+    idx = np.array([[IDX[c] for c in s_] for s_ in seqs], dtype=np.int64)
+    n, L = idx.shape; m = len(motif)
+    ok = np.array([[c in IUPAC[ch] for c in 'ACGT'] for ch in motif])      # (m, 4)
+    out = np.zeros((n, L - m + 1), dtype=np.int64)
+    for j in range(m):
+        out += ok[j][idx[:, j:L - m + 1 + j]]
+    return out
+
+
+def cons_features(name, seqs):
+    kind = 'bact' if name.startswith(('Ecoli', 'Bsub')) else 'euk'
+    c = CONS[kind]; feats = []; sc = []
+    for motif, pos in c['motifs']:
+        S = motif_scores(seqs, motif); st = pos - c['off']
+        feats += [S.max(1), S[:, max(0, st - 4):st + 5].max(1)]; sc.append(S)
+    if c['pair']:
+        a, b = sc; best = np.zeros(len(seqs), dtype=np.int64)
+        for sp in range(15, 20):
+            d = 6 + sp
+            best = np.maximum(best, (a[:, :a.shape[1] - d] + b[:, d:d + a.shape[1] - d]).max(1))
+        feats.append(best)
+    X = np.stack(feats, 1).astype(np.float32)
+    return X
+
+
+def gkm_kernel(X):
+    """Normalized linear kernel on gapped k-mer counts, the gkm-SVM kernel for these (l, k)."""
+    Xn = X / np.maximum(np.linalg.norm(X, axis=1, keepdims=True), 1e-9)
+    return Xn @ Xn.T
+
+
 def pick(models_and_scores):
     return max(models_and_scores, key=lambda t: t[0])
 
@@ -212,6 +254,8 @@ def run(name, model, reps):
     K = {k: kmer_counts(seqs, k) for k in range(2, 7)} if model in ('kmer-LR', 'kmer-RF', 'kmer-GBM') else None
     if model == 'gkm-LR':
         K = {f'g{l}k{k}': gkm_counts(seqs, l, k) for l, k in ((6, 4), (8, 4))}
+    if model == 'gkm-SVM':
+        K = {f'g{l}k{k}': gkm_kernel(gkm_counts(seqs, l, k)) for l, k in ((6, 4), (8, 4))}
     if model in ('CNN', 'CNN24', 'CNN-pos', 'DeePromoter'):
         torch, CNN, CNNPos, DeePromoter, train = torch_models()
     for rep in range(reps):
@@ -234,6 +278,25 @@ def run(name, model, reps):
                         cands.append((clf.score(X[va], y[va]), fk, C, clf))
                 a, fk, C, clf = pick(cands)
                 rec.update(val=a, feat=fk, C=C, score=clf.decision_function(feats[fk][te]))
+            elif model == 'gkm-SVM':
+                from sklearn.svm import SVC
+                cands = []
+                for fk, G in K.items():
+                    for C in [1e-2, 1e-1, 1, 10]:
+                        clf = SVC(C=C, kernel='precomputed').fit(G[np.ix_(tr, tr)], y[tr])
+                        cands.append((clf.score(G[np.ix_(va, tr)], y[va]), fk, C, clf))
+                a, fk, C, clf = pick(cands)
+                rec.update(val=a, feat=fk, C=C, n_sv=int(clf.n_support_.sum()),
+                           score=clf.decision_function(K[fk][np.ix_(te, tr)]))
+            elif model == 'Cons-LR':
+                from sklearn.preprocessing import StandardScaler
+                from sklearn.pipeline import make_pipeline
+                X = cons_features(name, seqs); cands = []
+                for C in [1e-3, 1e-2, 1e-1, 1, 10]:
+                    clf = make_pipeline(StandardScaler(), LogisticRegression(C=C, max_iter=3000)).fit(X[tr], y[tr])
+                    cands.append((clf.score(X[va], y[va]), C, clf))
+                a, C, clf = pick(cands)
+                rec.update(val=a, C=C, score=clf.decision_function(X[te]))
             elif model in ('kmer-RF', 'kmer-GBM'):
                 cands = []
                 for k in (3, 4, 5):

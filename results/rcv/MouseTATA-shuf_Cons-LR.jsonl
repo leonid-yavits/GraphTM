@@ -1,0 +1,15 @@
+{"dataset": "MouseTATA-shuf", "model": "Cons-LR", "rep": 0, "fold": 0, "val": 0.8333333333333334, "C": 0.01, "test": 0.8726937269372693, "train_time_s": 0.22538471221923828}
+{"dataset": "MouseTATA-shuf", "model": "Cons-LR", "rep": 0, "fold": 1, "val": 0.8611111111111112, "C": 0.1, "test": 0.8837638376383764, "train_time_s": 0.2653219699859619}
+{"dataset": "MouseTATA-shuf", "model": "Cons-LR", "rep": 0, "fold": 2, "val": 0.8888888888888888, "C": 0.1, "test": 0.8892988929889298, "train_time_s": 0.24674725532531738}
+{"dataset": "MouseTATA-shuf", "model": "Cons-LR", "rep": 0, "fold": 3, "val": 0.8564814814814815, "C": 0.1, "test": 0.8560885608856088, "train_time_s": 0.28477001190185547}
+{"dataset": "MouseTATA-shuf", "model": "Cons-LR", "rep": 0, "fold": 4, "val": 0.8657407407407407, "C": 0.01, "test": 0.8537037037037037, "train_time_s": 0.2656073570251465}
+{"dataset": "MouseTATA-shuf", "model": "Cons-LR", "rep": 1, "fold": 0, "val": 0.8842592592592593, "C": 0.1, "test": 0.8966789667896679, "train_time_s": 0.25916528701782227}
+{"dataset": "MouseTATA-shuf", "model": "Cons-LR", "rep": 1, "fold": 1, "val": 0.8703703703703703, "C": 0.001, "test": 0.8616236162361623, "train_time_s": 0.25679898262023926}
+{"dataset": "MouseTATA-shuf", "model": "Cons-LR", "rep": 1, "fold": 2, "val": 0.8842592592592593, "C": 0.01, "test": 0.8413284132841329, "train_time_s": 0.23862671852111816}
+{"dataset": "MouseTATA-shuf", "model": "Cons-LR", "rep": 1, "fold": 3, "val": 0.8518518518518519, "C": 0.01, "test": 0.8726937269372693, "train_time_s": 0.2273273468017578}
+{"dataset": "MouseTATA-shuf", "model": "Cons-LR", "rep": 1, "fold": 4, "val": 0.8472222222222222, "C": 0.1, "test": 0.8722222222222222, "train_time_s": 0.23201417922973633}
+{"dataset": "MouseTATA-shuf", "model": "Cons-LR", "rep": 2, "fold": 0, "val": 0.8564814814814815, "C": 0.1, "test": 0.8690036900369004, "train_time_s": 0.2803623676300049}
+{"dataset": "MouseTATA-shuf", "model": "Cons-LR", "rep": 2, "fold": 1, "val": 0.8935185185185185, "C": 0.1, "test": 0.8782287822878229, "train_time_s": 0.3322610855102539}
+{"dataset": "MouseTATA-shuf", "model": "Cons-LR", "rep": 2, "fold": 2, "val": 0.8842592592592593, "C": 0.01, "test": 0.8357933579335793, "train_time_s": 0.24117398262023926}
+{"dataset": "MouseTATA-shuf", "model": "Cons-LR", "rep": 2, "fold": 3, "val": 0.8611111111111112, "C": 0.1, "test": 0.8837638376383764, "train_time_s": 0.209550142288208}
+{"dataset": "MouseTATA-shuf", "model": "Cons-LR", "rep": 2, "fold": 4, "val": 0.8518518518518519, "C": 0.1, "test": 0.8888888888888888, "train_time_s": 0.2141728401184082}

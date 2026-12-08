@@ -195,6 +195,34 @@ def graphtm_digital(N, F, C, K, wbits, thr, in_bits=None, lit=None):
     return dict(energy_pJ=dict(e), total_pJ=sum(e.values()))
 
 
+def fptm_digital(N, F, K, n_clauses, S, model_bits, thr, in_bits=None):
+    """Same trained Graph FPTM on a conventional digital datapath (substrate control, an estimate).
+    Each node's F feature bits are read from a 32 KB SRAM once; for every non-empty clause and node, the
+    failed-literal count is a masked compare and a popcount over the dense mask, charged as 2 ceil(F/8)
+    8-bit operations; the node vote max(c0 - h, 0) is one more. Readout: maximum, N comparisons per clause;
+    threshold, a histogram of the node votes (N increments) and a scan of S/n_clauses bins. Class sums,
+    input fetch, and model fetch as for the AP. Horowitz add8 is the proxy for every 8-bit operation."""
+    B = max(1, R_ROWS // N)
+    e = collections.OrderedDict()
+    e['input fetch'] = input_fetch(2 * N if in_bits is None else in_bits)
+    e['feature SRAM'] = N * F / 64 * E['sram32k']
+    e['clause evaluation'] = n_clauses * N * (2 * math.ceil(F / 8) + 1) * E['add8']
+    e['readout'] = (n_clauses * N + S) * E['add8'] if thr else n_clauses * N * E['add8']
+    e['class sums'] = n_clauses * E['add8']
+    e['model fetch (amortized)'] = model_bits / 64 * sram64(model_bits) / B
+    return dict(energy_pJ=dict(e), total_pJ=sum(e.values()))
+
+
+def cons_scan_cost(N, motifs, n_feats, pair_spacers=0):
+    """Consensus scan with logistic regression: (N - m + 1) m 8-bit compare-adds per motif, a running
+    maximum, pair sums over the spacers, and n_feats MACs."""
+    e = input_fetch(2 * N)
+    for m in motifs:
+        e += (N - m + 1) * (m + 1) * E['add8']
+    e += pair_spacers * N * 2 * E['add8'] + n_feats * (E['mul8'] + E['add8'])
+    return dict(total_pJ=e, model_bits=(n_feats + 1) * 8)
+
+
 def gkm_counts_cost(N, l, k, fp32=False):
     """Logistic regression on gapped k-mer counts: (N-l+1)*C(l,k) counter increments, at most that
     many non-zero features times one MAC, and the amortized weight fetch."""
@@ -207,3 +235,25 @@ def gkm_counts_cost(N, l, k, fp32=False):
     e = (input_fetch(2 * N) + items * E['add8'] + min(D, items) * mac_e
          + model_bits / 64 * sram64(model_bits) / B)
     return dict(total_pJ=e, model_bits=model_bits)
+
+
+def fptm_ap(N, F, K, S, model_bits, thr, in_bits=None, S_extra_exact=0):
+    """Per-graph energy (pJ), cycles per batch, for Graph FPTM (or flat FPTM with N = 1) on the AP.
+    S: searches per batch, the sum of c0 = min(n_j, L_F) over the non-empty clauses; each search with
+    Hamming tolerance t = 0 .. c0 - 1 is charged at the measured compare energy on every stored bit.
+    Per graph: S tag reductions (threshold count: N - 1 additions; maximum readout: a responder test,
+    charged as N/8 additions, as for GraphTM) and S accumulator updates (8-bit additions).
+    model_bits: K C (2F + ceil(log2(L_F + 1))). Clauses without included literals add L_F without a search.
+    S_extra_exact: additional exact searches (e.g., one per empty clause, for a sensitivity case)."""
+    B = max(1, R_ROWS // N)
+    Sx = S + S_extra_exact
+    e = collections.OrderedDict()
+    e['input fetch'] = input_fetch(2 * N if in_bits is None else in_bits)
+    e['load (write node features)'] = N * F * E['e_wr']
+    e['clause search'] = Sx * N * F * E['e_cmp']
+    e['tag readout (count/OR)'] = Sx * (N - 1) * E['add8'] if thr else Sx * N * E['add8'] / 8
+    e['class sums'] = Sx * E['add8']
+    e['model fetch (amortized)'] = model_bits / 64 * sram64(model_bits) / B
+    cycles_batch = B * N + 2 * Sx + B * Sx // 64 + (math.ceil(math.log2(max(N, 2))) if thr else 0)
+    return dict(energy_pJ=dict(e), total_pJ=sum(e.values()), batch=B, cycles_per_batch=cycles_batch,
+                us_per_graph=cycles_batch / F_AP / B * 1e6, model_bits=model_bits, array_bits=R_ROWS * F)
